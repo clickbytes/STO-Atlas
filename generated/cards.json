@@ -1,0 +1,2213 @@
+[
+  {
+    "id": "LAW-000001",
+    "alias": "D1-01",
+    "source": "translation/D1.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D1-01",
+      "title": "Momentum and the second law",
+      "formula": "\\frac{d(m u^\\mu)}{d\\tau}=F^\\mu-c^2\\,\\partial^\\mu m,\\qquad \\vec p=\\gamma m\\vec u",
+      "objective": "$a^\\mu=F^\\mu/m-c^2(\\eta^{\\mu\\nu}+u^\\mu u^\\nu/c^2)\\,\\partial_\\nu\\ln m$, with $F^\\mu$ a four-force obeying $F^\\mu u_\\mu=0$ (true for the Lorentz force); the three-force is $F^i/\\gamma$. For two kinds the difference of the gradient terms is set by $(f_A-f_B)\\,\\partial\\ln(v/\\Lambda)$.",
+      "reader": "matter",
+      "status": "REWRITTEN",
+      "held": "same force for both bodies at rest (same size of charge, same electric field); for momentum rows the speed; alpha, Yukawa couplings, strong-interaction pure numbers",
+      "why": "STO S3 states the case at rest with no other force, a = -c^2 grad ln m, and E2 says a common factor in all masses is a metric for matter. The relativistic form with another force is derived in the note from the point-particle action. The two-species rows bring in a second body, so they are extra rows and do not make the status RESPONDS.",
+      "responses": [
+        {
+          "of": "a_e/a_p in one electric field, from rest",
+          "v": "fp-1",
+          "L": "1-fp",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "p_e/p_p at one speed",
+          "v": "1-fp",
+          "L": "fp-1",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "proton momentum at fixed speed (not observable alone)",
+          "v": "fp",
+          "L": "1-fp",
+          "M": "0",
+          "dim": "1"
+        }
+      ],
+      "note": "experiments/R299/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R299/review.md",
+        "2": "experiments/R299/review.md",
+        "3": "experiments/R312/review.md"
+      },
+      "silent_on": "The ordinary force and the equation of motion with it. S3 covers only the mass-gradient term for a body released at rest."
+    }
+  },
+  {
+    "id": "LAW-000002",
+    "alias": "D1-02",
+    "source": "translation/D1.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D1-02",
+      "title": "Energy, momentum and mass",
+      "formula": "E^2=p^2c^2+m^2c^4",
+      "objective": "For $m>0$: $(E/mc^2)^2-(p/mc)^2=1$; with $E=\\hbar\\omega$, $p=\\hbar k$: $\\omega^2-c^2k^2=(mc^2/\\hbar)^2$. For light $pc/E=1$.",
+      "reader": "both",
+      "status": "IDENTICAL",
+      "held": "speed p c/E, alpha, Yukawa couplings, strong-interaction pure numbers; binding neglected",
+      "why": "The relation follows from the metric-coupled point action that STO uses (P1). No STO proposition read here restates it. The scales enter only through m. The electron/proton row brings in a second species: it is S2 about masses, not a property of the relation.",
+      "responses": [
+        {
+          "of": "E/(m c^2) at fixed speed",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "rest energy ratio electron/proton",
+          "v": "1-fp",
+          "L": "fp-1",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "proton rest energy (not observable alone)",
+          "v": "fp",
+          "L": "1-fp",
+          "M": "0",
+          "dim": "1"
+        }
+      ],
+      "note": "experiments/R299/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R299/review.md",
+        "2": "experiments/R299/review.md",
+        "3": "experiments/R312/review.md"
+      },
+      "silent_on": "The dynamics behind the relation: STO states no mass-shell relation and takes the point action as input."
+    }
+  },
+  {
+    "id": "LAW-000003",
+    "alias": "D1-03",
+    "source": "translation/D1.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D1-03",
+      "title": "Time dilation",
+      "formula": "d\\tau=dt\\,\\sqrt{1-\\beta^2}",
+      "objective": "$d\\tau/dt=\\sqrt{1-\\beta^2}$ for identical clocks, one moving with $\\beta=v/c$: a ratio with no scale in it.",
+      "reader": "matter",
+      "status": "IDENTICAL",
+      "held": "beta measured by light signals; the two clocks are of one kind. The status refers to fixed beta. The second row is another preparation: a proton starting at rest, a fixed chemical voltage, cell temperature and concentrations neglected",
+      "why": "STO keeps Lorentzian intervals (change 1) and uses proper time (P1); it adds no term to the factor. At fixed beta the factor cannot move with any scale. STO does not derive that all processes share the factor.",
+      "responses": [
+        {
+          "of": "dtau/dt at fixed beta",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "gamma-1 of a proton after a fixed chemical (battery-like) voltage",
+          "v": "1-fp",
+          "L": "fp-1",
+          "M": "0",
+          "dim": "0"
+        }
+      ],
+      "note": "experiments/R299/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R299/review.md",
+        "2": "experiments/R299/review.md",
+        "3": "experiments/R312/review.md"
+      }
+    }
+  },
+  {
+    "id": "LAW-000004",
+    "alias": "D1-04",
+    "source": "translation/D1.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D1-04",
+      "title": "Action of a free particle",
+      "formula": "S=-mc^2\\int d\\tau",
+      "objective": "$S/\\hbar=-\\int (mc^2/\\hbar)\\,d\\tau$, minus the Compton phase in radians: $2\\pi$ times the number of Compton cycles.",
+      "reader": "matter",
+      "status": "REWRITTEN",
+      "held": "number of ticks of an electronic clock carried with the particle (tick rate follows m_e alpha^2); alpha, Yukawa couplings, strong-interaction pure numbers",
+      "why": "STO P1 states that the integral of -T over space-time is m tau, hbar times the Compton phase; E3 is the same identity. P3: zero for massless particles.",
+      "responses": [
+        {
+          "of": "electron phase per electronic tick",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "proton phase per electronic tick",
+          "v": "fp-1",
+          "L": "1-fp",
+          "M": "0",
+          "dim": "0"
+        }
+      ],
+      "note": "experiments/R299/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R299/review.md",
+        "2": "experiments/R299/review.md"
+      },
+      "silent_on": "The variational law. P1 states the value identity, not that the action is stationary."
+    }
+  },
+  {
+    "id": "LAW-000005",
+    "alias": "D1-05",
+    "source": "translation/D1.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D1-05",
+      "title": "Doppler effect",
+      "formula": "\\frac{f_{\\rm obs}}{f_{\\rm src}}=\\frac{\\sqrt{1-\\beta^2}}{1-\\beta\\cos\\theta}",
+      "objective": "A ratio of two frequencies, fixed by $\\beta$ and $\\theta$ alone; $\\theta$ is measured in the observer frame between the source velocity and the line from source to observer.",
+      "reader": "both",
+      "status": "IDENTICAL",
+      "held": "beta, theta, same kind of emitter and reference clock, same place-and-time value of the scales. The second row holds instead the two lines that are tuned to resonance",
+      "why": "STO keeps the causal structure and intervals (change 1, O1). E11 states the expansion redshift, not this formula. At fixed beta there is no scale at all.",
+      "responses": [
+        {
+          "of": "f_obs/f_src at fixed beta and theta",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "factor f_obs/f_src that shifts an electronic line (source) down onto a molecular rotation line (absorber)",
+          "v": "1-fp",
+          "L": "fp-1",
+          "M": "0",
+          "dim": "0"
+        }
+      ],
+      "note": "experiments/R299/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R299/review.md",
+        "2": "experiments/R299/review.md",
+        "3": "experiments/R312/review.md"
+      },
+      "silent_on": "The light wave itself: STO keeps intervals and light cones and supplies no Maxwell equations."
+    }
+  },
+  {
+    "id": "LAW-000006",
+    "alias": "D2-01",
+    "source": "translation/D2.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D2-01",
+      "title": "Inverse-square law",
+      "formula": "F=\\dfrac{G\\,m_1m_2}{r^2}",
+      "objective": "$F r^2 = G m_1 m_2 = N_1 N_2\\,(m_p/M)^2$ (ħ = c = 1, $G=M^{-2}$): a pure number.",
+      "reader": "matter",
+      "status": "RESPONDS",
+      "held": "α, Yukawa couplings, fp at the point of differentiation, nucleon numbers N1, N2; for F itself also the separation counted in Bohr radii",
+      "why": "The strength (m_p/M)^2 follows the two ratios that STO F3 names, through the two-origin mass of S2. STO supplies no premise for the exponent 2 or for G.",
+      "responses": [
+        {
+          "of": "F r^2 = G m1 m2",
+          "v": "2*fp",
+          "L": "2-2*fp",
+          "M": "-2",
+          "dim": "0"
+        },
+        {
+          "of": "F at fixed separation in Bohr radii",
+          "v": "2+2*fp",
+          "L": "2-2*fp",
+          "M": "-2",
+          "dim": "2"
+        },
+        {
+          "of": "G",
+          "v": "0",
+          "L": "0",
+          "M": "-2",
+          "dim": "-2"
+        }
+      ],
+      "note": "experiments/R300/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R300/review.md",
+        "2": "experiments/R300/review.md",
+        "3": "experiments/R313/review.md"
+      },
+      "silent_on": "STO gives no premise for the exponent 2, flux conservation in three dimensions, or the value of G."
+    }
+  },
+  {
+    "id": "LAW-000007",
+    "alias": "D2-02",
+    "source": "translation/D2.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D2-02",
+      "title": "Gravitational redshift",
+      "formula": "z=\\dfrac{\\nu_{em}-\\nu_{obs}}{\\nu_{obs}}=\\dfrac{\\Delta U}{c^2},\\quad U=\\dfrac{GM_s}{r}",
+      "objective": "For clocks of kind $k$, against the potential $U_B$ read from the fall of a body $B$: $z_k=(1+\\alpha_k)\\,U_B/c^2$, $\\alpha_k=-(K_k-f_B)\\beta$ to first order, $\\beta=d\\ln(v/\\Lambda)/dU$, $K_k=d\\ln(\\omega_k/\\Lambda)/d\\ln(v/\\Lambda)$, $f_B$ the Higgs-made share of $B$. Two kinds: $z_j-z_k=-(K_j-K_k)\\beta U/c^2$.",
+      "reader": "both",
+      "status": "RESPONDS",
+      "held": "α, Yukawa couplings, fp at the point of differentiation, nucleon numbers of the source, its radius counted in Bohr radii, β; observer far away; same kind of clock at both ends for z; universal share s_u of the variation (not an anomaly)",
+      "why": "z of a fixed body moves with the scale ratios. The difference between two clock kinds follows from STO S2 and S3; STO E8 says matter reads the rate field N.",
+      "responses": [
+        {
+          "of": "z (same kind of clock)",
+          "v": "1+fp",
+          "L": "1-fp",
+          "M": "-2",
+          "dim": "0"
+        },
+        {
+          "of": "optical electronic clock frequency",
+          "v": "1",
+          "L": "0",
+          "M": "0",
+          "dim": "1"
+        },
+        {
+          "of": "caesium hyperfine frequency (kg = d ln g_Cs / d ln(v/Λ))",
+          "v": "2-fp+kg",
+          "L": "-1+fp-kg",
+          "M": "0",
+          "dim": "1"
+        }
+      ],
+      "note": "experiments/R300/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R300/review.md",
+        "2": "experiments/R300/review.md",
+        "3": "experiments/R307/review.md"
+      },
+      "silent_on": "STO gives no premise for the field equation that fixes U = GM/r."
+    }
+  },
+  {
+    "id": "LAW-000008",
+    "alias": "D2-03",
+    "source": "translation/D2.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D2-03",
+      "title": "Deflection and delay of light",
+      "formula": "\\theta=\\dfrac{2(1+\\gamma)GM_s}{b},\\quad \\Delta t=(1+\\gamma)GM_s\\ln\\dfrac{4r_1r_2}{b^2}",
+      "objective": "$\\theta=4(1-f)\\,GM_s/b$, $\\gamma=1-2f$. $\\theta\\,b/(z(R)\\,R)=4(1-f)$ holds for $\\beta=0$, or for $z$ read by clocks that scale like the matter that measures $GM$; otherwise it is $4(1-f)/(1+\\alpha_k)$.",
+      "reader": "light",
+      "status": "RESPONDS",
+      "held": "α, Yukawa couplings, fp at the point of differentiation, nucleon numbers of the source, b, r1, r2 counted in Bohr radii, the universal share f",
+      "why": "θ and the delay in ticks move with the scale ratios under the held list. STO E8 and E8c restate the γ law: light reads the optical geometry and γ = 1 − 2f. The formula with γ is the known PPN one.",
+      "responses": [
+        {
+          "of": "deflection angle θ",
+          "v": "1+fp",
+          "L": "1-fp",
+          "M": "-2",
+          "dim": "0"
+        },
+        {
+          "of": "delay Δt in atomic clock ticks",
+          "v": "1+fp",
+          "L": "1-fp",
+          "M": "-2",
+          "dim": "0"
+        },
+        {
+          "of": "θ b / (z R)",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        }
+      ],
+      "note": "experiments/R300/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R300/review.md",
+        "2": "experiments/R300/review.md",
+        "3": "experiments/R313/review.md"
+      },
+      "silent_on": "STO gives no premise for the source law GM/b or for the general-relativistic form of the non-universal part of the metric; E8 takes both as input."
+    }
+  },
+  {
+    "id": "LAW-000009",
+    "alias": "D2-04",
+    "source": "translation/D2.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D2-04",
+      "title": "Kepler's third law",
+      "formula": "T^2=\\dfrac{4\\pi^2 r^3}{G(M_1+M_2)}",
+      "objective": "$(\\omega T)^2/(r/a_B)^3=4\\pi^2/\\big(G M_{tot}\\,\\omega^2 a_B^3\\big)$. Under a slow drift the orbit keeps its angular momentum $J$ (a number, ħ = 1): $r=J^2/(G\\mu^2 M_{tot})$, $T=2\\pi J^3/(G^2\\mu^3M_{tot}^2)$.",
+      "reader": "matter",
+      "status": "RESPONDS",
+      "held": "α, Yukawa couplings, fp at the point of differentiation, nucleon numbers of both bodies, angular momentum J and radial action (so the eccentricity is constant), drift slow against the period",
+      "why": "Period in atomic ticks and radius in atomic rods both move with the scale ratios (S2 masses, G = M^-2). STO has no premise about orbits or Kepler's law.",
+      "responses": [
+        {
+          "of": "radius in Bohr radii at fixed J",
+          "v": "1-3*fp",
+          "L": "-3+3*fp",
+          "M": "2",
+          "dim": "0"
+        },
+        {
+          "of": "period in clock ticks at fixed J",
+          "v": "1-5*fp",
+          "L": "-5+5*fp",
+          "M": "4",
+          "dim": "0"
+        },
+        {
+          "of": "(ticks)^2/(rods)^3",
+          "v": "-1-fp",
+          "L": "-1+fp",
+          "M": "2",
+          "dim": "0"
+        },
+        {
+          "of": "period in ticks at fixed radius in rods (for comparison, not the drift law)",
+          "v": "-(1+fp)/2",
+          "L": "-(1-fp)/2",
+          "M": "1",
+          "dim": "0"
+        }
+      ],
+      "note": "experiments/R300/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R300/review.md",
+        "2": "experiments/R300/review.md"
+      },
+      "silent_on": "STO gives no premise for the inverse-square force or for orbital dynamics; L12 takes the Newtonian force as input."
+    }
+  },
+  {
+    "id": "LAW-000010",
+    "alias": "D2-05",
+    "source": "translation/D2.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D2-05",
+      "title": "Free fall",
+      "formula": "\\mathbf a=-\\nabla\\Phi,\\qquad m_g=m_i",
+      "objective": "$\\mathbf a_A-\\mathbf a_B=-c^2(f_A-f_B)\\,\\nabla\\ln(v/\\Lambda)$; Eötvös number $\\eta_{AB}=|(f_A-f_B)\\beta|$ for small $\\beta$.",
+      "reader": "matter",
+      "status": "RESPONDS",
+      "held": "α, Yukawa couplings, β = d ln(v/Λ)/dU, two-origin masses m = aΛ + bv for both test bodies",
+      "why": "STO S3 states that a mass depending on position falls with a = −c² ∂ ln m and that two kinds differ by (f_A − f_B) ∂ ln(v/Λ); L12 gives the Newtonian limit. The fall-time response is the strength of gravity (F01), not new content. At β = 0, which all quoted bounds allow, η = 0 and its response is not defined.",
+      "responses": [
+        {
+          "of": "Eötvös number of the pair A, B at fixed β",
+          "v": "1-fA-fB",
+          "L": "-1+fA+fB",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "fall time in clock ticks, height and source radius in rods",
+          "v": "-(1+fp)/2",
+          "L": "-(1-fp)/2",
+          "M": "1",
+          "dim": "0"
+        }
+      ],
+      "note": "experiments/R300/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R300/review.md",
+        "2": "experiments/R300/review.md",
+        "3": "experiments/R307/review.md"
+      },
+      "silent_on": "STO gives no premise for universal free fall itself (β = 0, m_g = m_i) or for the source law; S3 and L12 state the departure."
+    }
+  },
+  {
+    "id": "LAW-000011",
+    "alias": "D3-01",
+    "source": "translation/D3.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D3-01",
+      "title": "Coulomb's law and the fine-structure constant",
+      "formula": "\\mathbf F=\\frac{q_1q_2}{4\\pi\\varepsilon_0r^2}\\hat{\\mathbf r}=\\frac{Z_1Z_2\\,\\alpha\\hbar c}{r^2}\\hat{\\mathbf r}",
+      "objective": "$F r^2/\\hbar c=Z_1Z_2\\,\\alpha$: two charge numbers and one pure number.",
+      "reader": "matter",
+      "status": "SILENT",
+      "held": "$\\alpha$ at low momentum transfer (a premise, see note); $Z_1,Z_2$; for the force itself also $r=n\\,a_0$ with $a_0=1/(\\alpha m_e)$",
+      "why": "STO lists α as a dimensionless invariant (bridge B2) and holds it fixed in the two-origin model (N1), but no STO premise gives the inverse-square law.",
+      "responses": [
+        {
+          "of": "F r^2/(Z1 Z2) = alpha",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "F at r = n a0",
+          "v": "2",
+          "L": "0",
+          "M": "0",
+          "dim": "2"
+        }
+      ],
+      "note": "experiments/R301/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R301/review.md",
+        "2": "experiments/R301/review.md",
+        "3": "experiments/R312/review.md"
+      },
+      "silent_on": "The inverse-square law (Maxwell's equations). Fixed alpha is a restriction taken in N1, not a result."
+    }
+  },
+  {
+    "id": "LAW-000012",
+    "alias": "D3-02",
+    "source": "translation/D3.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D3-02",
+      "title": "Speed of electromagnetic waves",
+      "formula": "c_{\\rm em}=(\\varepsilon_0\\mu_0)^{-1/2}=c",
+      "objective": "$c_{\\rm em}/c_{\\rm lim}=1$, where $c_{\\rm lim}$ is the limiting speed of matter.",
+      "reader": "light",
+      "status": "IDENTICAL",
+      "held": "vacuum, classical Maxwell field; for the tick count, rod $n\\,a_0$ and an electronic clock of frequency $\\propto\\alpha^2m_e$",
+      "why": "O1 assumes one causal structure; STO assumes, and does not derive, that Maxwell waves follow it. It adds nothing to the formula.",
+      "responses": [
+        {
+          "of": "c_em / c_lim",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "electronic-clock periods for light to cross a rod n a0",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "crossing time of the rod n a0",
+          "v": "-1",
+          "L": "0",
+          "M": "0",
+          "dim": "-1"
+        }
+      ],
+      "note": "experiments/R301/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R301/review.md",
+        "2": "experiments/R301/review.md",
+        "3": "experiments/R312/review.md"
+      },
+      "silent_on": "Maxwell's equations, the massless photon, and why light follows the same cones as matter's limit."
+    }
+  },
+  {
+    "id": "LAW-000013",
+    "alias": "D3-03",
+    "source": "translation/D3.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D3-03",
+      "title": "Larmor's formula",
+      "formula": "P=\\frac{q^2a^2}{6\\pi\\varepsilon_0c^3}=\\frac{2}{3}Z^2\\alpha\\,a^2\\quad(\\hbar=c=1)",
+      "objective": "For $x=x_0\\cos\\omega t$, the energy sent out per cycle over $\\hbar\\omega$ is $\\frac{2\\pi}{3}Z^2\\alpha\\,(\\omega x_0/c)^2$.",
+      "reader": "both",
+      "status": "SILENT",
+      "held": "$\\alpha$, $Z$, prescribed motion with $x_0=n\\,a_0$ and $\\omega=k\\,\\alpha^2m_e$, $n$ and $k$ fixed, $k\\,n\\,\\alpha\\ll1$",
+      "why": "No STO premise gives radiation by an accelerated charge; P3 and T3 concern the trace of light, not the power emitted.",
+      "responses": [
+        {
+          "of": "quanta per cycle <P> 2 pi/omega^2",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "acceleration amplitude",
+          "v": "1",
+          "L": "0",
+          "M": "0",
+          "dim": "1"
+        },
+        {
+          "of": "mean power <P>",
+          "v": "2",
+          "L": "0",
+          "M": "0",
+          "dim": "2"
+        }
+      ],
+      "note": "experiments/R301/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R301/review.md",
+        "2": "experiments/R301/review.md"
+      },
+      "silent_on": "Radiation by an accelerated charge, and the motion that accelerates it."
+    }
+  },
+  {
+    "id": "LAW-000014",
+    "alias": "D3-04",
+    "source": "translation/D3.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D3-04",
+      "title": "Thomson cross-section",
+      "formula": "\\sigma_T=\\frac{8\\pi}{3}\\left(\\frac{q^2}{4\\pi\\varepsilon_0mc^2}\\right)^2=\\frac{8\\pi}{3}\\frac{Z^4\\alpha^2}{m^2}\\quad(\\hbar=c=1)",
+      "objective": "$\\sigma_T m^2=\\frac{8\\pi}{3}Z^4\\alpha^2$, the cross-section counted against the body's own Compton length.",
+      "reader": "both",
+      "status": "SILENT",
+      "held": "$\\alpha$, Yukawa couplings, unit charges, wavelength much longer than the body and photon energy much below $mc^2$, lowest order",
+      "why": "No STO premise gives the scattering law, and sigma m^2, built from the formula's own quantities, does not move. The ratio sigma_p/sigma_e moves, but it brings in a second body, so it is only an extra row.",
+      "responses": [
+        {
+          "of": "sigma m^2",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "sigma_p / sigma_e",
+          "v": "2-2*fp",
+          "L": "-2+2*fp",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "sigma_e / a0^2",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "sigma_e",
+          "v": "-2",
+          "L": "0",
+          "M": "0",
+          "dim": "-2"
+        },
+        {
+          "of": "sigma_p",
+          "v": "-2*fp",
+          "L": "-2+2*fp",
+          "M": "0",
+          "dim": "-2"
+        }
+      ],
+      "note": "experiments/R301/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R301/review.md",
+        "2": "experiments/R301/review.md",
+        "3": "experiments/R312/review.md"
+      },
+      "silent_on": "The scattering law: Maxwell's equations and the equation of motion of the charge."
+    }
+  },
+  {
+    "id": "LAW-000015",
+    "alias": "D3-05",
+    "source": "translation/D3.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D3-05",
+      "title": "Refractive index of a dilute gas",
+      "formula": "n-1\\simeq 2\\pi N\\alpha_{\\rm pol},\\qquad\\alpha_{\\rm pol}({\\rm H})=\\tfrac92 a_\\mu^3,\\quad a_\\mu=a_0(1+m_e/m_p)",
+      "objective": "With $\\nu=Na_0^3$ and $b=m_e/m_p$: $n-1=9\\pi\\nu(1+b)^3$ for atomic hydrogen at frequencies far below the first line.",
+      "reader": "both",
+      "status": "RESPONDS",
+      "held": "$\\alpha$, Yukawa couplings, $\\nu=Na_0^3$ with $a_0=1/(\\alpha m_e)$ (not the reduced-mass radius $a_\\mu$), static limit ($b=m_e/m_p$ is defined here and is not held)",
+      "why": "The formula's own quantities contain b = m_e/m_p through the reduced mass, and the recoil factor (1+b)^3 moves with it (S2, N5); with a heavy nucleus, or with the density counted per a_mu^3, nothing moves. No STO proposition states the index law.",
+      "responses": [
+        {
+          "of": "n - 1",
+          "v": "3*b*(1-fp)/(1+b)",
+          "L": "-3*b*(1-fp)/(1+b)",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "n - 1, heavy nucleus (b = 0)",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        }
+      ],
+      "note": "experiments/R301/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R301/review.md",
+        "2": "experiments/R301/review.md",
+        "3": "experiments/R323/review.md"
+      },
+      "silent_on": "The index and polarizability laws: Maxwell in a medium, the Coulomb interaction and the Schroedinger equation."
+    }
+  },
+  {
+    "id": "LAW-000016",
+    "alias": "D4-01",
+    "source": "translation/D4.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D4-01",
+      "title": "Ideal gas law",
+      "formula": "p=nkT",
+      "objective": "$p/(nkT)=1$. Companion statement, not the gas law: by STO T1 the trace is $-T=\\rho-3p$, and by STO P2 it counts $\\sum m_i\\tau_i$; per particle $\\int(-T)\\,d^3x/(Nmc^2)=\\langle 1/\\gamma\\rangle=K_1(z)/K_2(z)$ with $z=mc^2/kT$, which is $1-3kT/(2mc^2)$ for a cold gas.",
+      "reader": "matter",
+      "status": "SILENT",
+      "held": "alpha, Yukawa couplings, pure numbers, strong-interaction pure numbers and M; atom mass m has the nucleon share fp (electrons and binding neglected); number per Bohr volume n a_B^3 and kT/Rydberg fixed; pressure counted against the gas's own rest energy density n m c^2",
+      "why": "p/(nkT)=1 does not move. STO has no premise for the gas law; T1 and P2 state what the trace of the gas counts. p/(n m c^2) is an extra row.",
+      "responses": [
+        {
+          "of": "p/(n k T)",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "p/(n m c^2) = kT/(m c^2)",
+          "v": "1-fp",
+          "L": "fp-1",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "p a_B^3/Rydberg (control)",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "1 - <1/gamma>, cold gas, first order",
+          "v": "1-fp",
+          "L": "fp-1",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "pressure (not observable alone)",
+          "v": "4",
+          "L": "0",
+          "M": "0",
+          "dim": "4"
+        }
+      ],
+      "note": "experiments/R308/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R308/review.md",
+        "2": "experiments/R308/review.md",
+        "3": "experiments/R323/review.md"
+      },
+      "silent_on": "the gas law itself: no measure on states and no temperature; a velocity distribution (Juttner) is imported"
+    }
+  },
+  {
+    "id": "LAW-000017",
+    "alias": "D4-02",
+    "source": "translation/D4.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D4-02",
+      "title": "Boltzmann weight",
+      "formula": "P_i/P_j=(g_i/g_j)\\,e^{-(E_i-E_j)/kT}",
+      "objective": "$\\ln(P_i g_j/P_j g_i)=-x$, $x=(E_i-E_j)/kT$. With $kT$ tied to the Rydberg: atomic $x$ is fixed, vibrational $x\\propto(m_e/m)^{1/2}$, rotational $x\\propto m_e/m$.",
+      "reader": "both",
+      "status": "SILENT",
+      "held": "alpha, Yukawa couplings, pure numbers, strong-interaction pure numbers and M; atom mass m has the nucleon share fp (electrons and binding neglected); kT/Rydberg fixed; molecular size in Bohr radii; leading Born-Oppenheimer order; levels i, j named",
+      "why": "The weight relates its own quantities and does not move. Rotational and vibrational populations move against a temperature tied to an atomic line, which is brought in from outside. STO S2 gives the mass ratio, not the weight.",
+      "responses": [
+        {
+          "of": "P_i g_j exp(x)/(P_j g_i)",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "x for rotational levels",
+          "v": "1-fp",
+          "L": "fp-1",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "x for vibrational levels",
+          "v": "(1-fp)/2",
+          "L": "(fp-1)/2",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "x for electronic levels (control)",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "population ratio g exp(-x), rotational, divided by g",
+          "v": "-x*(1-fp)",
+          "L": "x*(1-fp)",
+          "M": "0",
+          "dim": "0"
+        }
+      ],
+      "note": "experiments/R308/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R308/review.md",
+        "2": "experiments/R308/review.md",
+        "3": "experiments/R323/review.md"
+      },
+      "silent_on": "the weight itself: STO states no measure on states, no temperature and no second law"
+    }
+  },
+  {
+    "id": "LAW-000018",
+    "alias": "D4-03",
+    "source": "translation/D4.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D4-03",
+      "title": "Stefan-Boltzmann law",
+      "formula": "u=\\frac{\\pi^2}{15}\\frac{(kT)^4}{(\\hbar c)^3}",
+      "objective": "$u(\\hbar c)^3/(kT)^4=\\pi^2/15$, a pure number; $p=u/3$, so $-T=0$ and the radiation carries no ticks (STO T3, P3, E6c).",
+      "reader": "light",
+      "status": "SILENT",
+      "held": "alpha, Yukawa couplings, pure numbers, strong-interaction pure numbers and M; atom mass m has the nucleon share fp (electrons and binding neglected); kT/Rydberg fixed; the reference is (kT)^4 itself",
+      "why": "The law has no mass in it, so nothing moves. STO states that the trace of the Maxwell field vanishes, which gives p = u/3 and no ticks, but not the T^4 law.",
+      "responses": [
+        {
+          "of": "u (hbar c)^3/(kT)^4",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "p/u",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "u a_B^3/Rydberg",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "u/(n m c^2), radiation against matter at n a_B^3 fixed (not part of the law)",
+          "v": "1-fp",
+          "L": "fp-1",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "u (not observable alone)",
+          "v": "4",
+          "L": "0",
+          "M": "0",
+          "dim": "4"
+        }
+      ],
+      "note": "experiments/R308/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R308/review.md",
+        "2": "experiments/R308/review.md",
+        "3": "experiments/R314/review.md"
+      },
+      "silent_on": "the spectrum, the T^4 law, temperature and the state counting of light"
+    }
+  },
+  {
+    "id": "LAW-000019",
+    "alias": "D4-04",
+    "source": "translation/D4.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D4-04",
+      "title": "Carnot bound",
+      "formula": "\\eta\\le 1-T_c/T_h",
+      "objective": "$W/Q_h\\le 1-T_c/T_h$: ratios of energies only; no mass, length or clock enters.",
+      "reader": "both",
+      "status": "SILENT",
+      "held": "alpha, Yukawa couplings, pure numbers and M; both bath temperatures tied to the same kind of atomic energy",
+      "why": "A scale-free inequality between ratios. STO states no second law and no temperature.",
+      "responses": [
+        {
+          "of": "1 - T_c/T_h",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "W/Q_h",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        }
+      ],
+      "note": "experiments/R308/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R308/review.md",
+        "2": "experiments/R308/review.md"
+      },
+      "silent_on": "the second law, temperature and heat; a premise such as no work from one equilibrium state (FR49) would be needed"
+    }
+  },
+  {
+    "id": "LAW-000020",
+    "alias": "D4-05",
+    "source": "translation/D4.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D4-05",
+      "title": "Entropy of an ideal gas (Sackur-Tetrode)",
+      "formula": "\\frac{S}{Nk}=\\ln\\!\\left[\\frac1n\\left(\\frac{mkT}{2\\pi\\hbar^2}\\right)^{3/2}\\right]+\\frac52",
+      "objective": "With $\\eta_B=na_B^3$ and $\\theta=kT/\\mathrm{Ry}$: $S/(Nk)=\\tfrac32\\ln\\!\\big(\\theta m/(4\\pi m_e)\\big)-\\ln\\eta_B+\\tfrac52$.",
+      "reader": "matter",
+      "status": "SILENT",
+      "held": "alpha, Yukawa couplings, pure numbers, strong-interaction pure numbers and M; atom mass m has the nucleon share fp (electrons and binding neglected); monatomic gas in contact with a thermostat: number per Bohr volume and kT/Rydberg fixed; n times the thermal wavelength cubed far below 1",
+      "why": "S/(Nk)+ln(n lambda^3)=5/2 does not move. The shift of (3/2) d ln(m/m_e) per atom is measured against the electron's length and energy, brought in from outside.",
+      "responses": [
+        {
+          "of": "exp(S/(Nk)) n lambda^3 e^(-5/2)",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "exp(S/(Nk)), states per atom",
+          "v": "3*(fp-1)/2",
+          "L": "3*(1-fp)/2",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "S/(Nk), with s its value",
+          "v": "3*(fp-1)/(2*s)",
+          "L": "3*(1-fp)/(2*s)",
+          "M": "0",
+          "dim": "0"
+        }
+      ],
+      "note": "experiments/R308/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R308/review.md",
+        "2": "experiments/R308/review.md",
+        "3": "experiments/R314/review.md"
+      },
+      "silent_on": "entropy of a gas, the state counting in cells of size h^3, the second law and any measure on states"
+    }
+  },
+  {
+    "id": "LAW-000021",
+    "alias": "D5-01",
+    "source": "translation/D5.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D5-01",
+      "title": "Rydberg energy",
+      "formula": "E_n=-\\frac{\\alpha^2 m_r}{2n^2},\\quad m_r=\\frac{m_e m_p}{m_e+m_p}",
+      "objective": "$E_n/(m_e)=-\\alpha^2/(2n^2(1+m_e/m_p))$. Same line in D and H: $\\nu_D/\\nu_H=(1+m_e/m_p)/(1+m_e/m_d)$.",
+      "reader": "matter",
+      "status": "RESPONDS",
+      "held": "α, Yukawa couplings, pure numbers (including g_e) and M fixed; v and Λ (three-flavour strong scale) independent, as in STO S2; local share fp of nucleon mass follows v; deuteron taken to have the nucleon share fp; nuclear size, recoil beyond reduced mass and QED left out",
+      "why": "The H over D ratio of one line moves with v/Λ, suppressed by about m_e/(2 m_p); its excess over 1 moves at order one. STO gives no premise for the level law itself (no quantum rules); only the mass ratios come from S2.",
+      "responses": [
+        {
+          "of": "Rydberg energy of H",
+          "v": "1-(1-fp)*mup",
+          "L": "(1-fp)*mup",
+          "M": "0",
+          "dim": "1"
+        },
+        {
+          "of": "nu_D/nu_H, same line",
+          "v": "(1-fp)*(mup-mud)",
+          "L": "-(1-fp)*(mup-mud)",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "nu_D/nu_H - 1",
+          "v": "(1-fp)*(1-mud)",
+          "L": "-(1-fp)*(1-mud)",
+          "M": "0",
+          "dim": "0"
+        }
+      ],
+      "note": "experiments/R302/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R302/review.md",
+        "2": "experiments/R302/review.md",
+        "3": "experiments/R314/review.md"
+      },
+      "silent_on": "the Coulomb–Schrödinger level law and the value of ħ"
+    }
+  },
+  {
+    "id": "LAW-000022",
+    "alias": "D5-02",
+    "source": "translation/D5.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D5-02",
+      "title": "Bohr radius",
+      "formula": "a=\\frac{1}{\\alpha m_r}",
+      "objective": "$a\\,m_p=(1+m_p/m_e)/\\alpha$. $a\\,m_e=(1+m_e/m_p)/\\alpha$.",
+      "reader": "matter",
+      "status": "RESPONDS",
+      "held": "α, Yukawa couplings, pure numbers (including g_e) and M fixed; v and Λ (three-flavour strong scale) independent, as in STO S2; local share fp of nucleon mass follows v; nuclear size and QED left out",
+      "why": "The atom's size in proton Compton lengths is the mass ratio over α and moves at order one. In electron Compton lengths it is 1/α up to the reduced-mass term. The law behind a is not supplied by STO.",
+      "responses": [
+        {
+          "of": "Bohr radius of H",
+          "v": "-1+(1-fp)*mup",
+          "L": "-(1-fp)*mup",
+          "M": "0",
+          "dim": "-1"
+        },
+        {
+          "of": "a_H m_p",
+          "v": "-(1-fp)*(1-mup)",
+          "L": "(1-fp)*(1-mup)",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "a_H m_e",
+          "v": "(1-fp)*mup",
+          "L": "-(1-fp)*mup",
+          "M": "0",
+          "dim": "0"
+        }
+      ],
+      "note": "experiments/R302/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R302/review.md",
+        "2": "experiments/R302/review.md"
+      },
+      "silent_on": "the quantum ground state that fixes a = 1/(αm_r)"
+    }
+  },
+  {
+    "id": "LAW-000023",
+    "alias": "D5-03",
+    "source": "translation/D5.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D5-03",
+      "title": "Fine structure",
+      "formula": "\\Delta E_{2P_{3/2}-2P_{1/2}}=\\frac{\\alpha^4 m_r}{32}",
+      "objective": "$\\Delta E_{fs}/|E_1|=\\alpha^2/16$ at leading order; both scale with the reduced mass $m_r$.",
+      "reader": "matter",
+      "status": "SILENT",
+      "held": "α, Yukawa couplings, pure numbers (including g_e) and M fixed; v and Λ (three-flavour strong scale) independent, as in STO S2; local share fp of nucleon mass follows v; leading order in Zα and m_e/m_p; QED left out",
+      "why": "The ratio to the gross structure is fixed because both scale with the reduced mass at fixed α. STO has no fine-structure law.",
+      "responses": [
+        {
+          "of": "fine-structure splitting of H",
+          "v": "1-(1-fp)*mup",
+          "L": "(1-fp)*mup",
+          "M": "0",
+          "dim": "1"
+        },
+        {
+          "of": "splitting / Rydberg energy",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        }
+      ],
+      "note": "experiments/R302/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R302/review.md",
+        "2": "experiments/R302/review.md",
+        "3": "experiments/R314/review.md"
+      },
+      "silent_on": "the Dirac fine-structure law and the factor α²/16"
+    }
+  },
+  {
+    "id": "LAW-000024",
+    "alias": "D5-04",
+    "source": "translation/D5.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D5-04",
+      "title": "Hyperfine splitting",
+      "formula": "E_{hf}=\\frac43\\,g_p\\,\\alpha^4\\,\\frac{m_e^2}{m_p}\\Big(1+\\frac{m_e}{m_p}\\Big)^{-3}(1+a_e)",
+      "objective": "$E_{hf}/|E_1|=\\tfrac83\\alpha^2 g_p (m_e/m_p)(1+m_e/m_p)^{-2}(1+a_e)$.",
+      "reader": "matter",
+      "status": "RESPONDS",
+      "held": "α, Yukawa couplings, pure numbers (including g_e) and M fixed; v and Λ (three-flavour strong scale) independent, as in STO S2; local share fp of nucleon mass follows v except the nuclear factor g_p (moment and size together), with d ln g_p = kg d ln(v/Λ), kg not computed here",
+      "why": "Hyperfine over optical moves as 1-fp+kg. It is not the difference of Higgs-made mass shares of two bodies (S2), so S2 alone does not give it: the unknown response of the nuclear factor enters.",
+      "responses": [
+        {
+          "of": "hyperfine energy of H",
+          "v": "2-fp+kg-3*(1-fp)*mup",
+          "L": "fp-1-kg+3*(1-fp)*mup",
+          "M": "0",
+          "dim": "1"
+        },
+        {
+          "of": "hyperfine / Rydberg energy",
+          "v": "1-fp+kg-2*(1-fp)*mup",
+          "L": "-(1-fp)-kg+2*(1-fp)*mup",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "hyperfine A / hyperfine B, two atoms, leading",
+          "v": "kga-kgb",
+          "L": "kgb-kga",
+          "M": "0",
+          "dim": "0"
+        }
+      ],
+      "note": "experiments/R302/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R302/review.md",
+        "2": "experiments/R302/review.md",
+        "3": "experiments/R307/review.md"
+      },
+      "silent_on": "the hyperfine law and the nuclear moment and size, with their dependence on quark masses and Λ"
+    }
+  },
+  {
+    "id": "LAW-000025",
+    "alias": "D5-05",
+    "source": "translation/D5.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D5-05",
+      "title": "Compton wavelength and frequency",
+      "formula": "\\bar\\lambda_C=\\frac{\\hbar}{mc},\\quad\\omega_C=\\frac{mc^2}{\\hbar}",
+      "objective": "$\\omega_C\\,\\tau$ is the Compton phase of a body over its proper time $\\tau$. Two kinds compare as $m_A/m_B$.",
+      "reader": "matter",
+      "status": "REWRITTEN",
+      "held": "α, Yukawa couplings, pure numbers (including g_e) and M fixed; v and Λ (three-flavour strong scale) independent, as in STO S2; local share fp of nucleon mass follows v; m of an atom includes its binding energy (STO E6, E6b); ħ taken as input",
+      "why": "The electron to proton frequency ratio m_e/m_p moves with v/Λ (S2). The Compton relation itself is restated by STO E3 (proper time = Compton phase times ħ/(mc²)), with P1; ħ is an input.",
+      "responses": [
+        {
+          "of": "electron Compton frequency",
+          "v": "1",
+          "L": "0",
+          "M": "0",
+          "dim": "1"
+        },
+        {
+          "of": "electron reduced Compton wavelength",
+          "v": "-1",
+          "L": "0",
+          "M": "0",
+          "dim": "-1"
+        },
+        {
+          "of": "H atom Compton frequency",
+          "v": "(fp*mp+me-Eb*(1-(1-fp)*mup))/(mp+me-Eb)",
+          "L": "(1-fp)*(mp-Eb*mup)/(mp+me-Eb)",
+          "M": "0",
+          "dim": "1"
+        },
+        {
+          "of": "m_e/m_p",
+          "v": "1-fp",
+          "L": "-(1-fp)",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "optical frequency / heavy-atom Compton frequency, leading",
+          "v": "1-fp",
+          "L": "-(1-fp)",
+          "M": "0",
+          "dim": "0"
+        }
+      ],
+      "note": "experiments/R302/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R302/review.md",
+        "2": "experiments/R302/review.md",
+        "3": "experiments/R307/review.md"
+      },
+      "silent_on": "the quantum rule that gives a rest mass the frequency mc²/ħ, the value of ħ, and Compton scattering"
+    }
+  },
+  {
+    "id": "LAW-000026",
+    "alias": "D6-01",
+    "source": "translation/D6.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D6-01",
+      "title": "Proton mass",
+      "formula": "m_p=a\\Lambda+b\\,v,\\qquad f_p=\\frac{\\partial\\ln m_p}{\\partial\\ln v}",
+      "objective": "$m_p/\\Lambda=F(v/\\Lambda)$, so $f_p=d\\ln F/d\\ln(v/\\Lambda)$. It holds two scales: $v$ (quark masses, also $m_e$) and $\\Lambda$. The observable is $m_e/m_p$. The straight line $a+b\\,v/\\Lambda$ is the expansion near today's value.",
+      "reader": "matter",
+      "status": "RESPONDS",
+      "held": "Low-energy three-flavour strong scale Λ, α, Yukawa couplings, pure numbers; electromagnetic mass neglected; reference: electron mass",
+      "why": "m_e/m_p moves as (v/Λ)^(1-fp). STO S2 and A2 use the form aΛ + bv as a premise; STO bridges (N5) quotes 0.048 (u and d sigma term only). With the strange quark, which also follows v, FLAG sigma terms give fp about 0.09 (2+1) to 0.11 (2+1+1).",
+      "responses": [
+        {
+          "of": "proton mass (not observable alone)",
+          "v": "fp",
+          "L": "1-fp",
+          "M": "0",
+          "dim": "1"
+        },
+        {
+          "of": "m_e/m_p",
+          "v": "1-fp",
+          "L": "fp-1",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "m_p/M_Planck",
+          "v": "fp",
+          "L": "1-fp",
+          "M": "-1",
+          "dim": "0"
+        }
+      ],
+      "note": "experiments/R303/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R303/review.md",
+        "2": "experiments/R303/review.md",
+        "3": "experiments/R307/review.md"
+      },
+      "silent_on": "the value of fp, a QCD matrix element"
+    }
+  },
+  {
+    "id": "LAW-000027",
+    "alias": "D6-02",
+    "source": "translation/D6.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D6-02",
+      "title": "Pion mass (Gell-Mann, Oakes, Renner)",
+      "formula": "m_\\pi^2 f_\\pi^2=-(m_u+m_d)\\,\\langle\\bar qq\\rangle",
+      "objective": "$(m_\\pi/f_\\pi)^2=c\\,(y_u+y_d)\\,v/\\Lambda$ with a pure number $c$. It holds two scales: $v$ (quark masses) and $\\Lambda$ (condensate and $f_\\pi$).",
+      "reader": "matter",
+      "status": "RESPONDS",
+      "held": "Low-energy three-flavour strong scale Λ, α, Yukawa couplings, pure numbers; leading chiral order; dependence of the condensate and f_pi on the strange mass neglected; electromagnetic mass of charged pions neglected; reference: the pion decay constant of the formula",
+      "why": "m_π/f_π moves as (v/Λ)^(1/2). The pion mass is not of the form aΛ + bv, but S2's ratio rule holds for it with f = 1/2. The proton and muon rows are extra.",
+      "responses": [
+        {
+          "of": "pion mass (not observable alone)",
+          "v": "1/2",
+          "L": "1/2",
+          "M": "0",
+          "dim": "1"
+        },
+        {
+          "of": "m_pi/f_pi",
+          "v": "1/2",
+          "L": "-1/2",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "m_pi/m_p",
+          "v": "1/2-fp",
+          "L": "fp-1/2",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "m_mu/m_pi",
+          "v": "1/2",
+          "L": "-1/2",
+          "M": "0",
+          "dim": "0"
+        }
+      ],
+      "note": "experiments/R303/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R303/review.md",
+        "2": "experiments/R303/review.md",
+        "3": "experiments/R323/review.md"
+      },
+      "silent_on": "chiral symmetry breaking and the relation itself"
+    }
+  },
+  {
+    "id": "LAW-000028",
+    "alias": "D6-03",
+    "source": "translation/D6.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D6-03",
+      "title": "Deuteron binding energy",
+      "formula": "B_d=m_p+m_n-m_d",
+      "objective": "$B_d/m_p=1+m_n/m_p-m_d/m_p$. It holds two scales: $v$ (light quark masses) and $\\Lambda$. Here $k_d=d\\ln B_d/d\\ln v$. Berengut et al. 2013 give $k_d=-0.86^{+0.45}_{-0.50}$ (light quark mass only).",
+      "reader": "matter",
+      "status": "RESPONDS",
+      "held": "Low-energy three-flavour strong scale Λ, α, Yukawa couplings, pure numbers; strange quark mass effect on the nuclear force neglected; reference: the proton mass of the formula",
+      "why": "B_d/m_p moves as kd - fp. This is not zero for the sourced estimate of kd (nuclear theory, not STO). The defining formula fixes no value of kd.",
+      "responses": [
+        {
+          "of": "B_d (not observable alone)",
+          "v": "kd",
+          "L": "1-kd",
+          "M": "0",
+          "dim": "1"
+        },
+        {
+          "of": "B_d/m_p",
+          "v": "kd-fp",
+          "L": "fp-kd",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "B_d/m_e",
+          "v": "kd-1",
+          "L": "1-kd",
+          "M": "0",
+          "dim": "0"
+        }
+      ],
+      "note": "experiments/R303/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R303/review.md",
+        "2": "experiments/R303/review.md"
+      },
+      "silent_on": "the nuclear force, so the value of kd"
+    }
+  },
+  {
+    "id": "LAW-000029",
+    "alias": "D6-04",
+    "source": "translation/D6.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D6-04",
+      "title": "Muon lifetime",
+      "formula": "\\frac1{\\tau_\\mu}=\\frac{G_F^2m_\\mu^5}{192\\pi^3},\\qquad G_F=\\frac1{\\sqrt2\\,v^2}",
+      "objective": "$m_\\mu\\tau_\\mu=1536\\pi^3/y_\\mu^4$ with $m_\\mu=y_\\mu v/\\sqrt2$, a pure number. In caesium seconds: $\\nu_{Cs}\\tau_\\mu\\propto (v/\\Lambda)^{1-f_p+k_g}$.",
+      "reader": "matter",
+      "status": "SILENT",
+      "held": "Low-energy three-flavour strong scale Λ, α, Yukawa couplings, pure numbers; tree level, electron mass neglected; reference: the muon mass of the formula; extra rows use the caesium and optical clocks, with k_g = response of the caesium nuclear g-factor",
+      "why": "m_mu tau_mu is a pure number and G_F and m_mu both carry only v, so the formula's own quantity does not respond. STO gives no premise for the law. The caesium row is extra: there the movement belongs to the clock.",
+      "responses": [
+        {
+          "of": "tau_mu (not observable alone)",
+          "v": "-1",
+          "L": "0",
+          "M": "0",
+          "dim": "-1"
+        },
+        {
+          "of": "nu_Cs tau_mu",
+          "v": "1-fp+kg",
+          "L": "fp-1-kg",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "nu_optical tau_mu",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "m_mu tau_mu",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "m_p tau_mu",
+          "v": "fp-1",
+          "L": "1-fp",
+          "M": "0",
+          "dim": "0"
+        }
+      ],
+      "note": "experiments/R303/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R303/review.md",
+        "2": "experiments/R303/review.md"
+      },
+      "silent_on": "the weak interaction (Fermi theory)"
+    }
+  },
+  {
+    "id": "LAW-000030",
+    "alias": "D6-05",
+    "source": "translation/D6.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D6-05",
+      "title": "Neutron-proton mass difference",
+      "formula": "m_n-m_p=q-e,\\qquad q\\propto (y_d-y_u)\\,v,\\quad e\\propto\\alpha\\Lambda",
+      "objective": "$(m_n-m_p)/m_p=(q-e)/m_p$, with $q$ the quark-mass part and $e$ the electromagnetic part (both positive). It holds two scales: $v$ in $q$ and $\\Lambda$ in $e$ and $m_p$.",
+      "reader": "matter",
+      "status": "RESPONDS",
+      "held": "Low-energy three-flavour strong scale Λ, α, Yukawa couplings, pure numbers; leading order in quark masses and α; dependence of the matrix element behind q on the strange mass neglected; reference: the proton mass of the formula",
+      "why": "(m_n - m_p)/m_p moves as q/(q-e) - fp, which is not zero. The difference has the S2 form with a negative Λ term, so f = q/(q-e) is above 1. The electron row is extra: e/(q-e) is about 0.6 to 0.7 (e = 0.76 MeV from Damour and Donoghue eq. 67; lattice BMW 2015 gives a QCD/QED split that implies 0.67).",
+      "responses": [
+        {
+          "of": "m_n - m_p (not observable alone)",
+          "v": "q/(q-e)",
+          "L": "-e/(q-e)",
+          "M": "0",
+          "dim": "1"
+        },
+        {
+          "of": "(m_n-m_p)/m_p",
+          "v": "q/(q-e)-fp",
+          "L": "fp-q/(q-e)",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "(m_n-m_p)/m_e",
+          "v": "e/(q-e)",
+          "L": "-e/(q-e)",
+          "M": "0",
+          "dim": "0"
+        }
+      ],
+      "note": "experiments/R303/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R303/review.md",
+        "2": "experiments/R303/review.md",
+        "3": "experiments/R314/review.md"
+      },
+      "silent_on": "the isospin split of the nucleon and its electromagnetic self-energy"
+    }
+  },
+  {
+    "id": "LAW-000031",
+    "alias": "D7-01",
+    "source": "translation/D7.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D7-01",
+      "title": "Chandrasekhar mass",
+      "formula": "M_\\star=C\\,\\dfrac{(\\hbar c/G)^{3/2}}{(\\mu_e m_p)^2}",
+      "objective": "The number of nucleons at the limit, $N_\\star=M_\\star/m_p=(C/\\mu_e^2)(M/m_p)^3$, with $M=G^{-1/2}$. $C$ and $\\mu_e$ are pure numbers.",
+      "reader": "matter",
+      "status": "RESPONDS",
+      "held": "α, Yukawa couplings, fp at the point of differentiation, composition μ_e; nucleon mass for every nucleon (binding, electron mass and neutron-proton difference neglected); for the radius also the mass fraction M_s/M_star",
+      "why": "The count of nucleons at the limit moves with m_p/M. The nucleon mass moves as in STO S2; the limit itself is imported.",
+      "responses": [
+        {
+          "of": "M_star",
+          "v": "-2*fp",
+          "L": "-2+2*fp",
+          "M": "3",
+          "dim": "1"
+        },
+        {
+          "of": "N_star = M_star/m_p",
+          "v": "-3*fp",
+          "L": "-3+3*fp",
+          "M": "3",
+          "dim": "0"
+        },
+        {
+          "of": "radius in Bohr radii at fixed M_s/M_star",
+          "v": "-fp",
+          "L": "-1+fp",
+          "M": "1",
+          "dim": "0"
+        },
+        {
+          "of": "compactness G M_s/R at fixed M_s/M_star",
+          "v": "1-fp",
+          "L": "-1+fp",
+          "M": "0",
+          "dim": "0"
+        }
+      ],
+      "note": "experiments/R304/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R304/review.md",
+        "2": "experiments/R304/review.md"
+      },
+      "silent_on": "degenerate electron gas, gravitational support and the existence of a limit"
+    }
+  },
+  {
+    "id": "LAW-000032",
+    "alias": "D7-02",
+    "source": "translation/D7.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D7-02",
+      "title": "Luminosity and lifetime of a main-sequence star",
+      "formula": "L\\sim\\dfrac{G^4 m_p^5 M_s^3}{\\sigma_T},\\qquad t\\sim\\dfrac{f\\,N Q}{L}",
+      "objective": "Power per electronic tick squared, $L/m_e^2\\propto\\alpha^{-2}N^3(m_p/M)^8$ (ħ = c = 1). Lifetime in electronic ticks, $m_e t\\propto \\alpha^2 f (Q/m_e) N^{-2}(M/m_p)^8$ up to pure numbers.",
+      "reader": "both",
+      "status": "RESPONDS",
+      "held": "α, Yukawa couplings, fp at the point of differentiation, nucleon number N, composition, burnt fraction f; the same regime (ideal gas, radiative, Thomson opacity, hydrogen burning) before and after; kn = d ln Q / d ln(v/Λ) of the energy Q released per nucleon is unknown; the last row holds M_s/M_star instead of N",
+      "why": "Lifetime in ticks and luminosity in units of the electron clock both move with the ratios. The stellar structure is imported; STO supplies the two-origin masses only (S2).",
+      "responses": [
+        {
+          "of": "L",
+          "v": "2+8*fp",
+          "L": "8-8*fp",
+          "M": "-8",
+          "dim": "2"
+        },
+        {
+          "of": "L/m_e^2",
+          "v": "8*fp",
+          "L": "8-8*fp",
+          "M": "-8",
+          "dim": "0"
+        },
+        {
+          "of": "L/L_Eddington",
+          "v": "6*fp",
+          "L": "6-6*fp",
+          "M": "-6",
+          "dim": "0"
+        },
+        {
+          "of": "lifetime in electronic ticks",
+          "v": "kn-1-8*fp",
+          "L": "-7-kn+8*fp",
+          "M": "8",
+          "dim": "0"
+        },
+        {
+          "of": "lifetime/Eddington time at fixed M_s/M_star",
+          "v": "kn-fp",
+          "L": "-kn+fp",
+          "M": "0",
+          "dim": "0"
+        }
+      ],
+      "note": "experiments/R304/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R304/review.md",
+        "2": "experiments/R304/review.md"
+      },
+      "silent_on": "stellar structure: hydrostatic support of this star, radiative diffusion, opacity and nuclear burning"
+    }
+  },
+  {
+    "id": "LAW-000033",
+    "alias": "D7-03",
+    "source": "translation/D7.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D7-03",
+      "title": "Hawking temperature and lifetime",
+      "formula": "k_BT=\\dfrac{\\hbar c^3}{8\\pi G M_h},\\qquad t=\\dfrac{M_h^3}{3gM^4}\\ (\\hbar=c=1)",
+      "objective": "$S\\,(k_BT/M c^2)^2=1/16\\pi$ with $S=4\\pi (M_h/M)^2$. For a hole formed from $N$ nucleons, $M_h=Nm_p$: $k_BT/m_ec^2=M^2/(8\\pi N m_p m_e)$; lifetime in its own ticks $N^4(m_p/M)^4/4g$.",
+      "reader": "both",
+      "status": "REWRITTEN",
+      "held": "α, Yukawa couplings, fp at the point of differentiation, nucleon number N at formation with M_h = N m_p (collapse losses neglected), the emission coefficient g. This compares worlds with different constant scales, not one hole while scales drift",
+      "why": "STO E5, E5b, E5c restate the lifetime as a pure number of M_h/M in the hole's own ticks. The temperature and entropy are not stated by STO. The rows that move need an outside premise on how the hole was made (M_h = N m_p) or an outside electronic unit.",
+      "responses": [
+        {
+          "of": "T",
+          "v": "-fp",
+          "L": "-1+fp",
+          "M": "2",
+          "dim": "1"
+        },
+        {
+          "of": "T/m_e",
+          "v": "-1-fp",
+          "L": "-1+fp",
+          "M": "2",
+          "dim": "0"
+        },
+        {
+          "of": "entropy S",
+          "v": "2*fp",
+          "L": "2-2*fp",
+          "M": "-2",
+          "dim": "0"
+        },
+        {
+          "of": "lifetime in the hole's own ticks",
+          "v": "4*fp",
+          "L": "4-4*fp",
+          "M": "-4",
+          "dim": "0"
+        },
+        {
+          "of": "lifetime in electronic ticks",
+          "v": "1+3*fp",
+          "L": "3-3*fp",
+          "M": "-4",
+          "dim": "0"
+        }
+      ],
+      "note": "experiments/R304/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R304/review.md",
+        "2": "experiments/R304/review.md"
+      },
+      "silent_on": "Hawking emission, the Hawking temperature and the horizon entropy (imported; E5 to E5c restate the lifetime only), and how a hole's mass is set"
+    }
+  },
+  {
+    "id": "LAW-000034",
+    "alias": "D7-04",
+    "source": "translation/D7.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D7-04",
+      "title": "Eddington luminosity and time",
+      "formula": "L_E=\\dfrac{4\\pi G M_s m_p c}{\\sigma_T},\\qquad t_E=\\dfrac{M_s c^2}{L_E}=\\dfrac{\\sigma_T c}{4\\pi G m_p}",
+      "objective": "$L_E/m_e^2=(3/2\\alpha^2)\\,N(m_p/M)^2$ and $m_et_E=(2\\alpha^2/3)\\,M^2/(m_em_p)$ with ħ = c = 1, pure hydrogen.",
+      "reader": "both",
+      "status": "RESPONDS",
+      "held": "α, Yukawa couplings, fp at the point of differentiation, nucleon number N of the accretor, one proton per electron, photon energy far below m_e",
+      "why": "The Eddington time counted in electronic ticks is M²/(m_e m_p) and moves with the ratios. STO supplies the masses (S2), not the force balance.",
+      "responses": [
+        {
+          "of": "L_E",
+          "v": "2+2*fp",
+          "L": "2-2*fp",
+          "M": "-2",
+          "dim": "2"
+        },
+        {
+          "of": "L_E/m_e^2",
+          "v": "2*fp",
+          "L": "2-2*fp",
+          "M": "-2",
+          "dim": "0"
+        },
+        {
+          "of": "t_E",
+          "v": "-2-fp",
+          "L": "-1+fp",
+          "M": "2",
+          "dim": "-1"
+        },
+        {
+          "of": "t_E in electronic ticks",
+          "v": "-1-fp",
+          "L": "-1+fp",
+          "M": "2",
+          "dim": "0"
+        }
+      ],
+      "note": "experiments/R304/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R304/review.md",
+        "2": "experiments/R304/review.md"
+      },
+      "silent_on": "Thomson scattering, radiation force and Newtonian attraction"
+    }
+  },
+  {
+    "id": "LAW-000035",
+    "alias": "D7-05",
+    "source": "translation/D7.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D7-05",
+      "title": "Heaviest neutron star, scaling only",
+      "formula": "M_{\\max}=C_n\\,\\dfrac{(\\hbar c/G)^{3/2}}{m_p^2}\\ \\ \\text{(premise A)},\\qquad M_{\\max}=\\dfrac{M^3}{\\Lambda^2}F\\!\\left(\\dfrac{v}{\\Lambda}\\right)\\ \\text{(general)}",
+      "objective": "$M_{\\max}/m_p=(M/m_p)^3$ times a pure number under premise A: the equation of state has one mass scale, the nucleon mass. Without it the factor depends on $v/\\Lambda$; $k_h=d\\ln(M_{\\max}/M^3\\Lambda^{-2})/d\\ln(v/\\Lambda)$ is unknown ($k_h=-2f_p$ under A).",
+      "reader": "both",
+      "status": "RESPONDS",
+      "held": "α, Yukawa couplings, fp at the point of differentiation; cold, static, non-rotating star; unknown strong-interaction responses kh (maximum mass) and kc (compactness at the maximum), with kc = 0 and kh = -2 fp under premise A",
+      "why": "The number of nucleons at the maximum moves with M/Λ whatever the unknown kh is. STO E9, E9b, E10 describe balance and clocks inside a given star and give no maximum.",
+      "responses": [
+        {
+          "of": "M_max",
+          "v": "kh",
+          "L": "-2-kh",
+          "M": "3",
+          "dim": "1"
+        },
+        {
+          "of": "M_max/m_p",
+          "v": "kh-fp",
+          "L": "-3-kh+fp",
+          "M": "3",
+          "dim": "0"
+        },
+        {
+          "of": "M_max/M_star (white dwarf)",
+          "v": "kh+2*fp",
+          "L": "-kh-2*fp",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "compactness at the maximum",
+          "v": "kc",
+          "L": "-kc",
+          "M": "0",
+          "dim": "0"
+        }
+      ],
+      "note": "experiments/R304/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R304/review.md",
+        "2": "experiments/R304/review.md"
+      },
+      "silent_on": "the equation of state of dense matter and the existence of a maximum mass"
+    }
+  },
+  {
+    "id": "LAW-000036",
+    "alias": "D8-01",
+    "source": "translation/D8.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D8-01",
+      "title": "Friedmann equation",
+      "formula": "H^2=\\dfrac{8\\pi G}{3}\\rho-\\dfrac{K}{a^2}+\\dfrac{\\Lambda}{3}",
+      "objective": "With $\\mathcal H=d\\ln(am_e)/(m_e\\,dt)$: $\\mathcal H^2=\\frac{8\\pi}{3}\\,\\frac{\\rho}{m_e^4}\\Big(\\frac{m_e}{M}\\Big)^2-\\frac{K}{(am_e)^2}+\\frac{\\Lambda}{3m_e^2}$, $G=M^{-2}$, $\\hbar=c=1$. This is exact only for constant ratios.",
+      "reader": "both",
+      "status": "RESPONDS",
+      "held": "α, Yukawa couplings, fp at the point of differentiation; ratios constant within the epoch; K=Λ=0 in the rows; dust: nucleon number per Bohr volume (dark matter not included); radiation: T/m_e and the species content",
+      "why": "The expansion rate counted by an atomic clock moves with the scale ratios at fixed matter content. STO E1 to E2 and E11 give the change of frame and L16 recovers dust Friedmann with Einstein gravity assumed.",
+      "responses": [
+        {
+          "of": "H/m_e, nucleon dust at fixed number per Bohr volume",
+          "v": "(1+fp)/2",
+          "L": "(1-fp)/2",
+          "M": "-1",
+          "dim": "0"
+        },
+        {
+          "of": "H/m_e, radiation at fixed T/m_e",
+          "v": "1",
+          "L": "0",
+          "M": "-1",
+          "dim": "0"
+        },
+        {
+          "of": "density parameter 8 pi G rho/(3 H^2)",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "H, same dust (not observable alone)",
+          "v": "(3+fp)/2",
+          "L": "(1-fp)/2",
+          "M": "-1",
+          "dim": "1"
+        }
+      ],
+      "note": "experiments/R305/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R305/review.md",
+        "2": "experiments/R305/review.md"
+      },
+      "silent_on": "the field equation behind the law; L16, E7 and T5 assume Einstein's equations."
+    }
+  },
+  {
+    "id": "LAW-000037",
+    "alias": "D8-02",
+    "source": "translation/D8.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D8-02",
+      "title": "Cosmological redshift",
+      "formula": "1+z=\\dfrac{a_{obs}}{a_{em}}",
+      "objective": "$1+z=\\dfrac{a_o\\,m(o)}{a_e\\,m(e)}$ for one common mass scale $m$. Both inputs, $a_o/a_e$ and the scale of matter at $o$ and $e$, are in this one ratio.",
+      "reader": "both",
+      "status": "REWRITTEN",
+      "held": "α, Yukawa couplings, fp at the point of differentiation; first row: the input a_o m(o)/(a_e m(e)). Extra rows hold instead a_o/a_e in the metric with constant Planck mass and today's scales, with v, Λ, M the values at emission; kp = d ln g_p/d ln(v/Λ); line shifts from motion and gravity left out",
+      "why": "STO E11 states it: the redshift is the ratio of the scale of matter between observation and emission. Counted against the references in that ratio, one line has no response. The extra rows bring in the Planck mass or a second line kind (S2); they move only if the scales at emission differed.",
+      "responses": [
+        {
+          "of": "(1+z_opt) a_e m_e(e)/(a_o m_e(o))",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "extra row: 1+z of an optical line at fixed a_o/a_e in Planck units",
+          "v": "-1",
+          "L": "0",
+          "M": "1",
+          "dim": "0"
+        },
+        {
+          "of": "extra row: (1+z_rot)/(1+z_opt), molecular rotation against optical",
+          "v": "-(1-fp)",
+          "L": "1-fp",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "extra row: (1+z_21)/(1+z_opt), hydrogen hyperfine against optical",
+          "v": "-(1-fp+kp)",
+          "L": "1-fp+kp",
+          "M": "0",
+          "dim": "0"
+        }
+      ],
+      "note": "experiments/R305/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R305/review.md",
+        "2": "experiments/R305/review.md",
+        "3": "experiments/R307/review.md"
+      }
+    }
+  },
+  {
+    "id": "LAW-000038",
+    "alias": "D8-03",
+    "source": "translation/D8.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D8-03",
+      "title": "Recombination temperature (Saha)",
+      "formula": "\\dfrac{x^2}{1-x}=\\dfrac{1}{n_b}\\Big(\\dfrac{\\mu T}{2\\pi}\\Big)^{3/2}e^{-B/T},\\quad n_b=\\eta\\,\\dfrac{2\\zeta(3)}{\\pi^2}T^3",
+      "objective": "With $y=B/T$, $B=\\alpha^2\\mu/2$: $\\dfrac{x^2}{1-x}=\\dfrac{\\sqrt\\pi}{4\\sqrt2\\,\\zeta(3)\\,\\eta}\\Big(\\dfrac{2y}{\\alpha^2}\\Big)^{3/2}e^{-y}$. So $T_{rec}=\\alpha^2\\mu/(2y_*)$ exactly; $\\mu$ is the reduced electron mass.",
+      "reader": "both",
+      "status": "SILENT",
+      "held": "ionised fraction x, baryon-to-photon ratio η, α, Yukawa couplings, fp at the point of differentiation. Extra rows: also today's photon temperature T_0 in Planck units (and today's m_e), with v, Λ, M the values at recombination; d = m_e/(m_e+m_p)",
+      "why": "The formula fixes T_rec against the binding energy B, and T_rec/B has no response; at fixed η the Saha logarithm does not respond at all. No STO proposition states Saha. The extra rows use m_e (only the reduced-mass term, about 1/1836) or today's temperature, which the formula does not contain.",
+      "responses": [
+        {
+          "of": "T_rec/B",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "extra row: 1+z_rec = T_rec/T_0 at fixed T_0/M",
+          "v": "1-d*(1-fp)",
+          "L": "d*(1-fp)",
+          "M": "-1",
+          "dim": "0"
+        },
+        {
+          "of": "extra row: T_rec/m_e at recombination",
+          "v": "-d*(1-fp)",
+          "L": "d*(1-fp)",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "T_rec (not observable alone)",
+          "v": "1-d*(1-fp)",
+          "L": "d*(1-fp)",
+          "M": "0",
+          "dim": "1"
+        }
+      ],
+      "note": "experiments/R305/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R305/review.md",
+        "2": "experiments/R305/review.md"
+      },
+      "silent_on": "the Saha equation, thermal statistics and the non-equilibrium kinetics of last scattering."
+    }
+  },
+  {
+    "id": "LAW-000039",
+    "alias": "D8-04",
+    "source": "translation/D8.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D8-04",
+      "title": "Primordial helium: neutron freeze-out",
+      "formula": "\\Big(\\dfrac np\\Big)_f=e^{-Q/T_f},\\quad G_F^2T_f^5\\sim\\dfrac{T_f^2}{M},\\quad Y_p\\simeq\\dfrac{2(n/p)}{1+n/p}",
+      "objective": "$x=Q/T_f=C\\,(Q/v)\\,(M/v)^{1/3}$ with $C$ a pure number; $(n/p)_f=e^{-x}$.",
+      "reader": "matter",
+      "status": "RESPONDS",
+      "held": "α, Yukawa couplings, g_A, V_ud, number of light species; q = share of Q = m_n - m_p that follows v (quark masses), electromagnetic share 1-q follows Λ; x = Q/T_f and Y at the point of differentiation; decay after freeze-out left out; high-temperature weak rate (corrections in Q/T and m_e/T left out, not small at freeze-out)",
+      "why": "Q/T_f is a pure number that moves with v/Λ and v/M. STO D1 uses the radiation-era rate T^2/M; it has no weak rate and no neutron-proton difference.",
+      "responses": [
+        {
+          "of": "Q/T_f",
+          "v": "q-4/3",
+          "L": "1-q",
+          "M": "1/3",
+          "dim": "0"
+        },
+        {
+          "of": "(n/p) at freeze-out",
+          "v": "-x*(q-4/3)",
+          "L": "-x*(1-q)",
+          "M": "-x/3",
+          "dim": "0"
+        },
+        {
+          "of": "Y from freeze-out n/p, decay left out",
+          "v": "-(1-Y/2)*x*(q-4/3)",
+          "L": "-(1-Y/2)*x*(1-q)",
+          "M": "-(1-Y/2)*x/3",
+          "dim": "0"
+        },
+        {
+          "of": "T_f (not observable alone)",
+          "v": "4/3",
+          "L": "0",
+          "M": "-1/3",
+          "dim": "1"
+        },
+        {
+          "of": "Q (not observable alone)",
+          "v": "q",
+          "L": "1-q",
+          "M": "0",
+          "dim": "1"
+        }
+      ],
+      "note": "experiments/R305/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R305/review.md",
+        "2": "experiments/R305/review.md",
+        "3": "experiments/R313/review.md"
+      },
+      "silent_on": "the weak rate, the freeze-out criterion, the neutron-proton difference and nuclear reactions."
+    }
+  },
+  {
+    "id": "LAW-000040",
+    "alias": "D8-05",
+    "source": "translation/D8.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D8-05",
+      "title": "Closure of the cosmological constant",
+      "formula": "\\Lambda=\\dfrac{\\kappa\\langle T\\rangle}{4}",
+      "objective": "Dust: $\\Lambda/m^2=-2\\pi\\,(\\langle\\rho\\rangle/m^4)\\,(m/M)^2$, $\\kappa=8\\pi/M^2$. Closed self-consistent history: $u=|\\Lambda|a_{max}^2/(3k)$ solves $3(1+u)J_1=8J_2$, $J_n=\\int_0^1 a^n\\,da/\\sqrt{a(1-a)(ua^2+ua+1+u)}$.",
+      "reader": "matter",
+      "status": "RESPONDS",
+      "held": "α, Yukawa couplings, fp at the point of differentiation; first and last rows: history average of the nucleon number per Bohr volume; second row: closed dust history, a_max and k; all dust taken as nucleons (dark matter response unknown)",
+      "why": "This is STO's own closure (T4, C1, postulate O5), not established physics. Λ against an atomic scale moves with the ratios at fixed matter content; the self-consistent |Λ|a_max^2/k of H3 is a pure number that does not move.",
+      "responses": [
+        {
+          "of": "Λ/m_e^2 at fixed mean nucleon number per Bohr volume",
+          "v": "1+fp",
+          "L": "1-fp",
+          "M": "-2",
+          "dim": "0"
+        },
+        {
+          "of": "|Λ| a_max^2/k, self-consistent closed dust history",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "Λ, held as first row (not observable alone)",
+          "v": "3+fp",
+          "L": "1-fp",
+          "M": "-2",
+          "dim": "2"
+        }
+      ],
+      "note": "experiments/R305/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R305/review.md",
+        "2": "experiments/R305/review.md"
+      }
+    }
+  },
+  {
+    "id": "LAW-000041",
+    "alias": "D9-01",
+    "source": "translation/D9.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D9-01",
+      "title": "Density of a solid",
+      "formula": "\\rho=\\frac{Z_c\\,m_{\\rm at}}{V_c},\\qquad V_c\\propto a_0^3",
+      "objective": "$\\rho/m_e^4=\\alpha^3\\,(m_{\\rm at}/m_e)\\,n$, with $n=Z_c a_0^3/V_c$ a pure structure number ($\\hbar=c=1$, $Z_c$ atoms in the cell of volume $V_c$). The scales enter through $m_{\\rm at}/m_e$.",
+      "reader": "matter",
+      "status": "RESPONDS",
+      "held": "alpha, Yukawa couplings, pure numbers, strong-interaction pure numbers; same crystal phase and isotopes, zero temperature and pressure; binding and electron mass in the atom neglected; reference m_e^4",
+      "why": "Counted against the electronic unit m_e^4, the density is the atomic mass over the electron mass, which moves with v/Lambda. Against another solid it does not move at this order.",
+      "silent_on": "why a solid has a spacing of a few Bohr radii (the many-electron Schroedinger problem and the existence of the crystal)",
+      "responses": [
+        {
+          "of": "rho/m_e^4",
+          "v": "fp-1",
+          "L": "1-fp",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "density ratio of two solids (leading order)",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "rho (not observable alone)",
+          "v": "3+fp",
+          "L": "1-fp",
+          "M": "0",
+          "dim": "4"
+        }
+      ],
+      "note": "experiments/R306/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R306/review.md",
+        "2": "experiments/R306/review.md",
+        "3": "experiments/R314/review.md"
+      }
+    }
+  },
+  {
+    "id": "LAW-000042",
+    "alias": "D9-02",
+    "source": "translation/D9.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D9-02",
+      "title": "Speed of sound",
+      "formula": "c_s=\\sqrt{C/\\rho}",
+      "objective": "$c_s/c=s\\,\\alpha\\sqrt{m_e/m_{\\rm at}}$, $s$ a pure number of the structure and mode. A mechanical resonator of $N$ cells has $f/\\nu_{\\rm opt}\\propto\\sqrt{m_e/m_{\\rm at}}/N$ against an electronic optical clock $\\nu_{\\rm opt}$.",
+      "reader": "both",
+      "status": "RESPONDS",
+      "held": "alpha, Yukawa couplings, pure numbers, strong-interaction pure numbers; same crystal, mode, isotopes and number of cells; zero temperature; leading Born-Oppenheimer order",
+      "why": "c_s/c counts the electron mass against the atomic mass, so it moves with half the response of m_e/m_p. STO states no proposition about sound.",
+      "silent_on": "lattice dynamics: the Born-Oppenheimer separation and elasticity",
+      "responses": [
+        {
+          "of": "c_s/c",
+          "v": "(1-fp)/2",
+          "L": "(fp-1)/2",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "quartz-type resonator frequency / optical clock frequency",
+          "v": "(1-fp)/2",
+          "L": "(fp-1)/2",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "resonator frequency (not observable alone)",
+          "v": "(3-fp)/2",
+          "L": "(fp-1)/2",
+          "M": "0",
+          "dim": "1"
+        }
+      ],
+      "note": "experiments/R306/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R306/review.md",
+        "2": "experiments/R306/review.md"
+      }
+    }
+  },
+  {
+    "id": "LAW-000043",
+    "alias": "D9-03",
+    "source": "translation/D9.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D9-03",
+      "title": "Josephson and von Klitzing constants",
+      "formula": "K_J=\\frac{2e}{h},\\qquad R_K=\\frac{h}{e^2},\\qquad K_J^2R_K=\\frac4h",
+      "objective": "$R_K c\\,\\varepsilon_0=1/(2\\alpha)$; in natural units $K_J=e/\\pi=\\sqrt{4\\pi\\alpha}/\\pi$. Pure numbers with no scale in them. A Kibble balance uses them to give $mc^2/(h\\nu_{\\rm Cs})$ for a body.",
+      "reader": "both",
+      "status": "SILENT",
+      "held": "alpha (so e in natural units); Yukawa couplings, strong-interaction pure numbers; for the mass rows: same artefact atoms, binding neglected, caesium nuclear g-factor response kg unknown",
+      "why": "The two constants do not move at fixed alpha, and no STO proposition states the laws behind them. The rows for an artefact mass concern the body weighed by a balance, not the constants.",
+      "silent_on": "the Josephson relation, the quantized Hall conductance and the charge of the pair",
+      "responses": [
+        {
+          "of": "R_K c eps0",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "K_J in natural units",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "artefact mass / (h nu_Cs/c^2): artefact read in SI kilograms",
+          "v": "2*fp-2-kg",
+          "L": "2-2*fp+kg",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "artefact mass / (h nu_opt/c^2), electronic optical clock",
+          "v": "fp-1",
+          "L": "1-fp",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "nu_Cs (not observable alone)",
+          "v": "2-fp+kg",
+          "L": "fp-1-kg",
+          "M": "0",
+          "dim": "1"
+        }
+      ],
+      "note": "experiments/R306/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R306/review.md",
+        "2": "experiments/R306/review.md",
+        "3": "experiments/R314/review.md"
+      }
+    }
+  },
+  {
+    "id": "LAW-000044",
+    "alias": "D9-04",
+    "source": "translation/D9.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D9-04",
+      "title": "Elastic modulus (Hooke's law)",
+      "formula": "\\sigma=C\\,\\varepsilon,\\qquad C\\sim\\frac{\\alpha^2m_e}{a_0^3}",
+      "objective": "$C/m_e^4=\\alpha^5\\,\\kappa$, $\\kappa$ a pure number of the structure ($\\hbar=c=1$); strain and Poisson's ratio are pure. A solid length against an optical wavelength, $L\\,\\nu_{\\rm opt}/c$, and a cavity resonance against an optical clock carry no scale either.",
+      "reader": "matter",
+      "status": "SILENT",
+      "held": "alpha, Yukawa couplings, pure numbers, strong-interaction pure numbers; same crystal, zero temperature, leading Born-Oppenheimer order; slow change (below the mechanical resonances); reference m_e^4",
+      "why": "Against the electronic unit the modulus does not move, and STO has no premise for Hooke's law or for electronic binding. Against rho c^2 it would move: that is card D9-02.",
+      "silent_on": "Hooke's law and the electronic origin of the elastic constants",
+      "responses": [
+        {
+          "of": "C/m_e^4",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "solid length x optical clock frequency / c",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "cavity resonance / optical clock frequency",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "C (not observable alone)",
+          "v": "4",
+          "L": "0",
+          "M": "0",
+          "dim": "4"
+        },
+        {
+          "of": "solid length (not observable alone)",
+          "v": "-1",
+          "L": "0",
+          "M": "0",
+          "dim": "-1"
+        }
+      ],
+      "note": "experiments/R306/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R306/review.md",
+        "2": "experiments/R306/review.md"
+      }
+    }
+  },
+  {
+    "id": "LAW-000045",
+    "alias": "D9-05",
+    "source": "translation/D9.json",
+    "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+    "card": {
+      "id": "D9-05",
+      "title": "Superconducting gap",
+      "formula": "\\Delta\\simeq 2\\hbar\\omega_D\\,e^{-1/\\lambda_{\\rm eff}}",
+      "objective": "$\\Delta/(\\alpha^2m_ec^2)=F(\\alpha,\\;m_e/m_{\\rm at})$; $d\\ln F=\\beta_i\\,d\\ln(m_e/m_{\\rm at})$ with $\\beta_i$ the isotope exponent of the gap. $2\\Delta/k_BT_c$ is pure in weak coupling.",
+      "reader": "matter",
+      "status": "RESPONDS",
+      "held": "alpha, Yukawa couplings, pure numbers, strong-interaction pure numbers; same material and isotopes, zero pressure, phonon pairing, all nuclear masses scaled together; bi is the isotope exponent of the gap, material dependent and not taken from any opened source; equal to the measured T_c exponent only if 2 Delta/(k T_c) does not change with mass",
+      "why": "For phonon pairing the gap over an electronic energy depends on m_e over the atomic mass. The size is bi(1-fp) with bi unknown here; it vanishes if bi = 0.",
+      "silent_on": "pairing, the BCS law and the value of the effective coupling",
+      "responses": [
+        {
+          "of": "Delta / (alpha^2 m_e)",
+          "v": "bi*(1-fp)",
+          "L": "-bi*(1-fp)",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "Delta / Debye frequency (coupling response, unknown)",
+          "v": "(bi-1/2)*(1-fp)",
+          "L": "-(bi-1/2)*(1-fp)",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "2 Delta / (k T_c), weak coupling",
+          "v": "0",
+          "L": "0",
+          "M": "0",
+          "dim": "0"
+        },
+        {
+          "of": "Delta (not observable alone)",
+          "v": "1+bi*(1-fp)",
+          "L": "-bi*(1-fp)",
+          "M": "0",
+          "dim": "1"
+        }
+      ],
+      "note": "experiments/R306/NOTES.md",
+      "reviewed": {
+        "1": "experiments/R306/review.md",
+        "2": "experiments/R306/review.md",
+        "3": "experiments/R323/review.md"
+      }
+    }
+  }
+]
