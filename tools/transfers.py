@@ -32,6 +32,11 @@ def packet_rows(packet, addresses, prior, fetch):
     reference = packet['evidence']
     common = {f: digest(fetch(reference, experiment + f))
               for f in ('PLAN.md', 'NOTES.md', 'check.py', 'results.txt')}
+    if packet['packet'] == 'R598':
+        for name in ('TRANSFER-PLAN.md', 'TRANSFER.md', 'transfer.py', 'transfer.txt',
+                     'review-decision.md', 'review-source.md', 'review-molecule.md',
+                     'review-price.md'):
+            common[name] = digest(fetch(reference, experiment + name))
     seen = set()
     rows = []
     for decision in packet['decisions']:
@@ -76,6 +81,12 @@ def build(campaign, prior, fetch):
         'Five follow-up dossiers. Every extension awaits its owner. Challenges are internal and scoped. '
         'Historical review stages stay pinned. A recheck suspends the local interpretation.', '',
     ]
+    if packet['packet'] == 'R598':
+        lines += [f"[Terrestrial decision]({base}{folder}TRANSFER.md) · "
+                  f"[Alloy challenge]({base}{folder}review-source.md) · "
+                  f"[Molecular response]({base}{folder}review-molecule.md) · "
+                  f"[Two-sided costs]({base}{folder}review-decision.md) · "
+                  f"[Refined analytic margin]({base}{folder}review-price.md)", ""]
     dossiers = read(atlas.OUT / 'versions.json')
     for uid, _, note, review, decision in rows:
         alias = decision['alias']

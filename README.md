@@ -6,7 +6,23 @@ The first four campaigns ask how a proposed change of scale reaches a real instr
 
 Independent working catalogue for the Special Theory of Objectivity. Owner specification 0.1, 26 December 2026, supplied in the session. English scientific records. Source EUREKA 4b0c3eb8189919d17ad906390b91bd4c73599a72, STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. The source and owner alone govern STO. This repository has no submodules.
 
+## Which test should we pursue?
+
+[History of all 55 questions by reader](generated/history.md) · [Changes since Annex A](generated/delta-77.md) · [Source and sensitivity audit](https://github.com/clickbytes/EUREKA/blob/6f16220d561026ec47182a06511c7da4bd130c4c/experiments/R598/TRANSFER.md)
+
+Six exact radial levels determine a single range under a specific exterior profile and a fixed class of material responses. The illustrative signal floor fails for the terrestrial inverse branch calibrated with MICROSCOPE. A differential clock and free-fall comparison can instead test the common composition response without choosing a radial law. A scalar with matching charges survives that comparison. These are internally challenged conditional conclusions. The 55 questions revisit 27 aliases, including five candidate fluid topics and one method. No new historical reviews have been awarded.
+
 ## Follow-up measurements
+
+[K · Can a unique range be measured?](generated/K.md) · [Scope](reviews/K.md)
+
+[J · Finite gates and common support](generated/J.md) · [Scope](reviews/J.md)
+
+[I · Material ratios and a six-level comparison](generated/I.md) · [Scope](reviews/I.md)
+
+[H · Force fraction under two calibration laws](generated/H.md) · [Scope](reviews/H.md)
+
+[G · Force markers and mechanical transfer](generated/G.md) · [Scope](reviews/G.md)
 
 [F · Radial contrasts, transfer and gate loss](generated/F.md) · [Scope](reviews/F.md)
 

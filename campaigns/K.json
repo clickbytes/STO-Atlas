@@ -1,0 +1,67 @@
+{
+  "evidence": "6f16220d561026ec47182a06511c7da4bd130c4c",
+  "plan": "00acb77c8f2ac73344a58703bb6f02f2b585abcc",
+  "packet": "R598",
+  "title": "When is a unique length measurable?",
+  "decisions": [
+    {
+      "alias": "P188",
+      "challenge": "review-slope",
+      "title": "Two unknown ranges",
+      "reading": "Six positive exterior levels through a pole-free fractional linear transfer",
+      "formula": "Z=Z_*+B s e^{-q/s},\\quad s=a/r",
+      "decision": "Six distinct exact points determine q and the magnitude of B in the specified single-source family. A sign reversal survives. The proposed terrestrial inverse amplitude floor is too high by more than thirteen orders of magnitude under N2.",
+      "next": "Hold a source and a physical amplitude independently of these levels.",
+      "depends": [
+        "D6-01",
+        "D5-04"
+      ]
+    },
+    {
+      "alias": "D6-01",
+      "challenge": "review-cal",
+      "title": "Proton zero",
+      "reading": "Proton mass divided by electron mass on one affine branch",
+      "formula": "P=O+C\\exp(T f_q)",
+      "decision": "Three sites suffice with known offset. A free offset needs four falling or five rising. An isolated material fraction need not set the offset.",
+      "next": "Calibrate one included pivot and the instrument zero. A molecular frequency requires a separate signed gain."
+    },
+    {
+      "alias": "D5-04",
+      "challenge": "review-slope",
+      "title": "A positive precision margin",
+      "reading": "Two overlapping ordered quartets and a sixth held site",
+      "formula": "T=\\ln(C_1/C_0)",
+      "decision": "A bounded finite rival with q between 1 and 2 has a strictly positive margin. The reviewed refinement gives a sufficient absolute level cost below 6.3338 × 10⁻¹⁷ only at the illustrative material and amplitude floors.",
+      "next": "Price the absolute signal before applying this conditional margin.",
+      "depends": [
+        "P188"
+      ]
+    },
+    {
+      "alias": "D2-02",
+      "challenge": "review-sites",
+      "title": "A single clock gradient",
+      "reading": "One reported strontium redshift slope and a proposed differential comparison",
+      "formula": "R=dG-K\\Delta a_{AB}/c^2",
+      "decision": "A shared scalar response can satisfy this residual. A reported single-channel gradient cannot separate field, material and geometry. At unit gain the nominal N2 signal over one centimetre is at most about 2.69 × 10⁻³⁰.",
+      "next": "Obtain co-supported clock and fall records with held signs and shared covariance.",
+      "depends": [
+        "D2-05",
+        "D1-03"
+      ]
+    },
+    {
+      "alias": "D5-03",
+      "challenge": "review-cal",
+      "title": "Optical control",
+      "reading": "Two electronic transitions of one ion",
+      "formula": "\\partial_{\\ln\\alpha}\\ln(\\nu_{E3}/\\nu_{E2})\\simeq-6.95",
+      "decision": "A common electronic scale cancels. A free alpha response invalidates the historical single-direction satellite ceiling. Calibrated optical and material channels can test a second response direction.",
+      "next": "Measure non-collinear sensitivities without using the target gradient.",
+      "depends": [
+        "D5-04"
+      ]
+    }
+  ]
+}
