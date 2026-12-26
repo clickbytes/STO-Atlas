@@ -1,0 +1,3 @@
+# L · One nuisance for four registered readings
+
+Retrospective reader transfer. [EUREKA registered source](https://github.com/clickbytes/EUREKA/blob/9c1809294127674d1fd26b420f5909c1c42b01d4/experiments/R599/PLAN.md). Hold questions on D2-05 operational charge, D6-01 molecular gain, D5-03 optical residual, D2-02 transfer masks, P188 shared response. Use [the previous material comparison](../generated/K.md) as a cost reference. Challenge the sign and every shared calibration against the registered source. Require one source path, one explicit surviving alias or adverse bound and one missing acquisition per decision. Stop at five dossier transfers with scoped internal challenges. Preserve historical intake and pending owner decisions.

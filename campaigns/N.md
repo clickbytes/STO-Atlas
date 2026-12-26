@@ -1,0 +1,3 @@
+# N · How often can a common correction enter?
+
+Retrospective reader transfer. [EUREKA registered source](https://github.com/clickbytes/EUREKA/blob/c21ca373b7f5b84c6da9fc98d2226b3ae2ef2d4b/experiments/R601/PLAN.md). Hold questions on D2-05 calibration, D6-01 material matrix, D1-01 support rotation, D2-01 source geometry, P188 common offset. Use [the previous material comparison](../generated/K.md) as a cost reference. Challenge the sign and every shared calibration against the registered source. Require one source path, one explicit surviving alias or adverse bound and one missing acquisition per decision. Stop at five dossier transfers with scoped internal challenges. Preserve historical intake and pending owner decisions.
