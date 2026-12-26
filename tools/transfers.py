@@ -16,11 +16,15 @@ def read(path):
     return json.loads(path.read_text(), object_pairs_hook=atlas.unique)
 
 
-def upstream():
-    # Some first follow-ups use a historical law without a session 76 dossier.
-    historical = {row['id']:digest(row) for row in read(atlas.OUT / 'cards.json')}
-    historical.update(read(atlas.OUT / 'versions.json'))
-    return historical
+def upstream(before='E'):
+    # Historical alias-only readers also have a parent at the exact intake.
+    versions = {row['id']:digest(row) for row in read(atlas.OUT / 'cards.json')}
+    versions.update(read(atlas.OUT / 'versions.json'))
+    for path in sorted((atlas.ROOT / 'reviews').glob('[A-Z].json')):
+        if path.stem >= before:
+            break
+        versions.update(read(path))
+    return versions
 
 
 def packet_rows(packet, addresses, prior, fetch):
@@ -102,10 +106,37 @@ if __name__ == '__main__':
         path = 'experiments/' + packet['packet'] + '/PLAN.md'
         atlas.require(load_source(packet['evidence'], path) == load_source(packet['plan'], path),
                       'protocol amended')
-        view, _, changed = build(label, versions, load_source)
+        view, signatures, changed = build(label, versions, load_source)
         dest = atlas.OUT / (label + '.md')
         if '--write' in sys.argv:
             dest.write_text(view)
         atlas.require(view == dest.read_text(), 'stale transfer page ' + label)
         atlas.require(not changed, 'independent recheck required ' + str(changed))
+        versions.update(signatures)
         print('PASS', label, 'five transfers, review inputs and evidence versions')
+
+    # A row documents a question at one revision. Multiple rows can revisit one alias.
+    aliases = read(atlas.ROOT / 'sources/keys.json')
+    history = {}
+    for batch, alias, _, _, title, *_ in catalog.table('core.tsv'):
+        history[alias] = [f"[{batch} · {title}]({aliases[alias]}.md)"]
+    for protocol in sorted((atlas.ROOT / 'campaigns').glob('*.json')):
+        packet = read(protocol)
+        base = atlas.BASE.replace(atlas.META['commit'], packet['evidence'])
+        for row in packet['decisions']:
+            alias = row['alias']
+            note = base + 'experiments/' + packet['packet'] + '/' + alias + '.md'
+            history.setdefault(alias, []).append(
+                f"[{protocol.stem} · {row['title']}]({note})")
+    lines = ['# Research history by reader', '',
+             f"{sum(map(len, history.values()))} questions across {len(history)} distinct aliases. "
+             "Repeated entries follow a changing assumption. They do not multiply evidence.",
+             '', '[Original laws](index.md) · [First decisions](campaigns.md) · [Open historical stages](gaps.md)',
+             '', '| Reader | Scope in order of analysis |', '|---|---|']
+    for alias, links in sorted(history.items()):
+        lines.append(f"| {alias} | " + " → ".join(links) + " |")
+    index = atlas.OUT / 'history.md'
+    content = '\n'.join(lines) + '\n'
+    if '--write' in sys.argv:
+        index.write_text(content)
+    atlas.require(index.read_text() == content, 'stale reader history')

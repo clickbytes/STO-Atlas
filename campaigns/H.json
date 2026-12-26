@@ -1,0 +1,64 @@
+{
+  "evidence": "127071f57fa2e1ab117009b8517007008ae10365",
+  "plan": "978222d392807d761957622ed74b4f706c25af8c",
+  "packet": "R595",
+  "title": "Which short-range fraction reaches the chart?",
+  "decisions": [
+    {
+      "alias": "D2-01",
+      "challenge": "review-interval",
+      "title": "Independent gates",
+      "reading": "Five independently positioned levels",
+      "formula": "w=A_1B_1/(A_0B_0+A_1B_1)",
+      "decision": "At 2 fN and independent 50 µm shifts the registered midpoint upper fraction is 0.929457. It is the nominal 3 to 5 mm drop share.",
+      "next": "Price every ordinate simultaneously and calibrate linear response.",
+      "depends": [
+        "D2-05",
+        "D9-04"
+      ]
+    },
+    {
+      "alias": "D9-01",
+      "challenge": "review-reader",
+      "title": "Integrated charge",
+      "reading": "Two exterior radial bodies",
+      "formula": "\\beta=\\gamma q_s q_t H_s H_t",
+      "decision": "Two uniform 1.07 mm balls assign a coupling product ceiling 2.48871 to the common gate exercise. A shell pair changes that number.",
+      "next": "Independently identify radial charge moments for the two bodies."
+    },
+    {
+      "alias": "D2-05",
+      "challenge": "review-gate",
+      "title": "Sharp common gate",
+      "reading": "One positive translated position law",
+      "formula": "w\\le 0.473479",
+      "decision": "Three unevenly spaced levels with a common shift law and an all-five witness fix a conditional drop ceiling 0.473478. Alternate ink moves the ceiling to about 0.47521.",
+      "next": "Obtain synchronized weights with signed filtering isolated.",
+      "depends": [
+        "D2-01",
+        "D9-04"
+      ]
+    },
+    {
+      "alias": "D9-04",
+      "challenge": "review-signed",
+      "title": "Signed force transfer",
+      "reading": "Five cosine labels",
+      "formula": "R_n=1+\\epsilon c_n/h_n",
+      "decision": "A transfer preserving the first two lines can imitate a small mixture at the five chart levels. Two signed waveform outputs cost an additional calibration.",
+      "next": "Release complex signed outputs independently of the shape estimate."
+    },
+    {
+      "alias": "P188",
+      "challenge": "review-reader",
+      "title": "Field slope and clock endpoints",
+      "reading": "Three matched radial supports",
+      "formula": "H_q=(\\cosh(qh)+\\sinh(qh)/h)/(1+q)",
+      "decision": "At 4 mm and a fixed differential acceleration the declared lab design separates two ideal central profiles by 5.905 × 10⁻³¹ in raw clock ratio. A nonlinear rival survives.",
+      "next": "Hold a derivative calibration independent of the two outer levels.",
+      "depends": [
+        "D2-01"
+      ]
+    }
+  ]
+}
