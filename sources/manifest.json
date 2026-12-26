@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "eureka": "clickbytes/EUREKA",
+  "commit": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+  "sto": "27f8d868ed16cc121bd908dd641cb5859611d6a4",
+  "annex": "Owner-supplied STO-Atlas 0.1, section A, 2026-12-26",
+  "source_format": "translation/D{1..9}.json, original keys",
+  "licenses": {
+    "EUREKA": [
+      "unknown, no license assumed"
+    ],
+    "SPECIAL-THEORY-OF-OBJECTIVITY": [
+      "LICENSES",
+      "LICENSE"
+    ]
+  }
+}
