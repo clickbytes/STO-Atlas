@@ -1,0 +1,18 @@
+# Schema 1 · Two independent layers
+
+The [keys](../sources/manifest.json) are SHA-1 Git commit identifiers, each 40 lowercase hex digits. The scientific inputs are immutable EUREKA paths. The export preserves every source key, including fields outside the known card vocabulary, in generated/cards.json. Each LAW key is stable on the frozen cohort and paired with its alias. Missing keys remain absent. A field change never reassigns the law. Splits require new IDs and archived aliases. Six additional local dossiers carry five provisional material targets and a method. P188 is a method pointer excluded from law totals. The L0 system marks its different role. One family is selected per dossier in [core.tsv](../domains/core.tsv). Cross-links are typed and optional. A secondary field is left empty unless separately specified.
+
+The physical overlay in [layers.json](../generated/layers.json) is derived from immutable Git objects at the evidence revision. Each row has an ID, batch, alias, primary and auxiliary tags, source SHA and digest, typed comparison/derivation/response text, measurement and limiting assumption, author and priority state, allowed variable conventions and one or more restricted dimension fragments. The eleven layer keys are the original English paragraphs. Links to the manuscript, material inputs and protocols resolve at a fixed commit. Each displayed review links to the challenge in its own scope. The historical stage numbers are independent of these levels.
+
+| Layers | Meaning |
+|---|---|
+| L0–L2 | Target and alias, frame and clock, dimensionless reader |
+| L3–L5 | Local or finite sensitivity, ancestry and reconstruction |
+| L6–L8 | Ablation, pending premise and prospective failure |
+| L9–L10 | Rival or alias, calibration, reported data and unresolved gaps |
+
+[Vocabulary](../domains/formulas.json) stores a mass dimension and local meaning in natural units, hbar=c=1. A local record may use SI in its prose. Each fragment is one positive branch of a scaled equation, using the law's declared system. Never equate the mass dimension of two unrelated symbols with their identity. Pressure denotes energy density, VEV the Higgs value, Lqcd the low-energy strong scale and LambdaCos the cosmological constant. Dimensions use integer recursion on names, small positive integer literals, sums and differences of equal dimension, products, ratios and bounded integer powers. Unsupported syntax fails. No general TeX parser or evaluation. N is a count tied to its holder. Limits and sign-changing measurements use the actual L3 and L6 alternatives. Symbolic response expressions in historical cards are inert strings.
+
+[Edges](../domains/edges.tsv) have a source, child, type and domain. Requires, reader, response and conditional transfers propagate review impact. Shared, analogy, context and limit are separate comparator prompts. The proof DAG must sort. Joint equations occur inside one identified target. Stability is a content signature over body, held commitments, definitions actually used, source and review fingerprints, incoming typed dependencies and their signatures. A formatting-only serialization change to the same JSON preserves the digest. The audit errs toward review for edits to a referenced note, even editorial edits. The remote URL is not the physical identity. Calibration or a modified parent claim requires investigation at every affected scope. See [the decision example](../generated/impact.md).
+
+Testing checks 22 dimension fragments across 20 dossiers. It verifies one-way genealogies and selected numerical records. Formula completeness, support equality on real instruments and the truth of a physical input require judgment. No data are read from the owner’s STO worktree.

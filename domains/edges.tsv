@@ -1,0 +1,24 @@
+D6-01	D5-01	response	Recoiling point nuclei, fp and the separate deuteron response
+D6-01	D5-02	response	Same local proton at fixed alpha
+D5-01	D5-02	shared	Same fitted isotope energies cannot certify a radius
+D5-01	D5-02	limit	Point Coulomb product only at matched mass reader
+D6-01	D7-01	response	Fixed proton-normalized mass per baryon and independent composition
+D6-01	D7-02	response	Burn coefficient and power history fixed
+D6-01	D7-04	response	Pure ionization convention is an extra input
+D6-01	D7-05	response	Additional EOS derivative required
+D6-01	D9-01	response	Atomic share replaces fp when binding matters
+D6-01	D9-02	response	Stiffness held in electronic units
+D9-01	D9-02	reader	Positive mass density is one input to longitudinal propagation
+D9-02	C4	analogy	Different thermal path and no solid shear mode in a simple gas
+C1	C2	requires	Relative normal flux transports absolute velocity
+C2	C3	context	Stress divergence leaves material closure unspecified
+C1	C4	requires	Source-free linearization
+C2	C4	requires	Smooth isotropic pressure path
+C4	C5	requires	One comoving nondispersive branch
+D7-01	D7-05	analogy	Shared gravitational scale and different pressure laws
+D7-02	D7-04	shared	The same Thomson opacity limits an independent contrast
+D2-05	P188	requires	Matched material and source gain
+D5-04	P188	requires	Gain requires a calibrated alternative clock calibration
+D6-04	D1-03	shared	Same positive stopped muon is a reference
+D1-03	P188	context	Common proper time needed before transferring weights
+D5-01	D7-01	conditional	Gravity direction survives the proposed elimination in R589

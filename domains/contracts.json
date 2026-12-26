@@ -1,0 +1,5 @@
+{
+ "isotope":{"orientation":"D/H","ratio":[22,21],"slope":[10,231],"held":["point Coulomb","common nuclear response","same electronic reader"]},
+ "mass":{"mode":"rotating member","function":[0.00297338704,0.00297338705],"central":[2.07753,2.07754]},
+ "link":{"species":"proton","reference":"same proton denominator","region":"linked material fields","epochs":"matched proper epochs","support":"matched linear transfer","held":["known alpha","fixed composition","independent orbit","fixed structure","calibrated fp"],"elimination":"k dlnN + 3 fp dlnR = 3 k dlnY","rival":"Independent ratios with ordinary stellar dynamics give the same conditional identity","limit":"If the residual gravity row is free, the joint test is open","state":"proposed matched experiment"}
+}

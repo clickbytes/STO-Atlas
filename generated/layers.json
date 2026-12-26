@@ -1,0 +1,930 @@
+{
+  "LAW-000031": {
+    "schema_version": 1,
+    "id": "LAW-000031",
+    "alias": "D7-01",
+    "batch": "A",
+    "title": "Orbit against composition-dependent support",
+    "primary": "F34",
+    "auxiliary": [],
+    "source": "experiments/R588/D7-01.md",
+    "sha": "251dc6dd9db20afed5e04c5f841c20843d1a44aa",
+    "input": "a1afaff19acf34b59fa1aa727a8f22633b3fdffbeacff057d93704718ddd36b6",
+    "layers": {
+      "L0": "**L0 · Registration.** Preserve D7-01 RESPONDS, reader matter, reviews 1–2. The observable target is an orbit-derived mass fraction of a specified stability ceiling. An individual subcritical object cannot locate the supremum. The observation here is Sirius B. It tests the availability of an independent mass, not the endpoint itself.",
+      "L1": "**L1 · Conventions.** In local SI define $\\mu_e m_p=\\rho/n_e$ as mass per free electron. Here $\\mu_e$ is dimensionless, distinct from chemical potential. Neglect binding and neutron–proton differences as in the card. Use $M=\\sqrt{\\hbar c/G}$, the unreduced Planck mass. Let $M_s$ be stellar mass and $M_\\star$ the positive ideal limit. Assume a cold, spherical, hydrostatic star with negligible rotation and magnetic support. Use Newtonian gravity in both structure and the weak-field binary orbit. The ideal Newtonian gravitational and material masses are equated to leading order. Relativistic binding needs an explicit conversion.",
+      "L2": "**L2 · Reader.** For a resolved visual binary with orbital period P, angular relative semimajor axis a, angular semimajor axis of the primary $a_A$, and parallax $\\varpi$, infer\n$$GM_B=(2\\pi/P)^2(a/\\varpi)^3{\\rm AU}^3\\,a_A/a.$$\nThe angles are in the same angular units. The dynamical quantity is $GM_B$ in length cubed per time squared. Report $GM_B/(GM_\\odot)$, with the orbit and reference on compatible time and distance scales. Comparing $M_B/M_\\star$ needs a model for the denominator. The numerator needs no white-dwarf mass–radius fit.",
+      "L3": "**L3 · Response.** At fixed composition, fixed dimensionless couplings and $f_p$ evaluated at the reference state, [STO S2](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/theory.md#L68) supplies $d\\ln m_p=d\\ln\\Lambda+f_p\\,d\\ln(v/\\Lambda)$. With $X=v/\\Lambda$, $Y=M/\\Lambda$, the ideal nucleon count obeys\n$$N_\\star=M_\\star/m_p,\\qquad d\\ln N_\\star=3d\\ln Y-3f_p\\,d\\ln X.$$\nThis compares different stars at their limits. An orbital mass in solar units does not count nucleons. A composition change costs an additional $-2d\\ln\\mu_e$. A varying electron capture threshold requires nuclear input. At $f_p=0$ the X term vanishes. At zero electron density there is no electron support and no log derivative of the formal vanishing limit.",
+      "L4": "**L4 · Genealogy.** The ultrarelativistic degenerate Fermi gas gives $P_e=K\\rho^{4/3}$ with $K=(3\\pi^2)^{1/3}\\hbar c/[4(\\mu_e m_p)^{4/3}]$. This step uses Pauli counting and linear high-momentum dispersion. The equations $dP/dr=-Gm\\rho/r^2$ and $dm/dr=4\\pi r^2\\rho$ come from gravity and shell balance. Composition sets the electron count. STO supplies the local scale bookkeeping in L3. All fields are fixed over the orbit. [Chandrasekhar (1931), pp. 81–82, Eqs. 2–5](https://articles.adsabs.harvard.edu/pdf/1931ApJ....74...81C) fixes the polytropic route. Its historical 0.91 solar mass used a different molecular weight, about 2.5. Importing that number into a two-nucleon example would change the target.",
+      "L5": "**L5 · Reconstruction.** Put $\\rho=\\rho_c\\theta^3$, $r=(K/\\pi G)^{1/2}\\rho_c^{-1/3}\\xi$. The central conditions are $\\theta(0)=1,\\ \\theta'(0)=0$. Integrating $(\\xi^2\\theta')'=-\\xi^2\\theta^3$ to the first zero gives\n$$M_\\star=4\\pi(K/\\pi G)^{3/2}\\omega_3=C\\frac{(\\hbar c/G)^{3/2}}{(\\mu_e m_p)^2},\\qquad C=\\sqrt{3\\pi}\\,\\omega_3/2.$$\nUse the tabulated $\\omega_3=2.01824$ from [Bloom, SLAC-PUB-13110, p. 21, relativistic branch](https://www.slac.stanford.edu/pubs/slacpubs/13000/slac-pub-13110.pdf#page=21). No numerical integration is required. This gives a mass in kg, independent of central density in the limiting polytrope. The full cold gas approaches that mass from below. The ideal zero-radius endpoint lies outside weak gravity.",
+      "L6": "**L6 · Removal tests.** At the same ideal electron law changing $\\mu_e$ from 2 to 5/2 multiplies the ceiling by 16/25. Doubling a constant G in both calculations changes the inferred dynamical mass by 1/2 and the predicted limit by $2^{-3/2}$ at fixed orbit. Thus the ratio moves by $\\sqrt2$. With nonrelativistic dispersion continued at every density, the pressure exponent is 5/3 and the mass grows as $\\rho_c^{1/2}$ with no finite Newtonian cap. At fixed exponent an extra pressure term proportional to $\\rho^{4/3}$ doubles the limit's coefficient in pressure units if its size is K, multiplying the mass by $2^{3/2}$. These alternatives locate exactly where structure and microphysics enter.",
+      "L7": "**L7 · Possible extension.** A prior on electron fractions, a gravitational field law and an equation of state would close the ideal scale question. Newtonian polytropes without STO give the same coefficient. No new STO premise is required or accepted.",
+      "L8": "**L8 · Prediction rule.** Before using a mass in a future comparison, declare the stability envelope and independently restrict core composition, spin, temperature and field strength. A compatible long-lived member should have $M_{\\rm dyn}/M_{\\rm ceiling}\\le1$ after those bounds. Retrospective data below were known during development. No prior was adjusted to fit this example.",
+      "L9": "**L9 · Discriminator.** A stable single slow star with its joint lower mass bound above the upper envelope after all calibration costs would falsify that restricted envelope. A second unresolved component, thermal support, a different core or a changed gravity prior can remove the contradiction. A tiny mass ratio constrains neither the limiting constant nor its scale variation.",
+      "L10": "**L10 · Measurement.** [Bond et al. (2017), §6, Tables 4–7](https://arxiv.org/pdf/1703.10625#page=45) give $a=7.4957\\pm0.0025$ arcsec, $a_A=2.4761\\pm0.0045$ arcsec, $\\varpi=0.3789\\pm0.0014$ arcsec and $P=50.1284\\pm0.0043$ yr. The angular orbit, A component motion and combined parallax are fitted or adopted inputs. Their Kepler convention gives $a^2a_A/(\\varpi^3P^2)=1.01777$ in solar masses, reproducing $1.018\\pm0.011\\,M_\\odot$. Parallax alone contributes about $3M_B\\sigma_\\varpi/\\varpi=0.0113\\,M_\\odot$. A common parallax would correlate any photometric radius cross-check. The article's cooling-track inference is excluded from the input. No raw image fit or covariance refit was performed.\n\nFor the conditional choice $\\mu_e=2$ and $m_p=1.67262192369\\,10^{-27}$ kg, $\\hbar=1.054571817\\,10^{-34}$ J s, $c=299792458$ m/s, $G=6.67430\\,10^{-11}$ SI, $M_\\odot=1.98847\\,10^{30}$ kg, the ideal cap is about $1.4353\\,M_\\odot$ and the fraction from the reconstructed orbit (rounded mass gives 0.7093) $0.7091\\pm0.0077$ from the reported mass error alone. Replacing proton mass by the atomic mass unit $1.66053906660\\,10^{-27}$ kg would give $1.4563\\,M_\\odot$ and change the mass convention. The paper's hydrogen surface and agreement with C/O tracks do not independently determine the core. Sirius B is a finite-temperature binary member. **Verdict:** independent dynamical mass, conditional compatibility, unresolved calibration of the limit. No source-specific composition uncertainty was available in the orbital fit. The scientific challenge and stage-3 assignment remain separate from this measurement record."
+    },
+    "response": "Imported ceiling, independently measured member",
+    "derivation": "conditional",
+    "measurement": "independent input",
+    "instrument": "Sirius B orbit",
+    "missing": "The limiting coefficient survives composition and the support profile.",
+    "next": "Hold the helium-equivalent charge ratio independently of the limit.",
+    "proposal": "pending author",
+    "priority": "not assessed",
+    "log_domain": "positive only, zero separately in L3",
+    "symbols": {
+      "v": "VEV",
+      "Lambda3": "Lqcd",
+      "M": "Planck",
+      "Lambda_c": "LambdaCos"
+    },
+    "relations": [
+      [
+        "Mstar",
+        "Cstar*Planck**3/mp**2"
+      ],
+      [
+        "N",
+        "Mstar/mp"
+      ]
+    ]
+  },
+  "LAW-000032": {
+    "schema_version": 1,
+    "id": "LAW-000032",
+    "alias": "D7-02",
+    "batch": "A",
+    "title": "Instantaneous power versus an integrated fuel budget",
+    "primary": "F34",
+    "auxiliary": [],
+    "source": "experiments/R588/D7-02.md",
+    "sha": "251dc6dd9db20afed5e04c5f841c20843d1a44aa",
+    "input": "99d41189c87f3af883935682f4fb8e119d21c86059353dbdf73c48f7fb4a1598",
+    "layers": {
+      "L0": "**L0 · Source.** Use [D7-02](../../translation/D7.json) at EUREKA 4b0c3eb8189919d17ad906390b91bd4c73599a72. Retain the corrected objective after R304 issues 1 and 4. The extra electron/proton square in the original lifetime would count a second conversion. The mass response uses STO [S2](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/theory.md#L68) at 27f8d868ed16cc121bd908dd641cb5859611d6a4.",
+      "L1": "**L1 · Conventions.** A co-moving star with $N>0$ nucleons, $M_s=N m_p$, positive radius R and Thomson cross section $\\sigma_T$. In $\\hbar=c=k_B=1$, $M=G^{-1/2}$, $G$ has mass dimension −2, area −2, luminosity 2, time −1. Q is net photon energy available per burnt nucleon after losses, f the accessible fraction in [0,1]. Here L is emitted photon power and $\\Lambda$ is the strong scale. Use a common specified history with fixed calibration. Treat observed solar powers as equivalent isotropic powers at 1 au. A surface clock and a distant receiver need a propagation correction for higher accuracy.",
+      "L2": "**L2 · What is read.** Compare $L/E_{\\rm at}^2$ and $t E_{\\rm at}$ in natural units, $E_{\\rm at}\\propto m_e\\alpha^2$, at fixed atomic sensitivity. In SI these are $\\hbar L/E_{\\rm at}^2$ and $t E_{\\rm at}/\\hbar$. Exposure-averaged irradiance at known range supplies present power under an isotropy assumption. A radiometric elapsed age of early solids needs an additional offset to date onset of central hydrogen burning. The time to exhaust that fuel is a third quantity.",
+      "L3": "**L3 · Local response.** With fixed N, composition, f, Yukawa couplings, structure coefficient and $\\alpha$, set $x=v/\\Lambda$, $y=M/\\Lambda$, $f_p=\\partial_{\\ln x}\\ln(m_p/\\Lambda)$, $k_n=\\partial_{\\ln x}\\ln(Q/\\Lambda)$. The R304 rows give\n\n$$\nd\\ln(L/m_e^2)=8 f_p\\,d\\ln x-8\\,d\\ln y,\\qquad\nd\\ln(m_e t)=(k_n-1-8 f_p)\\,d\\ln x+8\\,d\\ln y .\n$$\n\nFor the final archived row instead hold $M_s/M_\\star$ constant at fixed composition. Then $N\\propto(M/m_p)^3$ and $t/t_{\\rm Edd}\\propto f Q/m_p$ using the [D7-04 branch](../R304/NOTES.md) with matched opacity per baryon. Its response is $(k_n-f_p)d\\ln x$. At $f_p=0$ the first x derivative vanishes. At $k_n=1$ the product $(L/m_e^2)(m_e t)$ at fixed N and fixed power-history factor has zero x sensitivity. Both logarithms need positive levels. Zero Q or f gives zero nuclear energy and invalidates a positive nuclear lifetime. Zero power and positive fuel give a singular quotient.",
+      "L4": "**L4 · Parents.** S2 gives the imported two-scale response of a material mass once the composition and coefficient are specified. External gravity plus hydrostatic balance and ideal gas give $k_BT\\propto GM_s m_p/R$. Imported radiative diffusion plus free electrons and homologous profiles give $L\\propto R^4(k_BT)^4/(N\\sigma_T)$. Nuclear energy accounting adds an independent equation. Stellar opacity, composition, fuel fraction, transport closure, burning law, time history and measured age remain external.",
+      "L5": "**L5 · Reconstruction.** Substitution gives $L=C G^4m_p^5M_s^3/\\sigma_T$ with dimensionless structure factor C and $\\sigma_T\\propto\\alpha^2/m_e^2$. Therefore $L/m_e^2\\propto\\alpha^{-2}N^3(m_p/M)^8$. The integral law is $\\int_0^{t_{\\rm MS}}L_\\gamma(t)dt=fNQ$ only if the photon energy has this source and all other energy costs have already been charged. It implies $t_{\\rm MS}=fNQ/\\bar L$ with the whole main-sequence mean. Instantaneous L gives the historical scaling only at a fixed history factor $\\bar L/L$. The corrected electronic duration scales as $\\alpha^2 f(Q/m_e)N^{-2}(M/m_p)^8$ up to these coefficients.",
+      "L6": "**L6 · Remove inputs.** At the same mass and composition, doubling an externally specified constant opacity halves the diffusion power. Density- and temperature-dependent opacity keeps a radius dependence. For the energy test fix fuel E and endpoint power $L_0$. The histories $L_0$ and $L_0(1+t/T)/2$ on their respective lifetimes have the same terminal level and integrated energy at $T=E/L_0$ and $T=4E/(3L_0)$ respectively. This defeats recovery of duration from energy and one instantaneous power. The second history relaxes the fixed structure coefficient. At the same constant power, doubling accessible f below saturation doubles lifetime. Removing gas support or transport leaves no equation here for the central temperature or outward flux respectively.",
+      "L7": "**L7 · Additional premise.** An independently constrained accessible fuel mass and bolometric history could close the balance. Convective mixing changes the first, magnetic variability changes the latter. These alternatives need composition and response calibration. No extension submitted.",
+      "L8": "**L8 · Declared comparison.** The protocol selected a dynamical mass and an external age before the article search. The solar case was chosen retrospectively for its absolute radiometry and physical age proxy. With independently anchored $C,f,Q,\\bar L/L$ and a declared radiative regime, a disagreement between the predicted and observed dimensionless power beyond all joint calibration bounds, or a radiated energy exceeding available fuel after accounting for other sources, would challenge that bundle. Neither C nor fuel nor lifetime is fitted here.",
+      "L9": "**L9 · Shared standards.** The orbit fit constrains $GM_s$. Conversion to kilograms needs laboratory G. Using the same G again in the power scaling gives $G^4 M_s^3=G(GM_s)^3$. A free pair of G and fitted mass error bars here double-counts uncertainty. A stellar track adjusted to solar luminosity and composition may infer age with the same opacity and mixing parameters used to predict lifetime. Separate irradiance radiometry and Pb isotope dating avoid that track, but their comparison still assumes time, decay constants, detector calibration and a mapping from disk formation to the star. Solar abundances, age and irradiance used in any calibration must be excluded from a proposed independent validation of those same coefficients. Neither a fixed-scale competitor nor a time-independent STO ratio is distinguished by these readings.",
+      "L10": "**L10 · Retrospective transfer.** Three primary sources, no fit to this law.\n\n- [Kopp and Lean 2011, GRL 38, L01706, abstract paragraph 1](https://doi.org/10.1029/2010GL045777). The TIM radiometer and laboratory checks give 2008 minimum irradiance $1360.8\\pm0.5\\ {\\rm W\\,m^{-2}}$. This is a time-specific calibrated level. The quoted uncertainty describes the reported input. Isotropy and the main-sequence average are extra assumptions.\n- [Park et al. 2021, AJ 161, 105, Table 2, Sun](https://doi.org/10.3847/1538-3881/abd414) via [JPL parameter sheet, day, Julian year, au, G and heliocentric GM](https://ssd.jpl.nasa.gov/astro_par.html). The DE440 orbital fit gives $GM_s=1.32712440041279419\\times10^{20}\\ {\\rm m^3\\,s^{-2}}$. No covariance used or inferred from its printed digits. With the sheet's 2018 CODATA $G=6.67430(15)\\times10^{-11}$ SI, $M_s\\simeq1.98841\\times10^{30}$ kg, fractional G contribution $2.25\\times10^{-5}$. Mass is independent of the stellar homology fit under standard orbital dynamics.\n- [Connelly et al. 2012, Science 338, pp. 651–655, abstract, U-corrected Pb–Pb ages](https://pubmed.ncbi.nlm.nih.gov/23118187/?dopt=Abstract), [DOI](https://doi.org/10.1126/science.1226919). The early refractory inclusions give $4567.30\\pm0.16$ Myr. This dates solids. Their formation, pre-main-sequence evolution and orbital clock calibrations are different steps. Quoted uncertainties are retained without assigning a common probability convention. Access was to article abstracts, indexed Table 2 and the JPL parameter table. No raw instrumental files, individual isotope ratios, nuisance covariance or orbit refit were used.\n\nWith $r=149597870700$ m and a Julian year of 31557600 s, $4\\pi r^2 F=(3.82697\\pm0.00141)\\times10^{26}$ W (radiometric component only). The illustrative product $4\\pi r^2F\\,t_{\\rm CAI}=5.51593\\times10^{43}$ J has separate fractional input contributions $3.6743\\times10^{-4}$ and $3.5032\\times10^{-5}$. Dividing by $M_s c^2$ at $c=299792458$ m/s gives $3.08653\\times10^{-4}$. It prices a constant-power extrapolation. It does not measure historical fuel consumption. The real Sun's partial convection and opacity variation also limit the pure radiative Thomson branch. A joint uncertainty for its full lifetime is undetermined.\n\nReproduce the product by taking the above sphere area times the two central inputs converted to SI. Hold the AU exact and vary each input by its own quoted error in turn. No evolutionary track or simulation enters the arithmetic. **Decision** · power reconstructed, formation clock indirect, total main-sequence duration open. Historical R304 passes stand. Publication alone has supplied no new pass."
+    },
+    "response": "Two calibrations and one missing history",
+    "derivation": "partial",
+    "measurement": "constraint",
+    "instrument": "Solar irradiance and dated solids",
+    "missing": "The same accessible fuel fraction applies to both stars.",
+    "next": "Separate present and historical power.",
+    "proposal": "pending author",
+    "priority": "not assessed",
+    "log_domain": "positive only, zero separately in L3",
+    "symbols": {
+      "v": "VEV",
+      "Lambda3": "Lqcd",
+      "M": "Planck",
+      "Lambda_c": "LambdaCos"
+    },
+    "relations": [
+      [
+        "life*history*power",
+        "burn*N*Fuel"
+      ]
+    ]
+  },
+  "LAW-000033": {
+    "schema_version": 1,
+    "id": "LAW-000033",
+    "alias": "D7-03",
+    "batch": "A",
+    "title": "Horizon temperature, duration and integrated ticks",
+    "primary": "F35",
+    "auxiliary": [],
+    "source": "experiments/R588/D7-03.md",
+    "sha": "251dc6dd9db20afed5e04c5f841c20843d1a44aa",
+    "input": "49f26dcab6f8b793ee68935997f752e15317e82c14aa47143419444eb0f6a4f8",
+    "layers": {
+      "L0": "**L0 · Registration.** [Protocol](PLAN.md) · [D7-03](../../translation/D7.json) · [R304 F03](../R304/NOTES.md#f03--d7-03-hawking-temperature-and-lifetime) · [R304 error 2](../R304/review.md). Keep REWRITTEN, historical passes 1 and 2. Temperature and evaporation are distinct claims. This retrospective audit leaves the independent measurement review pending.",
+      "L1": "**L1 · Conventions.** Let $m>0$ denote the instantaneous asymptotic gravitational mass of one slowly evolving, uncharged, nonrotating, isolated hole. Write $M=\\sqrt{\\hbar c/G}$ for the unreduced Planck mass and $g>0$ for a constant dimensionless power coefficient. The reading time $t_\\infty$ is normalized at infinity. A local static thermometer at radius r requires a separate Schwarzschild redshift correction. No static detector is defined at the horizon.",
+      "L2": "**L2 · Operational ratios.** Given a mass from dynamics independent of evaporation, a calibrated photon spectrum and an asymptotic time reference, compare $8\\pi Gm k_B T_\\infty/(\\hbar c^3)$ with unity. A separate observable is $3g\\hbar c^4\\Delta t_\\infty/[G^2(m_i^3-m_f^3)]$ between independently established masses $m_i>m_f>0$. These dimensionless numbers test a temperature normalization and an integrated power law respectively. Frequency-dependent transmission makes the observed spectral peak alone insufficient to infer the source temperature.",
+      "L3": "**L3 · Response.** In $\\hbar=c=1$ the response coordinates are $(v,\\Lambda_{\\rm QCD},M)$. Assuming $m_i=N m_p$, with fixed N with negligible losses and proton share $f_p$ evaluated at the reference, use $d\\ln m_i=f_p d\\ln v+(1-f_p)d\\ln\\Lambda_{\\rm QCD}$. Hence $k_BT_i/(m_e c^2)$ carries $(-1-f_p,-1+f_p,2)$, the full integrated mass-phase count carries $(4f_p,4-4f_p,-4)$ and the lifetime in electron Compton units carries $(1+3f_p,3-3f_p,-4)$. Each sums to zero. At fixed $m_i/M$ both the initial Planck-normalized temperature and count are invariant. Zero mass, zero temperature and an infinite lifetime admit no finite log linearization.",
+      "L4": "**L4 · Genealogy.** The quantum-field temperature input is external. [Hawking (1975), abstract, pp. 199–200](https://doi.org/10.1007/BF02345020) gives the surface-gravity temperature and discusses thermal emission. [FR26](../../reconstruction/FR26.md) supplies the local horizon calculation. For Schwarzschild, $f(r)=1-2Gm/(rc^2)$ gives $f'(2Gm/c^2)=c^2/(2Gm)$ and $k_BT_\\infty=\\hbar c f'/(4\\pi)$. The mass loss and photon transmission need their own radiation law. [STO E5–E5c, pinned lines 104–106](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/theory.md#L104-L106) express the imported lifetime in ticks. [S2](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/theory.md#L68) enters only with a specified formation mass. An ordinary reference clock and a horizon's phase integral are different readers.",
+      "L5": "**L5 · Reconstruction.** For $dm/dt_\\infty=-g\\hbar c^4/(G^2m^2)$,\n\n$$\n\\Delta t_\\infty=\\frac{G^2(m_i^3-m_f^3)}{3g\\hbar c^4},\\qquad\nN_C=\\int_{t_i}^{t_f}\\frac{m(t)c^2}{\\hbar}\\,dt_\\infty=\n\\frac{(m_i/M)^4-(m_f/M)^4}{4g}.\n$$\n\nThe first is a time, the second is a dimensionless action in radians. A cycle divides the latter by $2\\pi$. Multiplying elapsed time by the **initial** angular frequency overcounts the formal full integral by $4/3$. The terminal limit $m_f\\to0$ extrapolates semiclassical dynamics. For E5's ideal photon normalization $g=1/(15360\\pi)$ this gives $3840\\pi(m_i/M)^4$ in that limit. The entropy identity also needs $S/k_B=4\\pi(m_i/M)^2$.",
+      "L6": "**L6 · Remove one premise.** Hold the same temperature at each mass. Doubling a constant emission coefficient halves both intervals while leaving that spectrum's temperature unchanged. Above a threshold $m_t$ use $g_1$ and below it $g_2$. Then the tick count is $[(m_i/M)^4-(m_t/M)^4]/(4g_1)+[(m_t/M)^4-(m_f/M)^4]/(4g_2)$ when the masses straddle it. This defeats the interpretation of a universal pure fourth power with a fixed coefficient across arbitrary particle thresholds. Conversely, specifying the total power still permits the same energy carried by different spectra. At zero net loss, e.g. compensating accretion, a positive surface temperature can coexist with indefinite persistence.",
+      "L7": "**L7 · Additional premise.** A proposed calibrated test requires independent species thresholds, transmission, loss to unobserved channels, incoming energy and a terminal prescription. The competing stable remnant truncates the integral. Author decision pending.",
+      "L8": "**L8 · Prediction before this comparison.** On the isolated constant-g arm doubling initial mass halves temperature, multiplies formal coordinate lifetime by eight and integrated ticks by sixteen. A resolved source with independently measured mass evolution and known transfer could exclude either law separately if its calibrated closed intervals miss the corresponding L2 value. These tests are retrospective designs. No target spectrum or mass was fitted here.",
+      "L9": "**L9 · Distinction.** An ordinary semiclassical calculation using the same clock integral gives identical numbers. The re-expression supplies no STO-specific residual. For an alternative instrument model, $T$ inferred from an assumed remaining lifetime is circular as a test of the assumed $T(\\tau)$.",
+      "L10": "**L10 · What was actually measured?**\n\n- **Conditional population limit.** [HAWC, JCAP 04 (2020) 026](https://doi.org/10.1088/1475-7516/2020/04/026), [open text, §§3.1–3.2, 4.1–4.2, Eq. 4.5, Table 1 and §5.1](https://arxiv.org/pdf/1911.04356#page=11). A 959-day gamma-ray search reports a local primordial-hole burst-rate density upper limit of $3400^{+400}_{-100}\\ {\\rm pc}^{-3}{\\rm yr}^{-1}$ for its chosen 10 s window, one-sided 99% confidence. The quoted offsets describe detector systematics. The fitted parameter is the burst rate. The signal histogram already assumes the Standard Evaporation Model temperature $k_BT\\simeq7800\\, {\\rm GeV}(1\\,{\\rm s}/\\tau)^{1/3}$, secondary products, instrument folding and cosmic-ray backgrounds. At 10 s this gives about 3.62 TeV **as an input**. Ten seconds is a remaining-time template. A null count can equally reflect negligible abundance. This does not measure any initial mass, temperature or complete lifetime. The published detector calibration uses simulations. No such calculation was performed here.\n- **Analogue.** [Muñoz de Nova et al., Nature 569, 688–691 (2019)](https://doi.org/10.1038/s41586-019-1241-0), [preprint Eq. 1, Figs. 2c, 3a and 4b, pp. 6–9](https://arxiv.org/pdf/1809.00913#page=6). The flow and sound-speed gradients give a 0.35 nK acoustic reference in that manuscript. The measured quantity is a condensate density correlation spectrum with error bars in Fig. 4b, compared using a separately driven dispersion calibration. The cited number is the profile prediction. No scalar uncertainty for an astronomical temperature follows. Phonons, their dispersion and the engine sustaining the flow supply no independent gravitational mass, QED photon luminosity, greybody factor or gravitational backreaction timescale.\n- **Decision.** Indirect rate constraint and laboratory analogy only. A single astronomical object with an independently reconstructed mass, thermal emission and duration remains missing from these inputs. Original stage 3 stays absent and L10 is inconclusive for both target mass laws. The comparisons use published summaries only. No raw event fit, independent laboratory reproduction or human review was performed."
+    },
+    "response": "Evaporation input and analogy",
+    "derivation": "imported",
+    "measurement": "indirect bound",
+    "instrument": "HAWC upper limit and acoustic horizon",
+    "missing": "The mass loss function is constant across the whole support.",
+    "next": "Resolve a mass, spectrum and reader for the same object.",
+    "proposal": "pending author",
+    "priority": "not assessed",
+    "log_domain": "positive only, zero separately in L3",
+    "symbols": {
+      "v": "VEV",
+      "Lambda3": "Lqcd",
+      "M": "Planck",
+      "Lambda_c": "LambdaCos"
+    },
+    "relations": [
+      [
+        "8*pi*G*Mh*temperature",
+        "1"
+      ]
+    ]
+  },
+  "LAW-000034": {
+    "schema_version": 1,
+    "id": "LAW-000034",
+    "alias": "D7-04",
+    "batch": "A",
+    "title": "Pressure balance versus touchdown flux",
+    "primary": "F33",
+    "auxiliary": [],
+    "source": "experiments/R588/D7-04.md",
+    "sha": "251dc6dd9db20afed5e04c5f841c20843d1a44aa",
+    "input": "4cd6785b785251fc173acb1bab2aa96069a592c9c4fc08c637b819878d693528",
+    "layers": {
+      "L0": "**L0 · Registration.** Preserve D7-04 RESPONDS, reader both and reviews 1–2. The observable target is a dimensionless radiative acceleration relative to gravity. The example is a reported flux from the photosphere of 4U 1820−30. A limit requires an independently specified response and gravitational field.",
+      "L1": "**L1 · Conventions.** A static local observer at radius r measures a signed outward energy flux F in W per square metre. Take $r>0$, gravitational mass $M_s>0$, flux-mean opacity $\\kappa_F$ in area per mass and $g>0$ the inward gravitational acceleration magnitude. Assume steady, spherical, fully ionized, optically coupled matter, high enough plasma coupling for momentum sharing and photon energy far below electron rest energy. Neglect rotation, pair creation, bound opacity and the electron contribution to rest mass. Local proper time labels all power comparisons until redshift is introduced.",
+      "L2": "**L2 · Reader.** The operational quantity would be\n$$\\Gamma=\\frac{a_{\\rm rad}}{g}=\\frac{\\kappa_F F}{c g},\\qquad \\kappa_F=\\frac{\\int\\kappa_\\nu F_\\nu\\,d\\nu}{\\int F_\\nu\\,d\\nu}.$$\nHere $\\kappa_\\nu$ is for momentum exchange. The separate force integral remains meaningful even at zero net flux, where the flux mean may fail. With vanishing spectral flux the radiation force is zero. $F\\kappa_F/c$ is an acceleration. A remote instrument measures a spectrum, not the two local accelerations. A ratio between a measured flux and a calibrated comparator in the same detector is dimensionless.",
+      "L3": "**L3 · Response.** In $\\hbar=c=1$ the card fixes constitutive fractions, $\\alpha$, Yukawa couplings, the nucleon count N, $M_s=N m_p$ and $M=G^{-1/2}$. Let $X=v/\\Lambda$, $Y=M/\\Lambda$. At fixed $m_e/v$ the [STO S2](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/theory.md#L68) ratio rule gives\n$$d\\ln(L_E/m_e^2)=2f_p\\,d\\ln X-2d\\ln Y,\\qquad\nd\\ln(m_e t_E)=-(1+f_p)d\\ln X+2d\\ln Y.$$\nThe first row has mass dimension zero because power has mass dimension two. The electronic clock uses fixed $\\alpha$ in both hypotheses. Photons measure flux while ions provide inertia. At $f_p=0$ the luminosity row loses X sensitivity. Varying the electron fraction changes both rows.",
+      "L4": "**L4 · Genealogy.** Momentum flux $F/c$, electron cross section $\\sigma_T=(8\\pi/3)(\\alpha\\hbar/m_e c)^2$, electrostatic coupling to ions, Newtonian attraction and the inverse-square dilution all enter separately. S2 supplies the mass response once those inputs have been chosen. Hydrostatic balance, opacity and the identification of a particular spectral event as a balance are external. In a comoving material element the gas pressure gradient or acceleration must be accounted for before equating the two accelerations.",
+      "L5": "**L5 · Reconstruction.** For a pure ionized hydrogen shell $\\kappa=\\sigma_T/m_p$. For isotropic stationary emission $F=L/(4\\pi r^2)$ and $g=GM_s/r^2$. The radius cancels when $\\Gamma=1$, giving\n$$L_E=\\frac{4\\pi GM_s c}{\\kappa},\\qquad t_E=\\frac{M_s c^2}{L_E}=\\frac{\\kappa c}{4\\pi G}.$$\nThe first has power units and the second seconds. The latter is a rest-energy conversion time. If accreted mass enters with efficiency $0<\\epsilon<1$ and $L=\\lambda L_E$ with constant positive $\\lambda$, then $dM_s/dt=(1-\\epsilon)L/(\\epsilon c^2)$ gives an e-fold time $\\epsilon t_E/[(1-\\epsilon)\\lambda]$ in the same Newtonian time coordinate. For $\\lambda=0$ there is no radiative growth in this prescription. At $\\epsilon=1$ no mass is retained. The dark efficiency branch cannot be inferred by dividing zero power by zero efficiency.",
+      "L6": "**L6 · Removal tests.** For completely ionized H and He with H mass fraction XH, $n_e/\\rho=(1+XH)/(2m_p)$. At fixed $M_s$ pure He doubles the hydrogen critical power and halves its time. Local angular emission with $F(\\theta)=L f(\\theta)/(4\\pi r^2)$ and solid-angle mean of f equal to one changes the first critical patch to $L_E/\\max f$. For instance two equal hemispheres with $f=3/2,1/2$ conserve power but the first reaches balance at $2L_E/3$. An opaque or magnetically confined flow can depart from the static premise. As $\\kappa\\to0^+$ the critical luminosity diverges and the formal conversion time goes to zero. At exactly zero coupling no finite photon balance exists. At $g=0$ the normalized comparison fails.",
+      "L7": "**L7 · Possible extension.** A measured atmosphere transfer, gravity and viewing pattern would close the detector mapping. For an isotropic static surface in Schwarzschild gravity at $R>2GM_s/c^2$, put $B=1-2GM_s/(Rc^2)$. Proper acceleration is $GM_s/(R^2\\sqrt B)$ and local power transforms to $L_\\infty=B L_{\\rm loc}$ through energy and clock rate. Thus\n$$F_{\\rm crit,\\infty}=\\frac{GM_s c}{\\kappa D^2}\\sqrt B.$$\nIn the weak-field limit this recovers L5 divided by $4\\pi D^2$. At fixed mass and opacity the distant conversion time based on $M_sc^2$ is divided by $\\sqrt B$ relative to L5. No static surface clock exists at $B=0$. The standard gravity model predicts the same relation without a new STO scale law.",
+      "L8": "**L8 · Prediction rule.** A new comparison should predict $F_{\\rm crit,\\infty}$ from separate mass, distance, radius, opacity and anisotropy determinations before comparing to a flux-selected event. For directed emission put $F_{\\rm obs}=L_\\infty/(4\\pi D^2\\xi_b)$ and constrain $\\xi_b$ separately. For any one burst, flux alone holds the product $M_s\\sqrt B/(\\kappa D^2\\xi_b)$ fixed if the limit identification is forced. The present reconstruction is retrospective.",
+      "L9": "**L9 · Discriminator.** Repeated static critical epochs with a measured vanishing net acceleration after pressure corrections and independent input intervals inconsistent with $\\Gamma=1$ would reject that closure. A supercritical observed peak can belong to a wind, a changed photospheric radius or beaming. An intensity fit that uses the balance to infer mass cannot also use the resulting mass as its independent check.",
+      "L10": "**L10 · Measurement.** [Güver, Wroblewski, Camarota & Özel (2010), §3, Fig. 2 and Table 2, §4 Eqs. 1–7, §5](https://iopscience.iop.org/article/10.1088/0004-637X/719/2/1807) report five RXTE photospheric expansion bursts from 4U 1820−30. Temperature maximum and apparent normalization minimum select the touchdown bin. Their fitted bolometric flux is $(5.39\\pm0.12)\\times10^{-8}$ erg cm$^{-2}$ s$^{-1}$, or $(5.39\\pm0.12)\\times10^{-11}$ W m$^{-2}$. The 2.23% quoted fractional spread from their likelihood is not an allowance for every calibration error. Normalization and temperature errors are correlated. Shared detector scale, bolometric correction, photosphere location and orientation can move all bins together.\n\nUse the optical distance of Kuulkers et al. (2003) as reported in their §§2 and 4, $7.6\\pm0.4$ kpc, to display the cost. With $1$ kpc $=3.08567758149\\times10^{21}$ cm, $4\\pi D^2F=(3.73\\pm0.40)\\times10^{38}$ erg/s under first-order independent flux and distance errors. This isotropic-equivalent power inherits the same distance calibration as any radius using that distance. The paper also quotes the near-IR estimate of Valenti et al. (2007) at $8.4\\pm0.6$ kpc and applies a 6.8–9.6 kpc box for its fit. Their §5 reports increasing joint tension at larger distances. As a sensitivity calculation the latter point estimate raises the displayed power by $(8.4/7.6)^2\\simeq1.22$. No claim that these alternative cluster distances are independent is needed.\n\nAt the first central distance and $\\xi_b=1$, imposing the identification and $\\kappa=0.20$ cm$^2$/g for pure He gives $(M_s/M_\\odot)\\sqrt B\\simeq1.49$ using $GM_\\odot=1.3271244\\times10^{26}$ cgs. The fractional flux and distance cost alone is about 10.8%, roughly 0.16 on this inferred combination. Replacing He with hydrogen doubles it. This is a conditional inference. The authors fit a mass and radius from the same flux with an apparent cooling area of $91.98\\pm1.86$ in (km/10 kpc)$^2$ and an atmosphere correction prior 1.3–1.4. Reusing these fitted parameters as a balance test would be circular. **Verdict:** a flux at a candidate threshold with a distance-conditioned power and no independent local force calibration. Stage 3 remains pending separate scientific adjudication.\n\nUse the net escaping luminosity including any returning radiation at the surface for L7. Outward emission inside the photon sphere can include rays that fail to escape."
+    },
+    "response": "Burst proxy with a shared radius calibration",
+    "derivation": "conditional",
+    "measurement": "instrument-dependent",
+    "instrument": "RXTE bursts",
+    "missing": "The opacity, geometry and gravitational transfer are known.",
+    "next": "Choose a mass and opacity without the fitted burst threshold.",
+    "proposal": "pending author",
+    "priority": "not assessed",
+    "log_domain": "positive only, zero separately in L3",
+    "symbols": {
+      "v": "VEV",
+      "Lambda3": "Lqcd",
+      "M": "Planck",
+      "Lambda_c": "LambdaCos"
+    },
+    "relations": [
+      [
+        "power*kappa",
+        "4*pi*G*Ms"
+      ]
+    ]
+  },
+  "LAW-000035": {
+    "schema_version": 1,
+    "id": "LAW-000035",
+    "alias": "D7-05",
+    "batch": "A",
+    "title": "Static maximum versus a rotating mass posterior",
+    "primary": "F34",
+    "auxiliary": [],
+    "source": "experiments/R588/D7-05.md",
+    "sha": "251dc6dd9db20afed5e04c5f841c20843d1a44aa",
+    "input": "b5dd59b8ab161fa8a6b73f9b2ceef6e3ad383f0d0769366b04208b297b3cb217",
+    "layers": {
+      "L0": "**L0 · Question.** Can a measured gravitational mass disprove the proposed single-scale static neutron-star sequence, independently of using the sequence in the timing fit? The historical card says RESPONDS, both readers, passes 1 and 2. R304 already admits an unknown multiplier. This retrospective exercise asks if one observation determines that multiplier or its response.",
+      "L1": "**L1 · Conventions.** Use positive local masses, the non-reduced $M=\\sqrt{\\hbar c/G}$, constant reference fractions and fixed dimensionless couplings. In stellar structure set $\\hbar=c=1$. Distinguish the proton $m_p$, the pulsar mass $m_{\\rm PSR}$, and the maximum mass of a cold spherical nonrotator $M_{\\rm TOV}$. Timing gives a gravitational mass in solar parameters. Binding invalidates a direct conversion to baryon number. Coordinate times of reception are referred to the Solar System barycenter. The proper pulse period differs from the binary period. Errors in the time reference, propagation and ephemeris enter the timing fit.",
+      "L2": "**L2 · Observable.** Resolve the pulse-arrival residual at different orbital phases $\\phi$. For small eccentricity the leading delay near superior conjunction has\n\n$$\\Delta_S/P_b\\simeq-2(r/P_b)\\ln(1-s\\sin\\phi),\\qquad\nr=G m_c/c^3,\\quad s=\\sin i.$$\n\nA constant shift is absorbed by the clock zero. The argument is positive for $s<1$, the delay rises near superior conjunction. At $s=0$ the shape disappears and one cannot divide by it. Point propagation at exactly edge-on conjunction needs separate impact and occultation physics. The pulsar spin supplies a phase reader. The dimensionless records include $x/P_b$ with $x=a_{\\rm PSR}\\sin i/c$ in seconds and the ratio of both gravitational parameters to nominal solar GM. This leading illustration omits higher timing corrections.",
+      "L3": "**L3 · Two sensitivities.** With fixed dimensionless material inputs, define $X=v/\\Lambda$, $Y=M/\\Lambda$. At variable $X,Y$ take $d\\ln(m_p/\\Lambda)=f_p\\,d\\ln X$ under S2. Then for a single fixed equation-of-state family in R304 conventions,\n\n$$M_{\\rm TOV}=\\frac{M^3}{\\Lambda^2}\\mathcal F(X),\\qquad\nd\\ln(M_{\\rm TOV}/m_p)=3\\,d\\ln Y+(k_h-f_p)\\,d\\ln X.$$\n\nHere $k_h=d\\ln\\mathcal F/d\\ln X$. At fixed proton-normalized cold equation of state $k_h=-2 f_p$. The total response of the dimensionless ratio has exponent sum zero. At a first-order branch switch there may only be one-sided slopes. A change in G can shift both the timing conversion and equilibrium family. A common rescaling of every mass unit changes neither the measured orbital ratios nor this count. A single observed mass supplies no derivative across worlds.",
+      "L4": "**L4 · Ancestry.** Use STO S2 at the [pin](PLAN.md), docs/theory.md line 68. Its finite-mass coefficients provide a conditional response. GR delay, binary orbital dynamics and compact stellar balance are separate inputs. For the equilibrium system see [Oppenheimer and Volkoff, Phys. Rev. 55 (1939) 374–381, hydrostatic equations and ideal cold neutron example](https://doi.org/10.1103/PhysRev.55.374). The historical model has a different microscopic prior from interacting nuclear matter. Use R304 for the scaling proof. No white-dwarf equation of state enters the timing likelihood.",
+      "L5": "**L5 · The two paths meet only at a bound.** With enclosed mass m, areal radius r and energy density $\\epsilon$, isotropic static GR gives\n\n$$m'=4\\pi r^2\\epsilon,\\quad\nP'=-\\frac{G(\\epsilon+P)(m+4\\pi r^3P)}{r(r-2Gm)}.$$\n\nRequire a regular center, $m(0)=0$, $P(0)>0$, $2Gm<r$ away from the origin, a surface $P=0$, a cold pressure law and a stability selection. For $\\epsilon=\\epsilon_0 e$ and $P=\\epsilon_0 h(e)$ choose $r=M\\xi/\\sqrt{\\epsilon_0}$ and $m=M^3\\mu/\\sqrt{\\epsilon_0}$. Both sides of the first equation scale as $M^2$, and the second as $\\epsilon_0^{3/2}/M$. If a stable maximum exists its dimensional factor is $M^3/\\sqrt{\\epsilon_0}$. With $\\epsilon_0=m_p^4$ the card follows only when h carries no further changing argument. The dimensionless coefficient remains a functional of h.\n\nIn a weak-field binary, $a_{\\rm PSR}=a m_c/(m_{\\rm PSR}+m_c)$ and $4\\pi^2 a^3/P_b^2=G(m_{\\rm PSR}+m_c)$. Eliminate a. In nominal solar masses write $u_c=m_c/M_\\odot$ and $T_\\odot=(GM)_\\odot^{\\rm nom}/c^3$. Thus\n\n$$\nf_\\odot=\\frac{4\\pi^2x^3}{T_\\odot P_b^2}\n=\\frac{(u_c s)^3}{(u_{\\rm PSR}+u_c)^2},\\qquad\nu_{\\rm PSR}=\\sqrt{(u_c s)^3/f_\\odot}-u_c .\n$$\n\nHere r in the timing law is a time, distinct from stellar radius. All terms in the mass function are dimensionless. Positive total mass selects the positive root. Check $u_c>0$, $f_\\odot>0$ and positive inferred pulsar mass. Zero projected size makes the inversion unavailable. The two inclinations $i,\\pi-i$ leave s unchanged. With no Shapiro calibration the mass function gives only one combination.",
+      "L6": "**L6 · Remove one premise.** For a cold self-bound relation $P=(\\epsilon-\\epsilon_s)/3$ above its positive surface density, both $\\epsilon_s$ and $4\\epsilon_s$ have the same sound slope, regular scale reduction and positive compressibility. At equal dimensionless central pressure the latter has half the radius and half the mass. Any dimensionless stability boundary maps too, if it exists. Even fixed $\\epsilon_s/m_p^4$ at today's point admits two histories proportional to $m_p^4$ or $\\Lambda^4$ through this point. Their local maximum sensitivities differ by $2f_p$ with the same shape. At $f_p=0$ this particular contrast disappears. Removing the static premise allows support by rotation, with a different mass sequence. Taking G or the pressure gradient away removes the assumed equilibrium.",
+      "L7": "**L7 · Additional premise for the author.** Specify the dimensionless cold pressure function, its composition response and the allowed rotating branches before attempting a quantitative bound. A calibrated sound-speed family or a phase transition can compete. A fitted constant at one material ratio leaves its logarithmic derivative free. Proposal pending.",
+      "L8": "**L8 · Predicted comparison.** Let $U_{\\cal E}(\\nu)$ be the largest long-lived gravitational mass at the measured barycentric spin convention for a declared equation of state and support law. Predict $m_{\\rm PSR}\\le U_{\\cal E}(\\nu)$ for a stable member. The member need not be at its maximum. A known positive upper multiplier $B$ such that $U_{\\cal E}(\\nu)\\le B M_{\\rm TOV}$ would give $M_{\\rm TOV}\\ge m_{\\rm PSR}/B$. B is extra information. The protocol asks for a comparison to a predeclared upper ceiling. No equation-of-state parameters were selected by this analysis.",
+      "L9": "**L9 · Refutation.** At the reported posterior convention, a model with a secure bound below the published posterior lower bound at the observed spin would be in tension, subject to all timing, spin and gravity assumptions. Any other theory with the same delay law and sufficient support passes that test. A sequence with an arbitrary dimensionless multiplier can easily match one inequality. Replacing the point's mass by a measured static maximum or interpreting it as a v drift would change the target.",
+      "L10": "**L10 · Source to reading.** Use [Fonseca et al. 2021, arXiv:2104.00880v2, Tables 2–3, equations 9–11 and discussion below Table 3](https://arxiv.org/pdf/2104.00880v2#page=8). The fitted inputs are GBT and CHIME pulse arrival times, phase templates, arrival-frequency corrections, astrometry, binary timing, dispersion history and noise. The measured features include a conjunction signature whose GR range and shape constrain companion mass and inclination. For a fixed 6.5-day dispersion treatment Table 2 wideband gives $P_b=4.76694461936(8)$ d, $x=3.97755607(11)$ s, $u_c=0.253(6)$ and $s=0.99908(13)$. Spin frequency is $346.5319964608337(3)$ Hz. Use [IAU B3, solar conversion constants](https://arxiv.org/pdf/1510.07674#page=3), nominal GM $1.3271244\\times10^{20}$ SI, exact c and 86400 s per day.\n\nFrom these summaries $T_\\odot=4.92549094764$ microseconds, $f_\\odot=0.00297338704$, $r\\simeq1.24615$ microseconds and $u_{\\rm PSR}=2.07753$. This arithmetic reuses their fit. In particular the Shapiro parameters are correlated. The authors marginalize the joint density over companion mass, orientation and distance and average three dispersion schemes. Their Table 3 gives $2.08^{+0.07}_{-0.07}$ solar masses at 68.3% credibility and the text gives a 95.4% lower limit of 1.95 solar masses. The hand substitution checks central scale only. No raw arrival refit, Gaussian product or independent mass prior was used here.\n\n**Decision.** Independent of a dense-matter maximum fit under the adopted timing model. A lower constraint on support at the observed spin. The maximum static mass, its sensitivity and an STO-specific test remain open. No change to historical pass 3."
+    },
+    "response": "A support inequality at one measured spin",
+    "derivation": "open",
+    "measurement": "lower constraint",
+    "instrument": "PSR J0740+6620",
+    "missing": "The dimensionless dense pressure family is fixed at all states.",
+    "next": "Add an independently priced rotational support envelope.",
+    "proposal": "pending author",
+    "priority": "not assessed",
+    "log_domain": "positive only, zero separately in L3",
+    "symbols": {
+      "v": "VEV",
+      "Lambda3": "Lqcd",
+      "M": "Planck",
+      "Lambda_c": "LambdaCos"
+    },
+    "relations": [
+      [
+        "Mmax",
+        "Planck**3*Fshape/Lqcd**2"
+      ]
+    ]
+  },
+  "LAW-000026": {
+    "schema_version": 1,
+    "id": "LAW-000026",
+    "alias": "D6-01",
+    "batch": "B",
+    "title": "Proton shares at fixed three-flavour reference",
+    "primary": "F22",
+    "auxiliary": [],
+    "source": "experiments/R589/D6-01.md",
+    "sha": "251dc6dd9db20afed5e04c5f841c20843d1a44aa",
+    "input": "1ea055eb857658a717c4d4904f9fea74c2838990aad0c104891684992ec8f0e9",
+    "layers": {
+      "L0": "**L0.** [Protocol](PLAN.md) · [D6](../../translation/D6.json) · [R303 F01](../R303/NOTES.md) · [R307 scale-space correction](../R307/review.md). STO docs/theory.md S2 at the [fixed commit](PLAN.md). Same RESPONDS card with stages 1–3. Does a measured mass fix a partial derivative?",
+      "L1": "**L1.** Hold three-flavour low-energy $\\Lambda$, Yukawas, $\\alpha$ and reference M fixed in a partial change of v. Take $m_p=\\Lambda F(x)$, $m_e=y_e v/\\sqrt2$, $x=v/\\Lambda$, $y=M/\\Lambda>0$ with positive masses in natural units. A change of moving threshold conventions changes the derivative. The pressureless rest mass and the atomic mass including binding are distinct. The predicted response is local.",
+      "L2": "**L2.** A molecular line ratio with distinct calibrated proton-to-electron sensitivities can probe $r=m_e/m_p$ using the sensitivity contrast. The gravitational reader for the second D6-01 row would require an independent measurement of $Gm_p^2/\\hbar c$. Only the clock row enters the material combination.",
+      "L3": "**L3.** At positive F put $f_p=xF'/F$. Thus $d\\ln r=(1-f_p)d\\ln x$ and $d\\ln(m_p/M)=f_p d\\ln x-d\\ln y$. These local rows have determinant $-(1-f_p)$. Both vanish on a shared change of units. At $f_p=1$ the first row loses all linear sensitivity. For zero measured changes no logarithm of a difference is needed. A massless endpoint invalidates the log reader.",
+      "L4": "**L4.** S2 gives the chain rule for linear component masses. Fixed Yukawas, the lepton law, the QCD mass function, molecular Hamiltonian and transfer from a remote absorber are additional premises. The known R303 treatment quotes a light-quark share 0.048 and proxy sums 0.093(7) or 0.109(12) after adding a strange term, using [FLAG 2024, Eqs. 444–447](https://arxiv.org/pdf/2411.04268) as reported in [the archived calculation](../R303/NOTES.md). Those values are inherited alternatives. They were not re-estimated or used as independent measurements here. The combined errors there assume zero covariance. A derivative at fixed low-energy three-flavour scale must specify how heavier thresholds are treated.",
+      "L5": "**L5.** Under the stronger linear ansatz $F=a+bx$, $d\\ln F/d\\ln x=bx/(a+bx)$. Integrating exactly about $x_*$ gives $r(x)/r_*=(x/x_*)/[1+f_*(x/x_*-1)]$. Thus the finite change requires a reference fraction and an exact model. It has the correct derivative and positive denominators for $x>0$, $0\\le f_*\\le1$.",
+      "L6": "**L6.** Remove the matrix element. Let $F_i(x)=F_*[1+u_i(x/x_*-1)]$ with $u_1=1/10$ and $u_2=1/5$. These positive models agree on today's mass. Their slopes differ. With a free electron Yukawa even nonzero $d\\ln x$ can be hidden by choosing $d\\ln y_e=-(1-f_p)d\\ln x$. An arbitrary ratio-driven rival can read exactly the same r.",
+      "L7": "**L7.** A proposal to the author is an independently calibrated local response vector including strange and heavy threshold conventions and uncertainty. This costs a material input and a declared range. It still leaves the gravity direction undetermined if all data are spectroscopic. Pending.",
+      "L8": "**L8.** At one resolved position and epoch in a uniform absorber, transitions read $\\delta\\ln\\nu_i=K_i\\delta\\ln\\mu+b$, $\\mu=1/r$, after separating the common shift b with all other constants fixed. External laboratory coefficients and distinct K give a signed slope. The test reuses prior literature. No choice of $f_p$ was fitted to the absorber.",
+      "L9": "**L9.** An independently measured x would have to obey $\\delta\\ln\\mu=-(1-f_p)\\delta\\ln x$ within the linearization, timing and calibration budget. At equal K the contrast disappears. Separate subcloud velocities can realize any two-line residual with constant x. Shared nuisance parameters must be included before forming the difference. A late star and a redshifted gas do not supply a common change for this test.",
+      "L10": "**L10.** [Bagdonaite et al., arXiv:1311.3438, abstract, Eq. 1 and Table I](https://arxiv.org/pdf/1311.3438#page=3) give a methanol constraint at $z=0.89$ of $(-1.0\\pm0.8_{\\rm stat}\\pm1.0_{\\rm sys})10^{-7}$ on $\\Delta\\mu/\\mu$. Lines have reported coefficients including −32.8 and −1.0. They fit radio line profiles and redshifts using laboratory rest frequencies with the same lens path and changing observation dates. Velocity and structure systematics persist. For the named illustrative slope $f_p=.093$ alone, reversing the definition of the mass ratio gives $\\Delta\\ln x\\simeq(1.103\\pm.882_{\\rm stat}\\pm1.103_{\\rm sys})10^{-7}$ to first order. This conditional conversion excludes calibration and response uncertainty. No derivative measurement follows without an independent x. [Replay](check.py)."
+    },
+    "response": "Two response slopes through one mass",
+    "derivation": "conditional",
+    "measurement": "projected measurement",
+    "instrument": "Methanol contrast",
+    "missing": "A single calibrated response slope is given externally.",
+    "next": "Resolve thresholds and isotope binding.",
+    "proposal": "pending author",
+    "priority": "not assessed",
+    "log_domain": "positive only, zero separately in L3",
+    "symbols": {
+      "v": "VEV",
+      "Lambda3": "Lqcd",
+      "M": "Planck",
+      "Lambda_c": "LambdaCos"
+    },
+    "relations": [
+      [
+        "mp",
+        "aMass*Lqcd+bMass*VEV"
+      ]
+    ]
+  },
+  "LAW-000021": {
+    "schema_version": 1,
+    "id": "LAW-000021",
+    "alias": "D5-01",
+    "batch": "B",
+    "title": "Recoil and nuclear-size alias",
+    "primary": "F25",
+    "auxiliary": [],
+    "source": "experiments/R589/D5-01.md",
+    "sha": "251dc6dd9db20afed5e04c5f841c20843d1a44aa",
+    "input": "33a78e95f5a339b8ae11d7b8d5601e74e36e811faf56dd4c46bceba0346aa1c9",
+    "layers": {
+      "L0": "[L0 · Card](../../translation/D5.json) · [R302 F01](../R302/NOTES.md) · [R314 F02](../R314/NOTES.md) · [Plan and pins](PLAN.md). Preserve all historical stages. New audit pending.",
+      "L1": "**L1 · Conventions.** At the same local epoch take positive masses and $\\alpha>0$, spin-averaged point nuclei, fixed charges and Yukawas. Natural units $\\hbar=c=1$. The Coulomb level $E_n=-\\alpha^2\\mu_i/(2n^2)$ is negative relative to ionization, $\\mu_i=m_e/(1+x_i)$ and $x_i=m_e/m_i$ for proton p or deuteron d. The 1S–2S interval is positive $3\\alpha^2\\mu_i/8$ in energy units. Divide by h in SI for cyclic frequency.",
+      "L2": "**L2 · Reader.** The same ordered transitions on both isotopes give $R=\\nu_D/\\nu_H=(1+x_p)/(1+x_d)$. A common multiplicative time calibration cancels at matched support. A difference in Hz needs a time standard and one absolute frequency to infer R.",
+      "L3": "**L3 · Response.** With $X=v/\\Lambda$, $m_e\\propto v$, $r_i=x_i/(1+x_i)$, $f_i=\\partial\\ln(m_i/\\Lambda)/\\partial\\ln X$,\n$$d\\ln R=[r_p(1-f_p)-r_d(1-f_d)]d\\ln X.$$\nR302 sets $f_d=f_p$ by neglecting binding and neutron-share differences. Then $d\\ln(R-1)=(1-f_p)(1-r_d)d\\ln X$ only for positive excess. Equal masses give $R=1$ and a singular log excess. Infinite nuclear mass in both channels removes recoil. Equal unit shares suppress the variation. Zero coupling to electromagnetism loses both lines.",
+      "L4": "**L4 · Parents.** S2 gives the conditional mass derivatives. Coulomb dynamics, level quantization, transition readout, nuclear response and spin corrections are imported. Under the historical approximation at fixed electron mass one cannot also hold nuclear masses fixed while varying X.",
+      "L5": "**L5 · Proof.** Removing free center-of-mass motion splits the kinetic term into total motion plus relative momentum squared times $(1/m_e+1/m_i)/2$. Inserting this relative mass in the hydrogen spectrum and dividing the two gaps yields L2. The same charge and powers of $\\alpha$ cancel only at this order.",
+      "L6": "**L6 · Deletion.** Keep the same masses at $X_*$ but replace $m_d/\\Lambda$ by its value times $(X/X_*)^\\delta$ relative to the equal-share evolution. The same point ratio now has slope larger by $r_d\\delta$. A binding derivative or independent composition calibration is required. With one isotope alone the same nonrelativistic line ratios lose all leading reduced mass sensitivity.",
+      "L7": "**L7 · Candidate.** A separate binding response could close this gap. Changes to the nuclear charge radius also move these lines. No transfer accepted.",
+      "L8": "**L8 · Falsifier.** Use a common frequency standard and a mass and size determination independent of the isotope line. A corrected shift outside joint systematic and theory bounds would reject this imported bundle. This is retrospective.",
+      "L9": "**L9 · Shared inputs.** Common time standards, recoil, finite size, radiative terms, hyperfine conventions and polarizability belong in the comparison. A radius difference extracted from this shift cannot then validate the same shift. A conventional fixed-scale model makes the same local prediction.",
+      "L10": "**L10 · Comparison.** [Parthey et al., PRL 104 (2010), 233001, abstract](https://doi.org/10.1103/PhysRevLett.104.233001) report $670994334606\\pm15$ Hz for D minus H by two-photon spectroscopy. [Jentschura et al., PRA 83 (2011), 042505, accepted manuscript p. 2 abstract](https://link.aps.org/accepted/10.1103/PhysRevA.83.042505) quote $670994334605(15)$ Hz and $670999566.90(66)(60)$ kHz for theory excluding the leading nonrelativistic nuclear finite-size term. Preserve the 1 Hz transcription difference. Use the original measurement for subtraction. Converting kHz to Hz gives a positive theory minus observation of 5,232,294 Hz, about $7.80\\times10^{-6}$ of the observed shift. Retain the 660 and 600 Hz theory terms separately. This residual includes the intentionally missing size contribution. The radius difference was fitted. No independent STO slope or significance follows. Only the abstracts and archived R314 record were used here. No covariance refit or new observations.\n\nAt $f_p=1$ the mass-ratio sensitivity vanishes. The equal-share assumption forces the deuteron sensitivity to vanish too. If the deuteron has a distinct share the isotope slope can survive through that term. This qualifies the deletion argument even at fixed positive masses."
+    },
+    "response": "Reduced-mass transfer and fitted radius",
+    "derivation": "conditional",
+    "measurement": "partial comparison",
+    "instrument": "Hydrogen isotope shift",
+    "missing": "Hydrogen and deuterium have equal shares.",
+    "next": "Obtain an independent charge-size calibration.",
+    "proposal": "pending author",
+    "priority": "not assessed",
+    "log_domain": "positive only, zero separately in L3",
+    "symbols": {
+      "v": "VEV",
+      "Lambda3": "Lqcd",
+      "M": "Planck",
+      "Lambda_c": "LambdaCos"
+    },
+    "relations": [
+      [
+        "gap",
+        "3*alpha**2*mu/8"
+      ]
+    ]
+  },
+  "LAW-000022": {
+    "schema_version": 1,
+    "id": "LAW-000022",
+    "alias": "D5-02",
+    "batch": "B",
+    "title": "Reciprocal frequency and length",
+    "primary": "F25",
+    "auxiliary": [],
+    "source": "experiments/R589/D5-02.md",
+    "sha": "251dc6dd9db20afed5e04c5f841c20843d1a44aa",
+    "input": "abb19b3a935183af197d2592e86617cb0180ce80734289adb6aa2683b4164b08",
+    "layers": {
+      "L0": "[L0 · Card](../../translation/D5.json) · [R302 F02](../R302/NOTES.md) · [R314 F02](../R314/NOTES.md) · [Plan and inputs](PLAN.md). Historical RESPONDS retained. Measurement comparison pending.",
+      "L1": "**L1 · Convention.** For point hydrogen at one proper epoch $a_H=\\hbar/(\\alpha\\mu_p c)$ is the electron–proton separation scale in the 1S wavefunction. The conventional infinite-mass $a_0=\\hbar/(\\alpha m_e c)$ differs. Both have length units. Neither equals the proton charge radius.",
+      "L2": "**L2 · Reader.** Select the radius at which the radial probability density peaks and calibrate it by an external length. Compare with the same-species cyclic 1S–2S frequency at the same epoch. The product $a_H\\nu_H/c=3\\alpha/(16\\pi)$ uses local propagation and $\\hbar/h=1/(2\\pi)$. Using the mean separation instead costs an additional factor $3/2$.",
+      "L3": "**L3 · Response.** At fixed $\\alpha$, Yukawas and reference $f_p$, let $x=m_e/m_p$, $r=x/(1+x)$. With R302's natural units and $X=v/\\Lambda$, $a_Hm_e=(1+x)/\\alpha$ responds by $r(1-f_p)d\\ln X$. In proton units $a_H m_p=(1+1/x)/\\alpha$ responds by $-(1-r)(1-f_p)d\\ln X$. Opposite frequency sensitivity cancels the scale change in L2. The infinite proton gives $a_H=a_0$ and zero electronic response. Zero $\\alpha$ removes the bound state and zero mass invalidates the comparison.",
+      "L4": "**L4 · Parents.** [STO S2](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/theory.md#L68) supplies the conditional mass-ratio change. The relative Schrödinger law, attractive Coulomb potential, radial probability rule and scattering instrument are external. The common mass history and isotope must be specified.",
+      "L5": "**L5 · Reconstruction.** For a normalized ground-state exponential of width a the energy is $\\hbar^2/(2\\mu_p a^2)-\\alpha\\hbar c/a$. Stationarity gives the positive minimum above. Substitution of this exponential into the radial equation cancels the inverse-radius coefficient and gives the nodeless negative ground energy. The radial distribution scales as $r_{\\rm sep}^2\\exp(-2r_{\\rm sep}/a)$. Its maximum is a. Imported excited-state quantization supplies [the line gap](D5-01.md).",
+      "L6": "**L6 · Removal.** Vary $\\alpha$ by a factor two and divide $\\mu_p$ by four. The gross spectral gap stays fixed and the length doubles. This is a degeneracy after removing the electromagnetic calibration. Even at fixed coupling one must specify whether the reader counts a radial probability peak, its mean or a scattering length. The normalized ground state gives distinct values for peak and mean.",
+      "L7": "**L7 · Proposal.** A calibrated spatial form factor of a neutral ground-state atom, with nuclear and center-of-mass terms independently removed, could provide a second reader. A theoretical scale from the same atomic line would pose a circular test. This is a measurement request only.",
+      "L8": "**L8 · Falsifier.** Compare an independently inferred separation scale to the reciprocal transition via L2 under declared recoil, fine structure, charge-size and radiative corrections. A corrected mismatch outside joint calibration and transfer bounds challenges the atomic bundle.",
+      "L9": "**L9 · Competing model.** Standard fixed-scale Coulomb theory obeys exactly the same identity. A tabulated radius calculated from $R_\\infty$ and $\\alpha$ shares spectral calibration since $a_0=\\alpha/(4\\pi R_\\infty)$ in the infinite-mass convention. Using that length again can constrain bookkeeping while leaving the proposed material transfer untested. If $\\alpha$ changes, the product tracks $\\alpha$ even if all mass ratios stay fixed.",
+      "L10": "**L10 · Gap.** R314 recorded no independent spatial observation. [Parthey et al., PRL 104 (2010), 233001, abstract](https://doi.org/10.1103/PhysRevLett.104.233001) give an isotope frequency difference with 15 Hz uncertainty and a fitted nuclear mean-square charge-radius difference of $3.82007(65)$ fm$^2$. Both differ from the desired spatial reader. The [Jentschura analysis, abstract](https://link.aps.org/accepted/10.1103/PhysRevA.83.042505) uses the frequency to constrain nuclear size. No independent hydrogen electron-profile length, covariance with the frequency scale or matched transition for that recovered profile was obtained from these inputs. Remains open. No promotion."
+    },
+    "response": "One point-atom reader used twice",
+    "derivation": "conditional",
+    "measurement": "missing length",
+    "instrument": "Isotope frequency only",
+    "missing": "Coulomb binding and the same reduced mass determine both.",
+    "next": "Supply an independent relative spatial reader.",
+    "proposal": "pending author",
+    "priority": "not assessed",
+    "log_domain": "positive only, zero separately in L3",
+    "symbols": {
+      "v": "VEV",
+      "Lambda3": "Lqcd",
+      "M": "Planck",
+      "Lambda_c": "LambdaCos"
+    },
+    "relations": [
+      [
+        "A",
+        "1/(alpha*mu)"
+      ],
+      [
+        "gap*A",
+        "3*alpha/8"
+      ]
+    ]
+  },
+  "LAW-000041": {
+    "schema_version": 1,
+    "id": "LAW-000041",
+    "alias": "D9-01",
+    "batch": "B",
+    "title": "Silicon density as an occupied-site count",
+    "primary": "F28",
+    "auxiliary": [],
+    "source": "experiments/R589/D9-01.md",
+    "sha": "251dc6dd9db20afed5e04c5f841c20843d1a44aa",
+    "input": "d59b460745c02c77b6e95bb4877950d08cf1e5ad1b9dbf2ce13670a951ad9c52",
+    "layers": {
+      "L0": "**L0 · Registration.** Preserve RESPONDS, matter, evaluations 1–3. R314 audited a discrepancy between two routes to h. The present question asks which inputs actually close a particular lattice count.",
+      "L1": "**L1 · Conventions.** In a local rest frame use the conventional diamond cubic cell of side a with eight regular sites. Let $Z_c=8$ be their number, $V_c=a^3$, V the corrected bulk volume, m the ideal-site corrected mass, $\\bar m=M_{\\rm mol}/N_A$ the isotope-weighted atomic mass. At finite size one needs a boundary convention. All energies in scale derivatives use $\\hbar=c=1$. In SI the mass density is in kg m$^{-3}$. Its natural equivalent divided by $m_e^4$ is $D=\\rho(\\hbar/m_ec)^3/m_e$ with $\\rho$ the SI mass density. $\\Lambda$ is the strong scale, not a cosmological constant.",
+      "L2": "**L2 · Observable.** Use the dimensionless closure\n$$Q_\\rho=\\frac{m a^3}{8V\\bar m}.$$\nUsing a single diameter as if it represented the full sphere gives a volume bias of approximately three times its relative diameter bias. For a surface that is a radial graph $R(\\Omega)$ about one interior origin the exact volume is $\\int R(\\Omega)^3d\\Omega/3$. Cubing the angular mean radius loses the shape moments. The physical reading is a ratio to independently supplied mass and length standards. The dimensionless particle count per reference volume comes from $V/a^3$.",
+      "L3": "**L3 · Local derivative.** Define $x=v/\\Lambda$, $y=M/\\Lambda$, $M=\\sqrt{\\hbar c/G}$, $a_0=\\hbar/(\\alpha m_e c)$, $\\eta=8(a_0/a)^3$ and $\\chi=\\bar m/m_p$. For fixed couplings,\n$$D=\\alpha^3\\eta\\chi\\,m_p/m_e,\\qquad d\\ln D=(f_p-1)d\\ln x+d\\ln(\\eta\\chi).$$\nThe [STO S2 local rule](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/theory.md#L68) uses a fraction $f_p$ **at the evaluation point**. With $m_p=A\\Lambda+Bv$, $f_p=Bx/(A+Bx)$, its derivative with respect to $\\ln x$ is $f_p(1-f_p)$. The fixed-structure approximation in R306 drops the last differential. Holding $\\chi$ fixed approximates the whole atom by a constant multiple of proton mass. If the material follows a different fraction, $\\partial_{\\ln x}\\ln\\chi=f_{\\rm at}-f_p$, so two solids' responses need not cancel exactly. No y derivative occurs for fixed local dimensionless structure in negligible gravity.",
+      "L4": "**L4 · Origin.** The count needs lattice geometry, species occupancy and additivity of material mass, including a consistent treatment of binding. A many-electron force model is needed for $a/a_0$. To see what it supplies, rescale lengths by $a_0$ in a nonrelativistic fixed-nuclei Coulomb Hamiltonian. Kinetic and Coulomb energies then share $\\alpha^2 m_e c^2$. The minimizing dimensionless spacing still depends on phase and structure. No support equation or four-dimensional common scaling selects the minimum.",
+      "L5": "**L5 · Reconstruction.** A bulk count $8V/a^3$ gives $m=8V\\bar m/a^3$ and, conditionally, $N_A=8M_{\\rm mol}V/(m a^3)$. This latter inference requires molar mass in kg/mol, length in m and mass in kg. Inserting that inferred $N_A$ into the closure gives one identically. For a finite real specimen take the historical correction $m=m_{\\rm sphere}-m_{\\rm SL}+m_{\\rm deficit}$. A deficit means ideal regular-site mass exceeds the actual bulk mass. The sign matters for vacancies. Surface volume and mass must use one boundary.",
+      "L6": "**L6 · What can change?** Remove occupancy. Each independent site has a vacancy fraction r. At unchanged lattice geometry the ideal density acquires the factor $1-r$ when every occupied site holds the same species. It goes to zero at r = 1, where a self-supporting crystal ceases to be assumed. Remove spacing. Two positive-volume phases of equal mass per cell with $a'=2a$ have densities in ratio 1/8. Remove shape. A sphere and a cube of exactly equal bulk volume and ideal site density differ in surface mass, so uncorrected weighing can differ. The exact support-counting limit requires the boundary correction. V tending to zero does not admit a continuum cell average. Negligible self-gravity can be removed entirely from this count.",
+      "L7": "**L7 · Closing input.** Independently measure occupation, spacings, composition and surface response with traceable scales. For a varying-scale prediction one also needs the derivative of these quantities at fixed temperature and pressure protocol. For example $V_c(T)=V_c(0)(1+\\gamma T)$ with either sign of $\\gamma$ and positive bracket changes the response by $-\\gamma\\,dT/(1+\\gamma T)$ even at the same instantaneous material mass. This example only identifies the missing derivative. The phase and zero-temperature reference of R306 must be recovered before assigning a drift.",
+      "L8": "**L8 · Prediction rule.** Compare an independently realized mass and a predicted $8V M_{\\rm mol}/(a^3 N_A)$ using a gravimetric chain independent of the tested sphere. Hold the reference epoch, crystal orientation calibration, isotopes and defect conventions fixed. The following exercise is retrospective.",
+      "L9": "**L9 · Discriminator.** Reject a fully specified material model if the two uncertainties after all shared terms leave disjoint regions. For log inputs $(m,a,V,M_{\\rm mol},N_A)$ use the weights $(1,3,-1,-1,1)$ against their joint covariance. A rival with the same cell response and ordinary counting produces the same result. When $f_p=1$ the leading density in electron units does not move. An equality at fixed structure cannot isolate the cause of the scaling.",
+      "L10": "**L10 · Measurement.** [Azuma et al. (2015), Eq. 1, §2, Eq. 4, Tables 12–14 and §4](https://arxiv.org/pdf/1512.05642#page=18) determined the atom count in two repolished enriched silicon spheres at 20.0 °C (ITS-90) and 0 Pa. Their molar mass uses isotopic assay. A combined X-ray/optical interferometer supplies the cell scale, optical diameters give volume, and masses are compared to standards then traceable to the international prototype of the kilogram. The common isotope estimate and interferometer reference correlate the two reductions. Point-defect and surface inputs also enter the mass or dimensions. The published uncertainties include covariances. Decimal parentheses below apply to the last quoted digits.\n\n| Sphere | $M_{\\rm mol}$ (g/mol) | a (pm) | V (cm³) | m (g) | Derived $N_A/10^{23}$ (mol$^{-1}$) |\n|---|---:|---:|---:|---:|---:|\n| AVO28-S5c | 27.97697009(15) | 543.0996219(10) | 430.8912891(69) | 999.698359(11) | 6.02214072(13) |\n| AVO28-S8c | 27.97697009(15) | 543.0996168(11) | 430.7632225(65) | 999.401250(16) | 6.02214080(14) |\n\nRounded inputs give S5c density $2320.070942$ kg/m³ versus the authors' $2320.070943(46)$, a rounding difference of about $0.000001$ kg/m³. The geometric S5c count is $2.1518857030\\times10^{25}$. Replaying the two calculations gives 6.02214071964 and 6.02214080133 in table units. The authors report a relative difference $13(20)\\times10^{-9}$ and a combined $6.02214076(12)\\times10^{23}$ mol$^{-1}$. The pair difference uncertainty already reflects the shared inputs. Replacing it by a quadrature of the two marginal errors would discard those dependencies.\n\nThe same article §4 gives an external route via the NRC watt balance. The reported $N_A h=3.9903127176(28)\\times10^{-10}$ J s mol$^{-1}$ divided by $h=6.62607011(12)\\times10^{-34}$ J s gives a fractional offset of about $+7.2\\times10^{-9}$ relative to the combined sphere result. Both mass routes depended on kilogram calibration and recalibration. The covariance of this contrast was not reconstructed. The older 2010 discrepancy in R314 stays in the record. The later comparison does not locate a cause of that discrepancy. In today's SI, $N_A$ is fixed, so the historical inference can be inverted to realize a mass. The 20 °C experiment supports a metrological closure with imported physics. It supplies neither a zero-temperature derivative nor a comparison of different scale states. Historical stage 3 retains its original scope. New audit pending."
+    },
+    "response": "Shared lattice calibration",
+    "derivation": "conditional",
+    "measurement": "calibrated proxy",
+    "instrument": "Two silicon spheres",
+    "missing": "Occupancy and relative cell geometry stay fixed.",
+    "next": "Price shared impurities and ascertain geometry at the same epoch.",
+    "proposal": "pending author",
+    "priority": "not assessed",
+    "log_domain": "positive only, zero separately in L3",
+    "symbols": {
+      "v": "VEV",
+      "Lambda3": "Lqcd",
+      "M": "Planck",
+      "Lambda_c": "LambdaCos"
+    },
+    "relations": [
+      [
+        "D*cell",
+        "Zcell*atom"
+      ]
+    ]
+  },
+  "LAW-000042": {
+    "schema_version": 1,
+    "id": "LAW-000042",
+    "alias": "D9-02",
+    "batch": "B",
+    "title": "Echo compared to directional modulus",
+    "primary": "F28",
+    "auxiliary": [],
+    "source": "experiments/R589/D9-02.md",
+    "sha": "251dc6dd9db20afed5e04c5f841c20843d1a44aa",
+    "input": "c1561d2fbdc215270365054dbaf4aec70b7b694847744655505d0a21e2811a79",
+    "layers": {
+      "L0": "**L0 · Registration.** Preserve RESPONDS, reader both, evaluations 1–2. R314 found an oscillating-field bound obtained using the quartz sensitivity as input. The open question concerns an actual speed reading and whether an independent stiffness predicts it.",
+      "L1": "**L1 · Conventions.** In local proper coordinates let $\\rho>0$ denote the bulk density of a homogeneous crystal, $C_{ijkl}$ its adiabatic incremental elastic tensor at specified temperature and stress and $\\hat n$ a unit wave normal in the specimen frame. Neglect loss, body forces, prestress and piezoelectric boundary effects in the simplest branch. Require small strain, positive mode stiffness, many lattice spacings per wavelength and negligible dispersion across the echo band. The [R306 zero-temperature limit](../R306/NOTES.md) additionally fixes isotope mix, structure, mode, $\\alpha$, Yukawa couplings and the number of cells.",
+      "L2": "**L2 · Observable.** A longitudinal echo at normal incidence that returns through a thickness H after proper interval $\\Delta\\tau$ gives the dimensionless ratio $U=2H/(c\\Delta\\tau)$ with c the light speed in vacuum. It is the propagation speed of an identified pulse divided by c. Comparing it with a phase speed needs the stated dispersion and path assumptions. The echo time must exclude cable, film, launch and reflection delays. The optical or mechanical length scale must be independently measured. A plate frequency in optical ticks is a different observable.",
+      "L3": "**L3 · Local derivative.** Use $\\hbar=c=1$ here, $\\eta=8(a_0/a)^3$ for an ideal Si cell, $\\chi=m_{\\rm at}/m_p$ and $\\kappa=C_{\\hat n}/(\\alpha^5m_e^4)$ for its chosen eigenvalue. Write $x=v/\\Lambda$, $y=M/\\Lambda$. At fixed couplings,\n$$U=\\alpha\\sqrt{\\frac{\\kappa}{\\eta\\chi}}\\sqrt{\\frac{m_e}{m_p}},\\qquad\n2d\\ln U=(1-f_p)d\\ln x+d\\ln\\kappa-d\\ln(\\eta\\chi).$$\nThe [STO S2 differential](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/theory.md#L68) uses the fraction at the local scale and fixed proton coefficients. Dropping the last two material terms recovers the first row of R306 F02. If the atomic fraction differs, the mass entry changes from $1-f_p$ to $1-f_{\\rm at}$. A local $f_p=1$ suppresses that leading term. A material force derivative can still remain. Doubling a constant G at fixed local material conditions has no direct effect on this nongravitating laboratory problem.",
+      "L4": "**L4 · Genealogy.** From mass and momentum balance with conserved mass density and a displacement field u, $\\rho\\,\\partial_t^2u_i=\\partial_j\\sigma_{ij}$. A separate constitutive law is $\\delta\\sigma_{ij}=C_{ijkl}(\\partial_lu_k+\\partial_ku_l)/2$. For the convention of positive tension $C$ enters with positive wave-speed squared. Elasticity, the microscopic Born–Oppenheimer energy and adiabatic protocol are imported. The only scale step inherited from STO here is the conditional log response to $v/\\Lambda$.",
+      "L5": "**L5 · Reconstruction.** A mode of wave vector $k\\hat n$ obeys\n$$C_{ijkl}n_j n_l e_k=\\rho\\,(\\omega/k)^2e_i.$$\nTake a specified polarization eigenvector e. The eigenvalue $C_{\\hat n}$ in Pa divided by density in kg m$^{-3}$ has units m$^2$ s$^{-2}$. In the cubic [100] longitudinal case it is $C_{11}$, and for [110] longitudinal it is $(C_{11}+C_{12}+2C_{44})/2$. They can differ. The measured specimen below is not assigned either orientation. Electronic spring energy per cell of order $\\alpha^2m_e$ divided by $a_0^3$ gives the modulus scale used in L3. A nondispersive plate of thickness $H=N_\\ell a_0 s_\\ell$ with fixed $N_\\ell$ and shape $s_\\ell>0$ has fundamental $cU/(2H)$. Relative to an electronic clock proportional to $\\alpha^2 m_e$ the leading exponents match L3 when $s_\\ell$ is fixed. Finite-frequency microstructure and the pressure protocol can change this.",
+      "L6": "**L6 · Removal tests.** At identical mass and lattice spacing let two crystals have per-cell strain energies $K\\epsilon^2/2$ and $2K\\epsilon^2/2$ in a single mode, $K>0$. Both have the same energy minimum and density, but speeds differ by $\\sqrt2$. Holding K and atomic mass instead, cells with double volume have both density and stiffness halved, leaving speed unchanged. Holding the lattice geometry and removing gravity has no effect on a freely supported small laboratory specimen. The local law cannot infer a lattice length from the speed alone. $C_{\\hat n}=0$ gives no linear restoring speed. A negative eigenvalue gives an unstable branch, and at zero mass density the inertial equation loses the stated reader. Do not take a log response on any such branch.",
+      "L7": "**L7 · Closing input.** An independently measured directional stress derivative with the acoustic thermodynamic boundary, together with matched density and thickness, would predict a transit. A static isothermal derivative may need conversion. For two laws $C(T)=C_0[1\\pm b(T-T_0)]$, $b>0$, both have the same measured modulus at $T_0$ and opposite temperature slopes over their positive domain. At fixed density their thermal speed slopes are $\\pm b/2$ in log units per kelvin. A varying density adds $-\\partial_T\\ln\\rho/2$. The temperature response can thus mask either direction of a postulated scale change.",
+      "L8": "**L8 · Prediction rule.** Seek an independently calibrated $\\rho$ and $C_{\\hat n}$ for exactly the same crystal, mode, stress, frequency and isotopic state. Compare the predicted positive $2H\\sqrt{\\rho/C_{\\hat n}}$ with the propagation delay. Hold the electronic length and time references and their errors explicit. The following comparison was chosen after the earlier mass-scale work and is retrospective.",
+      "L9": "**L9 · Discriminator.** For independent inputs test $Q_s=\\rho (2H/\\Delta\\tau)^2/C_{\\hat n}$. Its log covariance weights on $(\\rho,H,\\Delta\\tau,C_{\\hat n})$ are $(1,2,-2,-1)$. A closed residual excluding unity after dispersion, geometry and calibration charges would reject this closure. Inferring $C_{\\hat n}$ from the same echo fixes $Q_s=1$ by construction. The alternative of conventional elasticity with identical mass and stiffness produces the same speed. At fixed $\\alpha$ the product $D U^2=\\kappa\\alpha^5$ involves the unknown material factor $\\kappa$. Eliminating the count with D9-01 or adding the phase-scale proxy of D5-01 cannot supply this restoring force. D7-01 at two different epochs and densities cannot calibrate it either. An extra observation of the same elastic energy just expressed in different units is rank redundant.",
+      "L10": "**L10 · Measurement.** [Reda et al., Composite Interfaces, DOI 10.1080/09276440.2018.1500205](https://doi.org/10.1080/09276440.2018.1500205), [accessible article text, Materials and methods, Fig. 1, Table 1, §3.1 and Fig. 3](https://www.academia.edu/93376972/Interface_characterization_at_nanometer_scale_using_very_high_frequency_ultrasounds), reports a silicon–air reference zone in a 3 GHz silicon–silica experiment. A ZnO transducer on the substrate and a vector network analyzer give a round-trip delay of 183.9 ns for nominal thickness 0.776 mm. The reported reference echo therefore gives\n$$\\frac{2(0.776\\times10^{-3})}{183.9\\times10^{-9}}=8439.37\\ {\\rm m/s},\\qquad U=2.81507\\times10^{-5}.$$\nThis reproduces the reported 8439 m/s. The table uses 8434 m/s to help assign echoes. The 0.064% comparison to that input cannot be interpreted as a significance. The opened text gives no separate error budget for the thickness and echo delay of this reference, independent wafer orientation calibration or independent directional modulus. The fractional timing error enters with minus sign, and the length with plus sign. Their covariance is needed even for the ratio alone. Decimal rounding is not a standard uncertainty. Combining the table's nominal 2300 kg/m³ with the echo would infer 163.81 GPa. This multiplication is an inversion, not an external modulus test. The enriched spheres in [D9-01](D9-01.md) are different specimens. Transplanting their density to the wafer would mix calibration states. The table lists room-temperature reference values. The timed echo constrains a mode under the echo assignment. The material sensitivity and zero-temperature derivative remain open. R314's lack of a direct sensitivity test survives this additional speed observation. New review pending."
+    },
+    "response": "Unknown stiffness can imitate density",
+    "derivation": "conditional",
+    "measurement": "speed measured",
+    "instrument": "Silicon echo",
+    "missing": "A directional elastic coefficient in electronic pressure units is constant.",
+    "next": "Check a separate mode- and temperature-matched stiffness.",
+    "proposal": "pending author",
+    "priority": "not assessed",
+    "log_domain": "positive only, zero separately in L3",
+    "symbols": {
+      "v": "VEV",
+      "Lambda3": "Lqcd",
+      "M": "Planck",
+      "Lambda_c": "LambdaCos"
+    },
+    "relations": [
+      [
+        "D*W**2",
+        "K"
+      ]
+    ]
+  },
+  "LAW-000046": {
+    "schema_version": 1,
+    "id": "LAW-000046",
+    "alias": "C1",
+    "batch": "C",
+    "title": "Continuity on a moving control volume",
+    "primary": "F14",
+    "auxiliary": [],
+    "source": "experiments/R590/C1.md",
+    "sha": "251dc6dd9db20afed5e04c5f841c20843d1a44aa",
+    "input": "73d0c934fd41e765644b2b33ac9377102ca8219c0fb1c3d5a8d58f483b015550",
+    "layers": {
+      "L0": "**L0 · Registration.** New continuity question. Historical [D9-01](../R589/D9-01.md) supplies a possible density reader at one epoch. Counting particles in a solid does not supply their current through a fluid boundary.",
+      "L1": "**L1 · Conventions.** Use a local inertial laboratory, proper seconds and metres to Newtonian order, nonrelativistic velocities and a smooth compact control region $V(t)$ with outward unit normal n and surface velocity w. Let $\\rho$ be local mass density in kg per cubic metre, u barycentric velocity, and s volumetric mass injection in kg per cubic metre per second. Fixed nonreacting constituents have constant particle mass during a run. External sources include material crossing an unresolved port only if the port has been omitted from the explicit flux accounting.",
+      "L2": "**L2 · Observable.** A balance reads corrected accumulated mass, a clock supplies elapsed time, and an independent flow probe should read inward minus outward mass rate. Normalize the signed diagnostic by a fixed positive mass standard $m_0$,\n$$R_m=\\frac{m(t_2)-m(t_1)+\\int_{t_1}^{t_2}\\oint_{\\partial V}\\rho(\\mathbf u-\\mathbf w)\\cdot\\mathbf n\\,dA\\,dt-\\int_{t_1}^{t_2}\\int_V s\\,dV\\,dt}{m_0}.$$\nEach numerator term is kg. A positive inlet increases the inventory by contributing a negative outward flux. A common time origin and aperture must be used.",
+      "L3": "**L3 · Scale response.** With [STO S2](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/theory.md#L68) and fixed dimensionless couplings a reader that compares an imported proton-like inventory to electronic mass units has conditional slope $f_p-1$ against $\\ln(v/\\Lambda)$ at fixed count. The local fraction can vary. The residual $R_m=0$ has no logarithmic derivative. Comparing two closed parcels of the same species cancels the shared mass scale. Holding an SI kilogram rather than an electronic unit invokes additional apparatus. At $f_p=1$ the leading electronic contrast goes dark.",
+      "L4": "**L4 · Source.** Independent premises are conserved particle count along a material tube, a fixed per-particle mass, Euclidean local volume, a common clock, and differentiable advection. The geometric transport formula follows by adding the thin shell swept by each outward face in dt. This is separate from the ideal gas law of [D4-01](../../translation/D4.json). No force law is required.",
+      "L5": "**L5 · Derivation.** For the material map with positive Jacobian J, particle count in an initial element demands $\\rho J=\\rho_0$ at fixed mass. The determinant derivative gives $\\dot J=J\\nabla\\cdot\\mathbf u$. Thus $\\partial_t\\rho+\\nabla\\cdot(\\rho\\mathbf u)=0$ without injection. Allowing an additive source s replaces the right side by s. The moving-shell derivative gives\n$$\\frac{d}{dt}\\int_{V(t)}\\rho\\,dV=\\int_V s\\,dV-\\oint_{\\partial V}\\rho(\\mathbf u-\\mathbf w)\\cdot\\mathbf n\\,dA.$$\nAt a static sealed tank $\\mathbf u=\\mathbf w=0$ and $s=0$, inventory is fixed. For time-independent through-flow in a fixed tube, the two integrated mass rates agree even with distinct areas and densities. This statement concerns integrals over the profile.",
+      "L6": "**L6 · Removal tests.** At uniform positive density, a rigid translation with $\\mathbf u=\\mathbf w$ gives zero relative flux. A more discriminating control takes stationary fluid with a fictitious outward moving spherical surface of radius $R(t)>0$. The inventory derivative $4\\pi R^2\\rho\\dot R$ exactly cancels the relative flux $-4\\pi R^2\\rho\\dot R$. Using u alone would predict zero growth. Now retain zero relative flux but allow a common mass factor $m(t)=m_*e^{kt}$ and fixed particle number N. The source-free particle equation remains true while the material mass derivative is $kNm(t)$. A nonzero residual could reflect a missing coupling or missed leakage. In vacuum the integrated law survives with zero density but division by density to recover u is invalid.",
+      "L7": "**L7 · Closing input.** Prescribe a conserved current, including the definition of the carried rest mass. When the mass per particle changes smoothly for a conserved number current, $s=\\rho D_t\\ln m$ where $D_t=\\partial_t+\\mathbf u\\cdot\\nabla$. One additionally needs a model for the energy exchange supplying that change. A premise that all scale ratios are constant can make a change of units unobservable. Independent number and energy meters would be needed to distinguish actual exchange.",
+      "L8": "**L8 · Prediction rule.** During a synchronized interval the mass entering an open collection line should equal the corrected tank gain plus the mass stored between test section and tank, with independently charged leaks, evaporation and tare. Pressure alone gives no mass rate. A static pressurized cylinder and a moving uniform stream can share local pressure. This audit is retrospective.",
+      "L9": "**L9 · Discriminator.** For a genuine comparison use a second mass-flow calibration or blind transport interval, include common scale, timing, buoyancy, water temperature and end-inventory errors. A closed interval on $R_m$ that excludes zero challenges the complete calibrated source-free accounting. A multiplicative scale error common to the tank and a meter calibrated against it can leave an exact zero. A second ordinary transport model predicts the same conservation.",
+      "L10": "**L10 · Measurement.** [NIST SP 250-98, Table 2, §§8–8.4, Tables 3 and 4](https://doi.org/10.6028/NIST.SP.250-98), [budget on PDF pp. 20–21](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.250-98.pdf#page=20), describes a working dynamic gravimetric water standard. A line fit to buoyancy-corrected scale readings supplies a slope, with connecting-volume storage assessed separately. At the nominal 15 kg/s budget the combined relative standard uncertainty is 0.011%. The reported expanded mass-flow uncertainty is 0.022% at $k=2$, about 0.0033 kg/s. At the tabulated 995.92 kg/m³ this nominal rate corresponds to 0.0150615 m³/s. The reported expanded volumetric uncertainty is 0.030%. Section 8.4 reports 0.035% expanded uncertainty for the best mass calibration factor, distinct from standard performance. The collection clock, regression and scale calibration enter together, and later customer installation costs are additional. These are calibration budgets at a stated working point. The conversion and the meter fitted by that collection do not provide independent validation of conservation. No residual or scientific review stage is assigned from the uncertainty table alone."
+    },
+    "response": "Closed mass current",
+    "derivation": "conditional",
+    "measurement": "calibrated rate",
+    "instrument": "NIST water flow",
+    "missing": "Measured species has a source-free current.",
+    "next": "Keep connecting storage and wall velocity.",
+    "proposal": "pending author",
+    "priority": "not assessed",
+    "log_domain": "positive only, zero separately in L3",
+    "symbols": {
+      "v": "VEV",
+      "Lambda3": "Lqcd",
+      "M": "Planck",
+      "Lambda_c": "LambdaCos"
+    },
+    "relations": [
+      [
+        "flux",
+        "density*speed*area"
+      ]
+    ]
+  },
+  "LAW-000047": {
+    "schema_version": 1,
+    "id": "LAW-000047",
+    "alias": "C2",
+    "batch": "C",
+    "title": "Momentum balance on directed cuts",
+    "primary": "F14",
+    "auxiliary": [],
+    "source": "experiments/R590/C2.md",
+    "sha": "251dc6dd9db20afed5e04c5f841c20843d1a44aa",
+    "input": "397c4f4525b3ae157add716594619e9ed289b521e337d7b47c2319e2b02f0dfe",
+    "layers": {
+      "L0": "**L0 · Registration.** Ask whether one scalar pressure and a calibrated through-flow determine the net support load. Use a straight tube and a turning tube as adversarial controls. The historical [gas relation](../../translation/D4.json) constrains a state given additional thermal inputs.",
+      "L1": "**L1 · Conventions.** Work in the same inertial laboratory as C1. Let $\\mathbf u$ be local material velocity, $\\mathbf w$ the boundary speed, $\\rho>0$ the mass density, $\\mathbf b$ acceleration per unit mass, p positive compressive pressure and $\\boldsymbol\\sigma=-pI+\\boldsymbol\\tau$ the Cauchy stress, with tension positive. Take smooth source-free matter and a smooth closed boundary, resolving all inlets and outlets. Ignore relativistic, gravitational clock and radiative momentum corrections in this local control. Any external impulse from gravity is included in b.",
+      "L2": "**L2 · Observable.** For a positive reference mass $m_0$ and speed $U_0$ compare the net measured external impulse to the change in stored momentum plus outward vector momentum flux, all divided by $m_0U_0$. An instrument reading the force of the fluid on the wall has the opposite sign to that wall's force on the fluid. Include inlet and outlet pressure on the cuts and support tare once. Time integration uses the same proper intervals as the flux measurement.",
+      "L3": "**L3 · Response.** Normalize the force difference by $m_0U_0/\\Delta t$, with $\\Delta t>0$. A common change of units scales all impulse terms together. The zero balance has no log slope. At a reversal use signed components, not logarithms of an absolute speed through zero. A force meter against an electronic clock and a length reader needs independent calibration of its mass and time standards. [STO S2](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/theory.md#L68) alone fixes no velocity profile, traction or pressure. For fixed particle count and $U_0/c$, the dimensionless reference momentum in electron units has leading derivative $f_p-1$ in $\\ln(v/\\Lambda)$ only under the fixed-composition mass approximation. That derivative belongs to the reference.",
+      "L4": "**L4 · Genealogy.** Import Newtonian impulse balance for a material set, locality of contact forces, the Cauchy stress representation and the moving-volume transport identity used in C1. Internal exchanges cancel in the total. Neglect external couples and internal spin for symmetric stress. The assignment of the isotropic part to a thermodynamic pressure requires a constitutive convention. The velocity equation alone does not determine the shear tensor.",
+      "L5": "**L5 · Reconstruction.** For a material set the derivative of momentum equals the applied volume and surface force. Replace its boundary velocity by w at the same instant to obtain\n$$\\frac{d}{dt}\\int_V\\rho\\mathbf u\\,dV+\\oint_{\\partial V}\\rho\\mathbf u[(\\mathbf u-\\mathbf w)\\cdot\\mathbf n]\\,dA=\\oint_{\\partial V}\\boldsymbol\\sigma\\mathbf n\\,dA+\\int_V\\rho\\mathbf b\\,dV.$$\nEvery term is in newtons. Velocity transporting mass crosses relative to the face, but the transported momentum per mass is the inertial velocity. Localizing and subtracting u times the continuity equation yields\n$$\\rho D_t\\mathbf u=-\\nabla p+\\nabla\\cdot\\boldsymbol\\tau+\\rho\\mathbf b.$$\nPositive pressure on an outward face pushes inward. If an extra mass rate density s were admitted at velocity $\\mathbf u_s$, the conservative source would be $s\\mathbf u_s$ and the acceleration equation would receive $s(\\mathbf u_s-\\mathbf u)$. Discarding this difference is a hidden equal-velocity assumption.",
+      "L6": "**L6 · Missing terms.** For a steady inviscid stream with uniform pressure on each of its ports of equal port area A, equal speed U and mass flow q, take ambient gauge pressure zero on both cuts and negligible body force. Straight entry and exit with the same vector yield zero support impulse per time. Turning the exit by 90 degrees from $+\\hat x$ to $+\\hat y$ at the same q changes the wall-on-fluid force to $q U(\\hat y-\\hat x)$. Dropping incoming momentum would give a spurious $qU\\hat y$ and a false force even for a straight channel. Holding these velocities fixed while increasing only inlet gauge pressure by $\\delta p$ changes the required support by $-A\\delta p\\,\\hat x$ at matched body force and profile. An additional pump or resistance can maintain the prescribed boundary data. These are balances on distinct apparatuses, not independent spontaneous variations of one solution.",
+      "L7": "**L7 · Closing input.** Require the full profile or a calibrated flux second moment. At one cut on $0\\le z\\le1$ with constant density, a plug U and a parallel profile $6Uz(1-z)$ have the same integrated mass current. Their momentum rates are $\\rho A U^2$ and $6\\rho A U^2/5$ by the elementary integrals. Neither one scalar pressure nor the shared first moment selects one. Independent tangential loads and the stress law remain separate. A closure making all support forces functions of q alone fails this control.",
+      "L8": "**L8 · Prediction rule.** Specify the velocity vectors and second moments on the cuts, pressure resultants, body acceleration, measured motion of the supports and changes in fluid inventory before comparing a withheld force probe. Static rest with zero shear gives $\\nabla p=\\rho\\mathbf b$, hence $dp/dz=-\\rho g$ upward in uniform downward gravity. A uniform force-free translation at constant pressure is also allowed. A sealed comoving body with no external force maintains constant momentum. Neither case permits division by a vanishing mass flux.",
+      "L9": "**L9 · Discriminator.** Integrate the measured support in time and subtract the predicted support, allowing joint sensor and aperture errors. In a Galilean boost by constant V the stored momentum changes by $-\\mathbf V m$ and the outward momentum flux by $-\\mathbf V$ times the outward mass flux. Their changes cancel by C1. A moving-boundary test that fails this cancellation diagnoses a frame problem before any physical rejection. A remaining closed error set excluding zero challenges the declared balance. A different constitutive model giving the same tractions, velocity moments and body load yields identical impulse.",
+      "L10": "**L10 · Measurement gap.** [C1 Table 2 replay](C1.md) establishes the scale of a measured mass rate at a specified uncertainty. The same calibration supplies neither an independent wall impulse nor a joint vector-velocity and storage measurement. The nominal 15 kg/s would contribute $15U$ N to the magnitude of one plug-flow port term when U is entered in m/s. Its mass-channel cost alone would be $0.0033|U|$ N at the quoted coverage, assuming an independently exact speed. U is deliberately unevaluated. No thrust was measured here. Reusing the tank balance as both mass and reference reaction without measuring the incoming force correction risks shared biases. A calibrated wall force, independent port velocities, pressures, timing and cross-covariance are the outstanding data. Review pending.\n\nPressure uniformity in the plug example is a condition on each port alone. Inside the volume one needs the actual pressure field or its net force with shear."
+    },
+    "response": "Vector impulse cost",
+    "derivation": "conditional",
+    "measurement": "missing force",
+    "instrument": "Mass channel only",
+    "missing": "Local Newtonian momentum with Cauchy traction applies.",
+    "next": "Obtain a port velocity tensor and a force standard.",
+    "proposal": "pending author",
+    "priority": "not assessed",
+    "log_domain": "positive only, zero separately in L3",
+    "symbols": {
+      "v": "VEV",
+      "Lambda3": "Lqcd",
+      "M": "Planck",
+      "Lambda_c": "LambdaCos"
+    },
+    "relations": [
+      [
+        "force",
+        "flux*speed"
+      ]
+    ]
+  },
+  "LAW-000048": {
+    "schema_version": 1,
+    "id": "LAW-000048",
+    "alias": "C3",
+    "batch": "C",
+    "title": "Isotropic Newtonian stress",
+    "primary": "F14",
+    "auxiliary": [],
+    "source": "experiments/R590/C3.md",
+    "sha": "251dc6dd9db20afed5e04c5f841c20843d1a44aa",
+    "input": "30d9bd30db6c6c5040764473c97ec813fbafe66dd18eff8003318fe7d8e3df45",
+    "layers": {
+      "L0": "**L0.** [Protocol](PLAN.md) · F14 candidate. Compare symmetric stresses in [C2](C2.md) at a known velocity gradient. Conditional, independent material validation pending.",
+      "L1": "**L1.** A SI comoving continuum element is smooth, isotropic, passive, at positive absolute temperature T and free of internal torques. Cauchy tension is positive. P is thermodynamic compressive pressure. Use the symmetric rate $D=(\\nabla u+\\nabla u^T)/2$, $\\theta=\\mathrm{tr} D$, $D_0=D-I\\theta/3$ in three spatial dimensions. Time is local inertial time to leading nonrelativistic order. Pa s times an inverse second gives Pa. Proper-frame slip, spin density and large gradients require extra fields.",
+      "L2": "**L2.** Use plane shear between stationary and translating walls at gap h. At measured traction magnitude t and speed difference U report $t/P_{\\rm ref}$ against $U/(h\\nu_{\\rm ref})$, with independently calibrated positive pressure and cyclic frequency. The signed force on the transducer is opposite to the traction on the fluid. Pressure differences, geometry and thermal offsets share one apparatus.",
+      "L3": "**L3.** Choose the electronic rest energy E with fixed couplings as a local reference. The positive electronic rod gives dimensionless $\\eta/E^3$ for $\\hbar=c=1$. At fixed temperature ratio and composition, write $\\eta=E^3 b(X)$ with $X=v/\\Lambda$. At fixed dimensionless shear rate divided by E, viscous traction in electronic pressure units has log slope $d\\ln b/d\\ln X$ for positive b. The slope can be zero or negative. At zero strain and viscosity use direct stresses.",
+      "L4": "**L4.** S2 gives the reader-scale conversion. Local momentum balance fixes stress divergence. Angular momentum without couples gives stress symmetry. Linear instantaneous dependence on the symmetric gradient relative to the zero-rate hydrostatic branch, material isotropy and locality are new premises. Neither isotropy nor constituent mass scaling fixes a relaxation time.",
+      "L5": "**L5.** Orthogonal invariance of the linear map on symmetric tensors splits the trace and traceless parts. Equivalently contract the isotropic tensors $\\delta_{ij}\\delta_{kl}$ and $\\delta_{ik}\\delta_{jl}+\\delta_{il}\\delta_{jk}$ with D. Rigid rotations drop out. This gives\n$$\\sigma=-P I+2\\eta D_0+\\zeta\\theta I,\\qquad\n(\\sigma+P I):D=2\\eta D_0:D_0+\\zeta\\theta^2.$$\nTaking independently pure shear and pure dilation shows local nonnegative viscous heating for all such gradients exactly at $\\eta,\\zeta\\ge0$. This uses the equilibrium entropy balance with the other production channels switched off. Positivity says nothing about the sign of a static pressure derivative. A thermodynamically unstable homogeneous branch may have positive shear heating. The scalar term can be absorbed into an unobserved dynamic pressure unless the equilibrium pressure is independently known.",
+      "L6": "**L6.** In steady plane motion $u_x=Uy/h$ with uniform coefficients and constant pressure, $\\nabla\\cdot\\sigma=0$. Both $\\eta_0$ and $2\\eta_0$ give the same no-slip velocity and mass flow but a factor two in wall force and required heat removal. Conversely, at a fixed shear stress double the slope and halve viscosity. Keep a reservoir at the wall and the isothermal rates sufficiently small. Incompressibility hides every bulk coefficient. A negative shear coefficient drives rather than dissipates a shear perturbation. An anisotropic solid carries static stress at zero D.",
+      "L7": "**L7.** A proposed closure would specify both response functions of composition and temperature with positive dissipative branches. A Maxwell relaxation time gives a distinct competitor, matching the steady value with a new phase lag at finite frequency. Extension deferred.",
+      "L8": "**L8.** Set $\\eta$ on one positive speed and declare two extrapolations before testing. Doubling a sufficiently small speed at fixed geometry gives twice the shear traction under C3 and four times under a positive stress proportional to $|U|U$ fitted at the first speed. A slip change can also alter the slope. A genuine stress change at fixed material is needed.",
+      "L9": "**L9.** The balance equations permit both steady solutions. Only a separate force reader with bounded gap, wall slip and temperature can falsify the specified response. Pure unit renaming gives the same dimensionless result. A clock reused to infer speed and normalize its slope must occur once in the error vector.",
+      "L10": "**L10.** The [C1](C1.md) flow and [C4](C4.md) gas studies supply no matched pair of local wall stresses with independently resolved slip, temperature and slopes in this prescribed acquisition. Their error bars cannot calibrate bulk viscosity. The [D9-02 echo](../R589/D9-02.md) concerns solid elasticity. The experimental closure here is open. No viscosity has been fitted."
+    },
+    "response": "Dissipation leaves two coefficients",
+    "derivation": "conditional",
+    "measurement": "missing stress",
+    "instrument": "No independent rheometer",
+    "missing": "Stress is local, linear and isotropic.",
+    "next": "Calibrate material relaxation separately.",
+    "proposal": "pending author",
+    "priority": "not assessed",
+    "log_domain": "positive only, zero separately in L3",
+    "symbols": {
+      "v": "VEV",
+      "Lambda3": "Lqcd",
+      "M": "Planck",
+      "Lambda_c": "LambdaCos"
+    },
+    "relations": [
+      [
+        "traction",
+        "eta*shear"
+      ]
+    ]
+  },
+  "LAW-000049": {
+    "schema_version": 1,
+    "id": "LAW-000049",
+    "alias": "C4",
+    "batch": "C",
+    "title": "Sound on a thermal path",
+    "primary": "F13",
+    "auxiliary": [],
+    "source": "experiments/R590/C4.md",
+    "sha": "251dc6dd9db20afed5e04c5f841c20843d1a44aa",
+    "input": "a027db87cf617b3a808da85011706878dc0d9bda80bafacb965f4bc9bfc8421b",
+    "layers": {
+      "L0": "**L0 · Registration.** Local C4, candidate F13, cross-reference [D4-01](../R308/NOTES.md) and [D9-02](../R306/NOTES.md). [Pins and frozen scope](PLAN.md). These are related constitutive uses of waves. Preserve the historical SILENT ideal-gas law and the conditional solid response. No owner decision or new pass.",
+      "L1": "**L1 · Conventions.** In a local inertial frame at one epoch take a quiescent uniform fluid patch with $\\rho_0>0$, pressure $p_0>0$, fixed species and positive absolute temperature. Perturbations are small, smooth and longitudinal. The bulk wave is inviscid. The vessel for the measurement has walls whose effects must be removed before comparing to this law. Use SI mass density, not number density. At fixed composition set $K_s=\\rho_0(\\partial p/\\partial\\rho)_s$, s specific entropy. K has pressure units and $K_s/\\rho_0$ has units of squared velocity.",
+      "L2": "**L2 · Reader.** For a cavity with positive radius a and calibrated dimensionless mode root z, ideal cyclic resonance $\\nu$ yields $c_s/c=2\\pi a\\nu/(z c)$. The product requires a length and a clock, or an equivalent phase reference. For a solid replace the gas bulk modulus by the specified directional elastic eigenvalue. An isotropic bulk solid's longitudinal wave samples $K+4G_{\\rm shear}/3$. A free thin rod can read Young's modulus instead. D9-02's reader does not set a gas closure.",
+      "L3": "**L3 · Response.** At positive slope $d\\ln(c_s/c)=[d\\ln K_s-d\\ln\\rho_0]/2$ with c fixed. With $p=n k_BT$ from D4-01, $\\rho=n m$ and fixed mode family, $c_s^2=\\gamma k_BT/m$ on the ideal isentrope. At fixed $\\gamma,k_BT/m_e$, $m\\propto m_p$ and fixed atomic sensitivity, $d\\ln(c_s/c)=(1-f_p)d\\ln(v/\\Lambda)/2$ under S2's mass hypothesis. Holding $k_BT/m$ instead yields zero. The same coefficient as the electronic solid can arise from the temperature convention alone.",
+      "L4": "**L4 · Parents.** Conservation of inventory and momentum, isotropic pressure, an energy rule, equilibrium, negligible dissipation, a thermal path and instrument geometry are external. S2 supplies a conditional mass response. Proper phase counting defines the clock. Neither fixes specific heats.",
+      "L5": "**L5 · Reconstruction.** Linear balance in the rest patch gives $\\partial_t\\delta\\rho=-\\rho_0\\nabla\\cdot\\delta u$, $\\rho_0\\partial_t\\delta u=-\\nabla\\delta p$. Thus $\\partial_t^2\\delta\\rho=\\nabla^2\\delta p$. A closure $\\delta p=B\\delta\\rho$ gives $\\omega^2=B|\\mathbf k|^2$. For the ideal gas use $p=\\rho R T/\\mathcal M$, molar mass $\\mathcal M$. Holding T gives $B_T=p_0/\\rho_0$. Holding s, reversible work imposes $C_V dT=R T d\\ln\\rho$ per mole. Then $B_s=(1+R/C_V)p_0/\\rho_0$. Translational equipartition in a dilute monatomic gas supplies $C_V=3R/2$. This extra input selects $5/3$.",
+      "L6": "**L6 · Withdrawal.** Fix the same equilibrium, both balances and even the same ideal pressure equation. Thermal clamping and negligible heat exchange predict different speeds by $\\sqrt{5/3}$ in the monatomic example. More generally the family $p=p_0+B(\\rho-\\rho_0)$ agrees on the equilibrium for any B, with unrestricted local slope until further premises enter. At zero slope there is no linear acoustic restoring force and the log response is undefined. Negative B gives exponential growth for nonzero wave number. At zero wave number even positive B leaves no oscillation. Vacuum defeats the division by density.",
+      "L7": "**L7 · Closure.** Measure a thermal relaxation regime, composition and independent entropy derivative. A frequency-dependent relaxation modulus competes with the ideal limit. No amendment to STO is implied.",
+      "L8": "**L8 · Falsifier.** With independently metered gas constant, molar mass, triple-point temperature, cavity geometry and a declared zero-pressure extrapolation, compare $\\mathcal M c_s^2/(R T)$ with 1 and 5/3. Reject an arm only outside joint uncertainty including boundary, real-gas and fit effects. The dilute coefficient is an extrapolation from positive pressures. Exact vacuum has no acoustic continuum.",
+      "L9": "**L9 · Shared calibration.** A mercury fill measures volume and hence radius given density, shape and thermal calibration. Frequency and radius jointly set speed. Acoustic comparison with reference argon participates in molar-mass calibration. These are shared systematics with the fitted R. Inserting that R back into the same resonances guarantees agreement with the chosen coefficient. A fixed-scale competitor has precisely the same ordinary gas dynamics.",
+      "L10": "**L10 · Primary comparison.** [Moldover et al. 1988, J. Res. Natl. Bur. Stand. 93, 85, p. 85 abstract](https://pmc.ncbi.nlm.nih.gov/articles/PMC5179197/) report an argon spherical-resonator determination at the water triple point over a pressure sequence. Their fitted $R=8.314471\\pm0.000014$ J mol$^{-1}$ K$^{-1}$ yields $10^6(0.000014/8.314471)=1.684$ ppm, consistent with the authors' 1.7 ppm standard error. Holding the same fitted dilute speed, mass and temperature, the alternative isothermal inversion would instead give $(5/3)R=13.8574517$ J mol$^{-1}$ K$^{-1}$ with scaled input error 0.0000233 in those units. This is an algebraic re-expression of one inference. It supplies no second independent estimate or rejection significance. Access here was limited to the indexed original abstract and NIST archival cover page. No resonance table, individual line covariance, shell correction or independent temperature-chain refit was used. The required independent response comparison remains pending."
+    },
+    "response": "Same pressure supports two slopes",
+    "derivation": "conditional",
+    "measurement": "fitted calibration",
+    "instrument": "Argon resonance",
+    "missing": "Thermal exchange is negligible across a wave period.",
+    "next": "Freeze pressure and entropy calibration before transit.",
+    "proposal": "pending author",
+    "priority": "not assessed",
+    "log_domain": "positive only, zero separately in L3",
+    "symbols": {
+      "v": "VEV",
+      "Lambda3": "Lqcd",
+      "M": "Planck",
+      "Lambda_c": "LambdaCos"
+    },
+    "relations": [
+      [
+        "K",
+        "D*W**2"
+      ]
+    ]
+  },
+  "LAW-000050": {
+    "schema_version": 1,
+    "id": "LAW-000050",
+    "alias": "C5",
+    "batch": "C",
+    "title": "Upstream Mach threshold",
+    "primary": "F15",
+    "auxiliary": [],
+    "source": "experiments/R590/C5.md",
+    "sha": "251dc6dd9db20afed5e04c5f841c20843d1a44aa",
+    "input": "bcf2a94ac4e39c6aca82733f3701327eecd228f028c1edd1225d3e05024e9903",
+    "layers": {
+      "L0": "**L0.** [Protocol](PLAN.md) · F15 candidate · sibling [C4](C4.md). Compare an independently timed steady disturbance to the propagation speed of the same relative mode. The contrast is conditional on a uniform calibrated reader.",
+      "L1": "**L1.** For a moving source of velocity V and steady material velocity u use $U=|V-u|$ in a local nonrelativistic common rest chart. Let $a>0$ denote an isotropic phase and group speed coinciding in a nondispersive weak branch. Use a straight trajectory long compared to the driving scale and ignore shocks of finite strength, direction-dependent transfer, attenuation and boundaries for the cone derivation. U and a are speeds in the same SI units. Translation of the apparatus adds a common velocity. A relativistic boost would require velocity composition.",
+      "L2": "**L2.** Measure a track displacement in pixels per exposure time and an independently driven pulse transit in the same units. The Mach number $\\mathcal M=U/a$ cancels a shared linear scale and tick on matched profiles. A half angle is a second dimensionless observable. For changing carriers, unequal frames, or different spatial calibration along each axis the cancellation must be recalculated.",
+      "L3": "**L3.** At fixed incidence define $\\widehat U=U/c$. Then $d\\ln\\mathcal M=d\\ln\\widehat U-d\\ln(a/c)$ on the positive branch. At fixed $\\widehat U$ a monatomic gas with constant composition and fixed $\\gamma$, a material mass $m_g$ allowed to follow its shares and fixed $k_BT/m_e$ has one half the negative log response of $m_e/m_g$. At fixed absolute gas mass only the electron response enters this contrast. A prescribed lab speed can itself be set by that same gas. For $\\mathcal M>1$, $d\\theta=-\\tan\\theta\\,d\\ln\\mathcal M$. The slope becomes unbounded at one, and zero U has no log.",
+      "L4": "**L4.** STO S2 can price a mass or a calibration choice. The existence of a material mode, local Galilean limit, characteristic transport and absence of dispersion are imported. A ratio of speeds needs no choice of absolute length if both readers see the same geometry.",
+      "L5": "**L5.** A pulse released T seconds ago occupies a sphere of radius aT whose center is UT behind the moving source. All positive T share a tangent only for $U>a$, with $\\sin\\theta=a/U$. At equality the limiting half-angle is $\\pi/2$ and the upstream speed in a source frame is zero. At $U<a$ the present source lies inside the old sphere. No stationary Mach cone exists. At zero a the wave construction becomes singular. For $\\mathcal M\\to\\infty$ the cone narrows, within the nonrelativistic and nondispersive limits. Reversing the relative motion reverses the trailing side.",
+      "L6": "**L6.** Keeping the same homogeneous mass and momentum state, use two pressure laws with values $p_0$ at density $\\rho_0$ and slopes $U^2/4$ and $4U^2$. Both are positive locally and solve the uniform balances. The first gives a 30 degree half-angle and the second is subsonic. At the same Mach number ordinary linear waves can share the kinematics without a two-scale material postulate. A finite shock angle also depends on strength and heat closure.",
+      "L7": "**L7.** The minimum proposal is a separately calibrated branch carrying a fixed rest-frame slope, together with a transfer from field ratios to that slope. This would add a material function and an experimental dispersion budget. No such input is adopted as a postulate.",
+      "L8": "**L8.** Compare $\\mathcal M\\sin\\theta$ with one, using a distinct pulse and an independently clocked trajectory at the same state and frequency band. An interval missing one in both directions after projection, body-size and finite-amplitude corrections would challenge this closure. Prior knowledge of Mach cones makes this retrospective.",
+      "L9": "**L9.** Using $a=U\\sin\\theta$ to fill a missing velocity column forces equality. The three-log diagnostic has weights $(1,-1,1)$ against $(U,a,\\sin\\theta)$ and needs their full covariance. An isotropic rescaling of the same images cancels in the ratio. An unknown line-of-sight projection or an independent phase speed in a second mode is a rival. A plasma or a crystal can carry multiple slopes at the same density.",
+      "L10": "**L10.** [Zhukhovitskii et al., arXiv:1411.7641v5, p. 3, Eqs. 1–3, Fig. 2 and text directly below](https://arxiv.org/pdf/1411.7641#page=3) measured tracks and cone rulings of particles in a neon-buffered complex plasma in microgravity. The first projectile's track speed runs from 4.6 to 5.8 cm/s. Their path-average sound estimate is $0.96\\pm0.14$ cm/s from that same cone and track. At the central speed estimate only, the two endpoints would give nominal Mach values 4.792 and 6.042. The relative contribution of the quoted speed spread alone is about 14.6 percent. These numbers share the observations used in Eq. 1. This is a measurement of a mode **via** the geometry. It is an analogy outside the declared simple gas boundary and cannot validate the independent threshold prediction. No common gas cell is shared with C4. A matched reference speed and track error covariance are missing."
+    },
+    "response": "One cone-derived speed shares its angle",
+    "derivation": "conditional",
+    "measurement": "analogy",
+    "instrument": "Dust cone inversion",
+    "missing": "A single weak nondispersive mode and matched flow apply.",
+    "next": "Time a separate pulse on the same mode.",
+    "proposal": "pending author",
+    "priority": "not assessed",
+    "log_domain": "positive only, zero separately in L3",
+    "symbols": {
+      "v": "VEV",
+      "Lambda3": "Lqcd",
+      "M": "Planck",
+      "Lambda_c": "LambdaCos"
+    },
+    "relations": [
+      [
+        "Mach",
+        "speed/W"
+      ]
+    ]
+  },
+  "LAW-000029": {
+    "schema_version": 1,
+    "id": "LAW-000029",
+    "alias": "D6-04",
+    "batch": "D",
+    "title": "Muon decay on an electronic reader",
+    "primary": "F23",
+    "auxiliary": [],
+    "source": "experiments/R591/D6-04.md",
+    "sha": "251dc6dd9db20afed5e04c5f841c20843d1a44aa",
+    "input": "bd8143789f77230c5d1e3e0a1c8d13599ac852cae7d8ff1b18b8039510303961",
+    "layers": {
+      "L0": "**L0 · Registration.** Preserve SILENT against the historical muon reference, matter, evaluations 1–2. The observable changed in this audit is the ratio of a decay rate to a declared independent clock frequency. The earlier conditional response against an SI second is retained separately from the card's status. No blind claim.",
+      "L1": "**L1 · Conventions.** Count an ensemble of positive muons stopped in the laboratory. Use its local proper time $\\tau$ to nonrelativistic stopping accuracy. $\\tau_0$ denotes the exponential mean lifetime and $\\Gamma_\\mu=1/\\tau_0$ the positive rate, in inverse seconds. In $\\hbar=c=1$ the equivalent width has mass dimension one. In SI write the dimensionless mass comparison as $m_\\mu c^2\\tau_0/\\hbar$. Electronic cycles use $\\nu_e$, an ordinary frequency in cycles per proper second, with $\\hbar\\omega_e=h\\nu_e$. A Cs tick is a different reader. Keep the low-energy strong reference $\\Lambda$, Yukawa couplings, $\\alpha$, fixed isotope and one state of the timing chain when evaluating the local material response.",
+      "L2": "**L2 · Observable.** A stationary ensemble with constant rate gives $P_{\\rm live}(\\tau)=\\exp(-\\Gamma_\\mu\\tau)$ conditional on survival at zero. In a count window $[a,b]$ the fraction decaying in the interval is $\\exp(-\\Gamma_\\mu a)-\\exp(-\\Gamma_\\mu b)$. The ratio of two adjacent equal exposures in an ideal dark-background, constant-efficiency experiment is $\\exp(-\\Gamma_\\mu(b-a))$. Thus measured clock cycles $n=\\nu_e(b-a)$ give the dimensionless quantity $\\Gamma_\\mu/\\nu_e=-\\ln(N_2/N_1)/n$ for positive mean counts. Real timing needs a fit for backgrounds, spin acceptance, pile-up and gain. This simple exact control is not a two-bin fit to the paper.",
+      "L3": "**L3 · Local derivative.** Let $X=v/\\Lambda$, $Y=M/\\Lambda$ with M the unreduced Planck mass. At fixed electron and muon Yukawas, both lepton masses follow v. At the point of differentiation [S2](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/theory.md#L68) supplies $d\\ln(m_e/m_p)=(1-f_p)d\\ln X$ under the affine mass rule. Leading electronic ticks have $\\nu_e\\propto\\alpha^2m_e$ in natural units. The tree model below gives $d\\ln(\\Gamma_\\mu/\\nu_e)=0$. With $\\nu_{\\rm Cs}/\\nu_e\\propto g_{\\rm Cs}\\alpha^2 m_e/m_p$ and $k_g=\\partial_{\\ln X}\\ln g_{\\rm Cs}$, the **rate** in Cs units has slope $f_p-1-k_g$ and its inverse has $1-f_p+k_g$. All Y slopes vanish in this closure. At $f_p=1$ the nuclear term can survive. If $k_g=f_p-1$ the Cs contrast is blind. Recoil or varying couplings require the actual reference derivative.",
+      "L4": "**L4 · Inputs.** Import the four-fermion charged-current amplitude, weak matching, lepton universality where used, decay phase space and the exponential survival rule. The separate ratio response in S2 and the phase dictionary do not provide the charged-current rate. For the finite experimental reduction, use [Tishchenko et al., Phys. Rev. D 87, 052003 (2013), Eq. 23 and text following it](https://doi.org/10.1103/PhysRevD.87.052003), [accepted manuscript](https://link.aps.org/accepted/10.1103/PhysRevD.87.052003#page=28). The low-energy transfer has finite electron phase-space and radiative corrections. This is the one primary decay study in this card.",
+      "L5": "**L5 · Reconstruction.** For the tree branch take $G_F=1/(\\sqrt2 v^2)$ and $m_\\mu=y_\\mu v/\\sqrt2$. With the allowed squared matrix element for massless daughters $64G_F^2(p_\\mu\\cdot p_{\\nu_e})(p_e\\cdot p_{\\bar\\nu_\\mu})$ for positive muon decay where e denotes the positron, define $x=2E_{\\nu_e}/m_\\mu$. Then the two scalar products are $m_\\mu^2x/2$ and $m_\\mu^2(1-x)/2$. The full angular integral of the three-body phase space is obtained by splitting off this neutrino at pair invariant $s=m_\\mu^2(1-x)$. The two integrated two-body factors are $x/(8\\pi)$ and $1/(8\\pi)$ with $|ds|/(2\\pi)$. Dividing by $2m_\\mu$ gives\n$$\\frac{d\\Gamma}{dx}=\\frac{G_F^2m_\\mu^5}{16\\pi^3}x^2(1-x),\\qquad \\int_0^1 x^2(1-x)\\,dx=\\frac1{12}.$$\nHere x is a rest-frame neutrino energy fraction distinct from X. The spin average is in the input amplitude. The width is $G_F^2m_\\mu^5/(192\\pi^3)$ with $[G_F]=-2$. Hence $m_\\mu\\tau_0=1536\\pi^3/y_\\mu^4$ at tree level. To compare in SI, for masses in GeV and $G_F$ in GeV$^{-2}$ divide the width by $\\hbar$ in GeV s and include the paper's multiplicative correction $1+\\Delta q$. A dimensionless factor requires a response audit if its inputs change.",
+      "L6": "**L6 · Removal tests.** At the same reference $X_*$ let $G'_F=G_F(X)(X/X_*)^\\epsilon$ with a free constant $\\epsilon$. All local rest rates agree there but their electronic log slopes differ by $2\\epsilon$. Removing the charged-current interaction leaves stable muons in this channel, allowed by the same clock kinematics alone. A detection efficiency falling as $e^{-b\\tau}$ adds b to the apparent slope, exactly mimicking a larger rate until calibrated. At $G_F=0$ the lifetime diverges and the rate logarithm is undefined. At vanishing available phase space the massless formula cannot be continued through a physical threshold. The zero-width exposure carries no interval count.",
+      "L7": "**L7 · Closing input.** Use electroweak and radiative inputs determined without this lifetime, including their common mass and time standards. If the measured lifetime itself defines $G_F^2=192\\pi^3/[\\tau_0 m_\\mu^5(1+\\Delta q)]$, substituting into the forward prediction forces the residual to zero. A matter law and an independent normalization are essential to separate the weak gain from the clock line.",
+      "L8": "**L8 · Prediction rule.** In a future comparison use an independent $\\Gamma_{\\rm ext}$ in local proper inverse seconds and a co-located reader. Predict $\\ln[(\\Gamma_{\\rm ext}/\\nu_e)(\\nu_e\\tau_0)]=0$ with both sides calibrated before seeing the held-out counts. For a variation test compare two epochs of local $\\Gamma_\\mu/\\nu_e$ and separately of $\\nu_{\\rm Cs}/\\nu_e$. The second contrast retains nuclear sensitivity and the first is blind at this order. A rubidium calibration is not a measured optical line.",
+      "L9": "**L9 · Discriminator.** For an independent decay test the log rate difference has coefficients $(2,5,1,1,-1)$ on $(G_F,m_\\mu,1+\\Delta q,\\tau_0,\\hbar)$ in a fixed compatible unit map. Contract that vector with the full log covariance, including calibrations, before rejecting an interval excluding zero. Using an exact unit conversion removes its uncertainty term. Ordinary constant-parameter weak decay predicts the same stationary level. A matched response outside the joint error region challenges the fixed weak transfer with its preparation. One weighted lifetime cannot isolate either a varying driver or STO.",
+      "L10": "**L10 · Measurement.** [MuLan, master clock stability, Table IV and Eqs. 20–23](https://link.aps.org/accepted/10.1103/PhysRevD.87.052003#page=28) timed decay positrons after stopping positive muons in a ferromagnetic target and quartz. The digitizer sampling scale was blinded near 451 MHz. The analysis unblinded relative and then absolute time. Comparison to a calibrated rubidium reference cost 0.03 ppm in the lifetime budget, shared by both runs. Timing pickoff, pulse overlap, precession and gain distortions are additional channels. The two fits gave 2196979.9 ± 2.5(stat) ± 0.9(syst) ps and 2196981.2 ± 3.7(stat) ± 0.9(syst) ps. Equation 22 gives $2196980.3\\pm2.1_{\\rm stat}\\pm0.7_{\\rm syst}$ ps, reported as $2196980.3\\pm2.2$ ps. Using this quoted combined error gives $\\Gamma_\\mu=455170.22\\pm0.46$ s$^{-1}$ by first-order inversion. This is a calibrated rate in the published second. There was no simultaneous direct electronic frequency comparison in this reconstruction. The authors import $m_\\mu=105.6583715(35)$ MeV and $\\hbar=6.58211928(15)\\times10^{-25}$ GeV s in the convention of their paper and infer $G_F=1.1663787(6)\\times10^{-5}$ GeV$^{-2}$ using the same combined lifetime. That value is excluded as independent evidence for the decay law. No raw histogram refit or new sensitivity estimate was performed. Independent rate calibration and review remain open."
+    },
+    "response": "Fitted weak coupling has no independent rate residual",
+    "derivation": "conditional",
+    "measurement": "lifetime measured",
+    "instrument": "MuLan lifetime",
+    "missing": "Weak interaction strength is supplied outside the lifetime fit.",
+    "next": "Use an independent weak normalization.",
+    "proposal": "pending author",
+    "priority": "not assessed",
+    "log_domain": "positive only, zero separately in L3",
+    "symbols": {
+      "v": "VEV",
+      "Lambda3": "Lqcd",
+      "M": "Planck",
+      "Lambda_c": "LambdaCos"
+    },
+    "relations": [
+      [
+        "rate*192*pi**3",
+        "GF**2*mmu**5*radiative"
+      ]
+    ]
+  },
+  "LAW-000024": {
+    "schema_version": 1,
+    "id": "LAW-000024",
+    "alias": "D5-04",
+    "batch": "D",
+    "title": "Composition and hyperfine frequency drift",
+    "primary": "F25",
+    "auxiliary": [],
+    "source": "experiments/R591/D5-04.md",
+    "sha": "251dc6dd9db20afed5e04c5f841c20843d1a44aa",
+    "input": "b4462686170e8d831ebd19242daab7403ad89ed1e93f4e94bf79c684a5aa0e0c",
+    "layers": {
+      "L0": "**L0 · Registration.** E-547, D.2. [Plan and pins](PLAN.md) · [D5](../../translation/D5.json) · [R302 F04](../R302/NOTES.md) · [first review](../R302/review.md) · [R309](../R309/NOTES.md) · [measurement review](../R307/review.md). Keep RESPONDS and passes 1–3. The archival measurement concerns 21 cm versus metal spectra with kinematic caveats. This additional local comparison awaits review.",
+      "L1": "**L1 · System.** Positive proton and electron masses, attractive point Coulomb atom, ground hydrogen triplet above singlet, rest frame, weak external fields removed. Use $\\hbar=c=1$, $x=m_e/m_p>0$, $r=x/(1+x)$, $\\mu=m_e/(1+x)$. Hold $\\alpha$, Yukawas, electronic anomaly $a_e$ and pure factors fixed for the historical response. The effective nuclear response includes structure, separately for each isotope.",
+      "L2": "**L2 · Object.** The hydrogen ratio $U=E_{\\rm hf}/|E_1|=(8/3)\\alpha^2 g_p x(1+x)^{-2}(1+a_e)$ is positive and dimensionless. Relative to the point 1S–2S gross gap the ratio is $4U/3$. The laboratory comparison below instead uses $V=\\nu_{\\rm Cs,hf}/\\nu_{\\rm H,opt}$, with the caesium microwave frequency on top. Count phases over matched proper intervals or transfer the reference. Never substitute hydrogen's proton moment for the caesium nuclear factor.",
+      "L3": "**L3 · Response.** At $X=v/\\Lambda$, $d\\ln x=(1-f_p)d\\ln X$ from S2 and the electron law. Thus $d\\ln U=[(1-2r)(1-f_p)+k_g]d\\ln X$ with $k_g=\\partial_{\\ln X}\\ln g_p$ effective and unknown. Infinite proton mass at fixed electron mass drives U to zero. At $x=1$ the reduced-mass sensitivity vanishes. At $f_p=1$ only the nuclear part survives. Zero splitting loses the logarithm. Opening the electromagnetic sector adds $2d\\ln\\alpha+d\\ln(1+a_e)$ before other corrections.",
+      "L4": "**L4 · Parents.** Contact interaction, Schrödinger wavefunction, spin readout, nuclear magnetic distribution and electronic relativistic transfer are imported. STO S2 supplies the mass-coordinate rule for the specified branch. No nuclear derivative follows from that rule.",
+      "L5": "**L5 · Proof.** The overlap $|\\psi(0)|^2=(\\alpha\\mu)^3/\\pi$ times the magnetic contact coefficient $4\\pi g_p\\alpha(1+a_e)/(3m_em_p)$ gives a positive energy of mass dimension one for unit spin contrast. Division by $\\alpha^2\\mu/2$ gives U. For caesium use a separate dimensionless transfer $V=C\\alpha^2 x\\,g_{\\rm Cs}^{\\rm eff}F_{\\rm Cs}/F_{\\rm H}$, C a fixed convention, nuclear moment in nuclear magneton units. The F factors include actual level, recoil, electronic structure and line corrections beyond the leading factors. Differentiate at one composition. Then $\\dot{\\ln V}=\\dot{\\ln x}+2\\dot{\\ln\\alpha}+\\dot{\\ln g_{\\rm Cs}^{\\rm eff}}+\\dot{\\ln(F_{\\rm Cs}/F_{\\rm H})}$ per local proper year.",
+      "L6": "**L6 · Withdrawal.** Set $\\alpha$ and the remaining F terms constant. The same record follows from $x'=x e^{h(t)}$, $g'_{\\rm Cs}=g_{\\rm Cs}e^{-h(t)}$ for any small smooth h, with the electronic-to-mass ratio changed. Dropping the constancy of $\\alpha$ also allows cancellation by a half-opposite log change in $\\alpha$ at fixed remaining factors. Real sensitivities require the full F derivatives.",
+      "L7": "**L7 · Additional premise.** An independently constrained nuclear response and a second atomic pair with different sensitivities could constrain this freedom. A conventional varying nuclear moment gives the same scalar residual. No extension submitted.",
+      "L8": "**L8 · Falsifier.** With fixed sensitivity, a specified driver and independent nuclear and electronic calibration, a corrected drift outside the predicted interval including shared clock errors rejects that joint assignment. The data were already historical. No fit to STO here.",
+      "L9": "**L9 · Distinction.** An independent pair of optical transitions with unequal relativistic coefficients can constrain alpha while sharing a simultaneous epoch and matched exposure. Another calibrated mass-sensitive transition, for example vibration against an electronic line with controlled binding, is required if the caesium moment also floats. Require full rank after nuisance projection. Reusing the caesium standard for two optical differences induces covariance. If both species evolve proportionally the ratio is stationary. Unknown time-varying free line offsets can absorb any single measured slope.",
+      "L10": "**L10 · Primary measurement.** [Fischer et al., Precision Spectroscopy of Atomic Hydrogen and Variations of Fundamental Constants, Table 1 and text immediately below it, p. 13](https://arxiv.org/pdf/physics/0311128#page=13). Access to indexed primary PDF text, Table 1 and drift statement. The two-photon hydrogen $1S(F=1,m_F=\\pm1)$ to $2S(F'=1,m'_F=\\pm1)$ line referred to a caesium fountain gives 1999 and 2003 frequencies of $2466061102474880(45)$ and $2466061102474851(34)$ Hz. Use the corrected table total 880 rather than the earlier extrapolated 870 Hz suffix. Day scatter dominated. Entries include a 20 Hz line-shape uncertainty and 5 Hz fountain term in each epoch. The shared instrument, corrections and epoch covariance have not been independently refitted. Keep the authors' $-29\\pm57$ Hz in 44 months. Inverting the reported frequency orientation gives $-(-29\\pm57)/(2466061102474880\\times44/12)=(3.2\\pm6.3)\\times10^{-15}$ per year to first order, matching their positive microwave-over-optical trend. The interval includes zero. The optical transfer uses the actual selected hyperfine sublevels. The authors' later combined-constant inference is excluded from this single-ratio comparison. A bound on one laboratory projection survives. A separate proton-share or STO driver estimate remains open."
+    },
+    "response": "Cs reference differs from an assumed proton line",
+    "derivation": "partial",
+    "measurement": "projected measurement",
+    "instrument": "Hydrogen against caesium",
+    "missing": "Nuclear magnetic response and alpha are independently bounded.",
+    "next": "Keep common epoch and orientation.",
+    "proposal": "pending author",
+    "priority": "not assessed",
+    "log_domain": "positive only, zero separately in L3",
+    "symbols": {
+      "v": "VEV",
+      "Lambda3": "Lqcd",
+      "M": "Planck",
+      "Lambda_c": "LambdaCos"
+    },
+    "relations": [
+      [
+        "Uhf",
+        "8*alpha**2*gp*(me/mp)*(1+ae)/(3*(1+me/mp)**2)"
+      ]
+    ]
+  },
+  "LAW-000010": {
+    "schema_version": 1,
+    "id": "LAW-000010",
+    "alias": "D2-05",
+    "batch": "D",
+    "title": "Projected differential free fall",
+    "primary": "F06",
+    "auxiliary": [],
+    "source": "experiments/R591/D2-05.md",
+    "sha": "251dc6dd9db20afed5e04c5f841c20843d1a44aa",
+    "input": "8a7056b4622f7eae8055f67085cc46b133e666c7cca161d4868b8ec17ac69146",
+    "layers": {
+      "L0": "**L0.** [Protocol](PLAN.md) · [D2](../../translation/D2.json) · [R300 F05](../R300/NOTES.md) · [Original review](../R300/review.md) · [Composition control](../R307/NOTES.md). RESPONDS, existing passes retained. This question concerns the amplitude in a specific orbital projection, known from development. Both readers and free-fall masses are conditional.",
+      "L1": "**L1.** Choose a local freely falling frame before adding a Newtonian background field, slow nonrelativistic test bodies in the same exterior region and equal nominal initial velocity. Define $\\Phi=-GM_\\oplus/r$ with $U=\\Phi/c^2$, increasing outward. The reader calls inward positive. Work to first order in the anomaly, subtract common forces and account separately for gradient corrections across the proof masses. SI acceleration is in m/s². Test matter includes its actual alloys and binding.",
+      "L2": "**L2.** Set $\\eta=2(a_A-a_B)/(a_A+a_B)$ for the two acceleration components projected **along** $-\\nabla\\Phi$. Signed A first and B second. The ratio is read from voltages counteracting differential motion, a sensitive axis, orbit ephemeris and a common time reference. This is a gravitational reader followed by an electromagnetic one. At zero projected mean acceleration use a calibrated force difference directly.",
+      "L3": "**L3.** S2 gives $d\\ln m_i=d\\ln\\Lambda+f_i\\,dZ$, $Z=\\ln(v/\\Lambda)$, fixed $\\alpha$ and dimensionless couplings. S3 at rest adds $-c^2(\\Delta f)\\nabla Z$ to the differential acceleration. The common term cancels. Impose $Z=Z_0+\\beta U$ locally with a constant slope and no other anomalous gradient. Then $\\eta\\simeq(f_A-f_B)\\beta$. If U denotes a positive depth instead, the signed beta reverses. For fixed nonzero beta and affine masses only, $d f_i=f_i(1-f_i)dZ$ and $d\\ln|\\eta|=(1-f_A-f_B)dZ$. At equal shares or zero beta the level vanishes and the log formula stops. At $f_A+f_B=1$ the linear response vanishes even at a nonzero contrast. Unknown binding response invalidates the affine derivative. The free-fall time secondary row at common proper rods and stationary source remains conditional on the [original clock and radius premises](../R300/NOTES.md).",
+      "L4": "**L4.** Use [the frozen STO source](PLAN.md), docs/theory.md 68–69, S2 for masses and S3 for the rest force. The orbital guide, composition response, common matter environment and a source producing the specified gradient are separate premises. A scalar potential tied to a spatial field is extra dynamics. A change of common units leaves every ratio unchanged.",
+      "L5": "**L5.** The leading weak-field force of the adopted rest action follows by varying $L=-m c^2-m\\Phi+m u^2/2$: at rest $a=-\\nabla\\Phi-(c^2+\\Phi)\\nabla\\ln m$. Drop the product with the small metric potential and subtract the two rows. With $g=|\\nabla\\Phi|$ the scalar component is $g\\Delta f\\beta$. The common actual denominator must approximate $2g$. If the additional common force is comparable, keep its mean rather than linearizing. Reversing A and B changes the sign, taking identical bodies at matched support removes the differential. A varying mass at nonzero velocity adds kinetic and momentum terms. Use the rest approximation only where those and gradients across the device have been budgeted.",
+      "L6": "**L6.** Remove the field-source law. A spatially homogeneous field changing smoothly with proper time affects an electronic-to-nuclear ratio but produces zero rest gradient. A static gradient at a stationary clock need produce no secular change. A universal conformal mass factor has no differential readout. At identical stoichiometric data a model with a binding contribution proportional to nuclear asymmetry can change $\\Delta f$. If $|\\Delta f|$ can approach zero there is no uniform upper price on beta from a finite error budget. The body contrast is a conditional sensitivity. A signed independent floor is needed.",
+      "L7": "**L7.** ATX-04 proposes an independently fixed source law and material vector before a differential comparison. This introduces a source amplitude, possibly a range and material sensitivities. Existing gravity with a composition-dependent extra potential is a rival. Await owner decision.",
+      "L8": "**L8.** For a declared radial source and calibrated positive gain the observed in-phase projection at orbital modulation must match $\\Delta f\\beta$ within the joint instrument and transfer budget. Choose the waveform normalization and test-pair order before fitting. The literature result below was known. No free inclination, gradient direction or thermal residual was estimated by this calculation.",
+      "L9": "**L9.** Wrong sign after checking instrument orientation and a nonzero source would challenge this specific law. An unconstrained response amplitude or a fit to every segment destroys that challenge. A free universal acceleration is removed by a composition difference only at common support. Spatial derivative, secular log drift and clock offset have units inverse length, inverse time and one. They require a transport law and a common gain before elimination.",
+      "L10": "**L10.** [Touboul et al., MICROSCOPE arXiv:2209.15487, Table II, Fig. 1 and Eq. 5, PDF pp. 3–5](https://arxiv.org/pdf/2209.15487#page=5) report $\\eta({\\rm Ti,Pt})=(-1.5\\pm2.3_{\\rm stat}\\pm1.5_{\\rm syst})10^{-15}$ and the Pt–Pt control $(0.0\\pm1.1_{\\rm stat}\\pm2.3_{\\rm syst})10^{-15}$. Relevant EP frequencies are 0.92499 and 3.11133 mHz in the stated spin modes. Use the orbital-fit convention. Instrument scale factors, centering, common acceleration leakage, thermal modulation, orbital gradients and cleaned segments enter their estimate. Combining just the two Ti–Pt terms quadratically under zero covariance gives $2.746\\times10^{-15}$ as an illustrative cost. Systematics need their own interpretation. There is no independent field or alloy-share measurement in this fit. Positive material independent sensitivity bounds would be required to convert it. A common fixed-scale rival gives zero within these errors. The experiment constrains a differential signal. It does not report a drift of v."
+    },
+    "response": "Signal needs a shared field gradient",
+    "derivation": "conditional",
+    "measurement": "null within cost",
+    "instrument": "MICROSCOPE",
+    "missing": "There is a signed source law and known charge difference.",
+    "next": "Price gradients at the two sites.",
+    "proposal": "pending author",
+    "priority": "not assessed",
+    "log_domain": "positive only, zero separately in L3",
+    "symbols": {
+      "v": "VEV",
+      "Lambda3": "Lqcd",
+      "M": "Planck",
+      "Lambda_c": "LambdaCos"
+    },
+    "relations": [
+      [
+        "etaFall",
+        "d*beta"
+      ]
+    ]
+  },
+  "LAW-000003": {
+    "schema_version": 1,
+    "id": "LAW-000003",
+    "alias": "D1-03",
+    "batch": "D",
+    "title": "Moving ensemble versus stopped muons",
+    "primary": "F04",
+    "auxiliary": [],
+    "source": "experiments/R591/D1-03.md",
+    "sha": "251dc6dd9db20afed5e04c5f841c20843d1a44aa",
+    "input": "1a1b02ac7acc41565e471404a768e5d5dbed6573c2135c6801666b89bd709f5e",
+    "layers": {
+      "L0": "**L0 · Registration.** Preserve IDENTICAL at fixed speed, matter, reviews 1–3. R312 used a lithium transition and its two Doppler directions for D1-03 and D1-05. The present reader is an ensemble of positive unstable particles in flight versus a different positive sample stopped in a laboratory. Keep the earlier lithium result as one shared measurement.",
+      "L1": "**L1 · Conventions.** Use local inertial laboratory time t read in seconds by stationary counters, a time-like particle trajectory of laboratory speed $0\\le\\beta c<c$, $\\gamma=(1-\\beta^2)^{-1/2}$ and proper time $\\tau$ in the instantaneous comoving frame. Assume fixed clocks and scales across transport and detection, negligible differential gravity or separately charged redshift, known orbital speed distribution and a constant intrinsic rate after target effects. The decay clock is a characteristic survival time, not one particle synchronized on each turn.",
+      "L2": "**L2 · Observable.** Report the dimensionless residual\n$$r=\\frac{T_{\\rm lab}^+}{\\gamma T_0^+}-1,$$\nwhere $T_{\\rm lab}^+$ is the measured laboratory decay constant expressed as a mean time, $T_0^+$ the independently stopped positive lifetime. Compare with the recorded orbit factor supplied separately from decay. The relative shift is positive for excess laboratory lifetime. The inverse instantaneous reader at one speed is $d\\tau/dt=\\gamma^{-1}$.",
+      "L3": "**L3 · Response.** At fixed speed defined relative to light and with the same intrinsic mass and reader law on both paths, the log slopes of $\\gamma$ in $v,\\Lambda,M$ vanish. Changing the preparation changes this result. The second row of [R299](../R299/NOTES.md) follows from $\\gamma-1=qV/(m_pc^2)$ for a proton starting at rest in a prescribed chemical voltage preparation. Taking $qV\\propto\\alpha^2m_ec^2$ gives the slope $1-f_p$ against $\\ln(v/\\Lambda)$ for $\\gamma-1$ at fixed couplings. The response of $\\ln\\gamma$ includes another $(\\gamma-1)/\\gamma$. This battery convention cannot be transplanted to the CERN ring. At fixed beta and common composition the dark scale branch remains.",
+      "L4": "**L4 · Genealogy.** The Lorentzian interval and proper-time convention are retained in [the pinned STO dictionary, P1](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/theory.md). The additional assumption that the weak hazard is local and independent of acceleration comes from the clock hypothesis applied to this process. [R303](../R303/NOTES.md) imports the rest lifetime. Its numerical prediction is unnecessary if the reference lifetime is measured.",
+      "L5": "**L5 · Reconstruction.** In a laboratory inertial chart $c^2d\\tau^2=c^2dt^2-d\\mathbf x^2$ on the forward timelike branch. Exponential survival with local positive hazard $1/T_0$ gives\n$$P_{\\rm live}(t)=\\exp\\!\\left[-\\frac1{T_0}\\int_0^t\\sqrt{1-\\beta(t')^2}\\,dt'\\right].$$\nFor constant speed this gives $T_{\\rm lab}=\\gamma T_0$. Direction can turn continuously, as in the circular orbit. For a distribution of speeds, a weighted mixture of decays need not be a single exponential at the mean gamma. At zero speed the boost is unity. As $\\beta\\to1^-$ the coordinate lifetime diverges at fixed $T_0$. A null ray does not provide a muon proper clock. Unequal gravitational potentials require a lapse factor in the transfer.",
+      "L6": "**L6 · Removal tests.** Keep the same timelike interval for an accelerated path and introduce the competing proper hazard $\\Gamma(a)=\\Gamma_0[1+\\epsilon(a/a_*)^2]$ with calibrated $a_*>0$ and positive bracket. For a constant-speed circle of lab radius R, the magnitude of proper acceleration is $a=\\gamma^2\\beta^2 c^2/R$ by differentiating the four-velocity. At the same beta, the inertial and curved paths can now return different lifetimes. An alternative altered boost law $T_{\\rm lab}/T_0=\\gamma^{1+\\delta}$ matches any positive single boost ratio at $\\gamma>1$ by choosing $\\delta=\\ln(T_{\\rm lab}/T_0)/\\ln\\gamma-1$. Neither rival is a proposed STO axiom. Both demonstrate which calibration removes an ambiguity.",
+      "L7": "**L7 · Closing input.** Measure the beam velocity using distance and independently timed turns or another externally calibrated kinematic reader outside the decay fit. If using magnetic rigidity $p=qBR$ to calculate $\\gamma=\\sqrt{1+(p/m_\\mu c)^2}$ for ideal perpendicular bending, explicitly import the momentum–speed law and its mass calibration. Such a construction tests compatibility across laws. Using $T_{\\rm lab}/T_0$ itself to fix gamma removes the comparison. A separately varied curvature at matched speed with independently bounded field-dependent detector acceptance would isolate a putative acceleration term.",
+      "L8": "**L8 · Prediction rule.** Preassign comparison at equal positive charge and held calibration, then test the ratio of the two measured means at prescribed beta. For an acceleration rival with negligible stopped acceleration the predicted residual is $(1+\\epsilon(a/a_*)^2)^{-1}-1$. At equal speed and unequal radii, the ratio of lab means removes the rest rate if the other conditions match. The existing-data comparison below was made after the reported outcomes were known.",
+      "L9": "**L9 · Discriminator.** At $\\gamma>0$ propagate the log ratio with weights $(1,-1,-1)$ on $(T_{\\rm lab},T_0,\\gamma)$. Charge all covariance and reader transfer, including time-base stability, orbital acceptance, background, beam loss, field response and historical separation. An off-zero residual excluding zero after these costs would challenge the joined boost and proper-rate hypothesis. A stray instantaneous loss rate can shorten an apparent lifetime. A change of rest rate between sites can mimic an acceleration effect. Conventional relativity predicts the same factor.",
+      "L10": "**L10 · Measurement.** [Bailey et al., Nature 268, 301–305 (1977), abstract](https://doi.org/10.1038/268301a0) give CERN circular-orbit $\\gamma=29.33$, $T_{\\rm lab}^+=64.419(58)$ µs and $T_{\\rm lab}^-=64.368(29)$ µs. Their own positive comparison quotes fractional accuracy $2\\times10^{-3}$ at 95% confidence. Access here covers the publisher abstract. The exact speed calibration, time-base reference, gamma covariance and detector-response cost cannot be rebuilt from it. The digits of the boost are treated as a nominal value. The paper's converted $T_0^-=2.1948(10)$ µs assumes the boost and is excluded from independent input.\n\nFor a separate retrospective cross-check take [MuLan Eq. 22](https://link.aps.org/accepted/10.1103/PhysRevD.87.052003#page=28), $T_0^+=2.1969803\\pm0.0000022$ µs. Its stopped laboratory time is independently calibrated against a rubidium frequency standard, as in [D6-04](D6-04.md). Reusing this same value in the two cards shares its full uncertainty. The room-frame ring decay time and the independent rest value give\n$$T_{\\rm lab}^+/T_0^+=29.3216102,\\qquad \\gamma T_0^+=64.4374322\\ \\mu{\\rm s},\\qquad r=-2.86048\\times10^{-4}.$$\nTreating the two lifetime errors as independent standard errors and gamma as fixed gives a conditional fractional cost $\\sqrt{(0.058/64.419)^2+(0.0000022/2.1969803)^2}=9.00356\\times10^{-4}$. The absolute error on r would be this times $1+r$. The observed excess in laboratory time is negative, about $-0.01843$ µs. This comparison lies inside the reported timing scale. It cannot reproduce the original 95% statement from the two later-combined columns alone. The ring clock's calibration and shared nuisance remain unverified. This supports a conditional kinematic comparison, with no bound here on an additional scale driver or separate proof of universal motion. Review of this extension pending."
+    },
+    "response": "Conditional boost comparison",
+    "derivation": "imported",
+    "measurement": "comparison",
+    "instrument": "CERN and MuLan",
+    "missing": "Use one universal local decay law on the trajectory.",
+    "next": "Recover boost calibration covariance.",
+    "proposal": "pending author",
+    "priority": "not assessed",
+    "log_domain": "positive only, zero separately in L3",
+    "symbols": {
+      "v": "VEV",
+      "Lambda3": "Lqcd",
+      "M": "Planck",
+      "Lambda_c": "LambdaCos"
+    },
+    "relations": [
+      [
+        "dt",
+        "boost*dtau"
+      ]
+    ]
+  },
+  "LAW-000051": {
+    "schema_version": 1,
+    "id": "LAW-000051",
+    "alias": "P188",
+    "batch": "D",
+    "title": "Clock support and independent force contrast",
+    "primary": "F39",
+    "auxiliary": [],
+    "source": "experiments/R591/P188.md",
+    "sha": "251dc6dd9db20afed5e04c5f841c20843d1a44aa",
+    "input": "fe104f46eed690facdf6770979392764814708506a12fc48ee9d2314acbfe7b4",
+    "layers": {
+      "L0": "**L0.** [Protocol](PLAN.md) · [P188](../../papers/P188/paper.pdf) · [Signed control P187](../../papers/P187/paper.pdf) · [R578](../R578/NOTES.md) · [R586](../R586/NOTES.md). This new link concerns input transfer. P188 remains at revision one. Premises for single-field curvature, amplitudes and a particular phase are unnecessary for this small local signal design.",
+      "L1": "**L1.** Choose shared material and photon paths at one epoch, corrected for transmission, differential acceleration bias, proper simultaneity and support. Set $Z=\\ln(v/\\Lambda)$, fixed signed clock gain k and matter contrast $d=f_A-f_B$ calibrated elsewhere. Use dimensionless log ratio r with an unknown common affine trend, and dimensionless inward acceleration difference $\\eta$. At a genuine zero or sign reversal of the ratio work in linear levels with a new gain. The two test bodies are in the same inertial approximation with a common nonzero background g. The sites of the two ratio instruments have known displacement projected onto the local potential. Time is proper seconds and $U=\\Phi/c^2$ is negative near the attracting mass, increasing toward zero.",
+      "L2": "**L2.** Record matched comparisons of the same two clocks at two distinct potentials. Write $h_j=U_{j,2}-U_{j,1}$ in bin j and remove the ordinary metric and propagation terms once. Let $y_j$ be the remaining log contrast. Its reference drift is fitted in the actual reader. A synchronous comparison shares the hardware offsets only under a common transfer or an independently measured cross-calibration. A constant unknown site offset remains in the fitted intercept. A DC support gap on its own cannot be separated from that intercept.",
+      "L3": "**L3.** In a linearized exposure with signed normalized time weight $W_j$ and effectively uniform source slope $\\beta(t)$ along each pair's spatial connection, the clock channel reads\n$$ y_j=a+b t_j+k\\int W_j(t)h(t)\\beta(t)dt+\\epsilon_j.$$\nHere $t_j$ is the centroid for arithmetic log gating. For log after averaging a positive ratio, the first variation at a fixed baseline is the normalized exponential tilt of the profile. A common translated profile has a shared line offset. Charge the quadratic term per ratio by $\\Delta^2/8$ for dimensionless point residual range $\\Delta$ in raw log units about the chosen baseline. Indeed the second derivative of the log moment is a tilted variance bounded by $\\Delta^2/4$, integrated against the first-order Taylor weight. Signed filters applied after the positive acquisition require absolute errors through their coefficients. Rows which are differences have costs from both readers. Exact linear log comparison has zero such curvature cost.",
+      "L4": "**L4.** Use [D2-05](D2-05.md) for the signed inward convention, [D5-04](D5-04.md) for the reference clock and [P188 transfer](../R575/NOTES.md) for the comparator. Extra premises are a local Earth-sourced $Z=Z_0+\\beta(t)U$ on the whole connecting path, negligible retardation or a known transfer, known composition vector, the same clock phase, matched filtering and a bounded response at both clocks. A reference phase integral only names the clock. Ordinary GR with declared extra scalar charges can share every response below.",
+      "L5": "**L5.** First take h constant on each of five strictly ordered gates. Let $w_j$ be one of the oriented triple contrasts of [R577](../R577/NOTES.md) with the remaining two entries zero. Use it as a prespecified linear comparison, without a post-selected maximum. The slope and intercept cancel if the reference images are affine in the chosen coordinates. Request an independently reduced accelerometer record\n$$B=\\sum_j w_j h_j\\int W_j(t)\\eta(t)dt.$$\nThen $\\eta(t)=d\\beta(t)$ gives the residual $T=d\\sum_jw_j y_j-k B$ with zero first-order signal. For h varying within gates use the full kernel $w_j h(t)W_j(t)$ before summing. The total acceleration filter must have the prescribed absolute normalization and phase, including constant cancellations. It can have negative weights. This is a linear elimination for several independent beta values, with no division by k, d, h or an observed small residual. In a translated nonlinear clock the fitted slope can affect the filter, requiring its entire allowed image. The geometry is a space integral for the clocks and a gradient at the proof masses. A field varying with height spoils the equality.",
+      "L6": "**L6.** A constant h with identical $\\beta$ over all five levels yields a zero clock contrast even at nonzero instantaneous force. An affine time sequence of h has the same failure against constant beta. At constant h choose a compact signal confined to an early support and an accelerometer using only a late gate. No common elimination holds for arbitrary histories. More generally the functional identity for every continuous $\\beta$ holds exactly at equal effective signed measures when both external gains multiply a nonzero common signal. A continuous test function separates two distinct finite measures. Constant dark composition ($d=0$) or dark transition ($k=0$) removes the joint comparison. Changing clock orientation alone changes the raw r and k together, while an unrecorded gain reversal can counterfeit a disagreement.",
+      "L7": "**L7.** ATX-05 proposes prior laboratory charges, radial transfer across a finite baseline and a source equation with fixed sign and gain. This costs a material calibration, time response and a finite model of the source. It is an owner option. A known potential oscillation of fixed phase is a possible control. A universal and a composition-dependent law with the same calibrated charges agree on T.",
+      "L8": "**L8.** If the two instruments instead report nonzero matched amplitudes for a constant slope after a *specified* transfer, put $H=\\sum w_jh_j$ and $Y=\\sum w_j y_j$. Test $dY-kH\\eta_*=0$ against a rival zero clock response to an independently established differential force. For fixed gain and specified rival $\\eta_*\\ne0$, distinct central levels differ by $|kH\\eta_*/d|$. Closed independent rival and target errors must sum to strictly less than this after matched calibration. A force-only rival with freely fitted clock zeros at each level defeats the contrast. This is a conditional decision rule under a named transfer. The publication summaries were already known.",
+      "L9": "**L9.** Place the instrument errors of the five y rows and B in covariance C. With fixed weights $z=(d w_0,\\dots,d w_4,-k)$ the residual variance is $z^T C z$. A common additive clock zero cancels. Allowing fitted d, k, timing, h or background force requires the additional derivatives or a complete joint error set. For the arithmetic branch an independent shift in one effective time costs the slope times that shift on the reference alone. With unbounded slope the uniform budget fails. At zero shared optical response an electronic clock cannot read this gradient. A rival that simply prescribes material scalar charges $q_i=f_i$ and clock coefficient k in ordinary dynamics yields T zero on **every** declared support. Even precise agreement could only discriminate against a narrower alternative.",
+      "L10": "**L10.** [Fischer et al.](D5-04.md) give two high-precision frequency comparisons over years in one lab. [MICROSCOPE](D2-05.md) gives demodulated orbital acceleration constraints near millihertz in a different environment with thermal and centering corrections. [MuLan](D6-04.md) supplies a fitted decay calibration and the [ring](D1-03.md) tests the moving reader. Neither supplies the missing spatial comparison. No five clock rows with known vector h, common material coefficients, shared timing filter and joint covariance occur in these records. The failed idea of dividing the annual drift by an orbital force limit has the wrong units and support. Data for an actual T are missing. Status inconclusive. The signed equality is a constraint on the transfer, with the charge-matched rival surviving exactly."
+    },
+    "response": "Method overlay outside historical denominator",
+    "derivation": "conditional",
+    "measurement": "missing joint record",
+    "instrument": "Published channels on different supports",
+    "missing": "The signed effective clock and field measures coincide.",
+    "next": "Match kernels and specify an alternative source law.",
+    "proposal": "pending author",
+    "priority": "not assessed",
+    "log_domain": "positive only, zero separately in L3",
+    "symbols": {
+      "v": "VEV",
+      "Lambda3": "Lqcd",
+      "M": "Planck",
+      "Lambda_c": "LambdaCos"
+    },
+    "relations": [
+      [
+        "z",
+        "d*Y-k*B"
+      ]
+    ]
+  }
+}

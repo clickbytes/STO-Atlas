@@ -1,0 +1,14 @@
+REJECT dangling parent
+REJECT bad physical dimension
+REJECT cycle
+REJECT mixed units
+REJECT formula call
+REJECT QCD vs cosmic
+REJECT unregistered log branch
+REJECT duplicated keys
+REJECT alias collision
+REJECT batch mismatch
+REJECT missing equation
+REJECT orphan dimension fragment
+PASS transitive freshness, reordered serialization, historical retention
+PASS 20 targets, 11 levels, 22 typed equations, 40 provisional fields, 1435 budget

@@ -1,0 +1,5 @@
+# Law edit policy
+
+A historical edition has 45 stable LAW IDs with D aliases. Its pinned card and original evidence references are visible in generated/cards.json. The five hydrodynamic candidates use LAW-000046 to LAW-000050. Reserve LAW-000051 as a method key for P188 and never report it as an additional independent physical law. LAW records join the alias in domains/core.tsv to the immutable evidence and types at E1. Plans and author questions have their own identifier namespace. Rows without a full modern overlay retain their unknown levels. The original source remains the sole editor of D review stages.
+
+Index formulas are identifiers for reading. A new measured response is its own version. A rival that changes the dynamics needs a separate child or an explicit competing premise. Each new proposed identity is paid for by a source, scope, failed branch and counter-law. The review hash refers to a whole scoped parent even if only one local relation changes. An alternative link in a transfer does not justify a source observation independently. Cohort denominators require a frozen author list and a duplicate audit.

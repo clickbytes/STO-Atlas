@@ -79,7 +79,7 @@ def build():
         for k,c in sorted(rows.items()):
             if not k.startswith(f'D{i}-'):
                 continue
-            uid='LAW-'+str(len(export)+1).zfill(6)
+            uid=json.loads((ROOT/'sources/keys.json').read_text())[k]
             path=f'translation/D{i}.json'
             export.append({'id':uid,'alias':k,'source':path,'commit':sha,'card':c})
             reviews=' '.join(f'[{stage}]({BASE}{ref})' for stage,ref in sorted(c.get('reviewed',{}).items()))
@@ -91,7 +91,7 @@ def build():
     metrics=['# Pinned intake','',sha,'',META['sto'],'',f'{len(rows)} aliases, {sum(count)} reviewed fields, {silence} nonempty silent_on values.',str(statuses),str(count),'Annex row differences after transcription correction: 0.','All note and reviewed paths resolve at the input commit. Unknown keys stay absent. Two extractions agree.','No physical claim is promoted by this check.']
     view={'index.md':table, 'gaps.md':gaps, 'map.md':fields, 'audit.md':metrics}
     files={name:'\n'.join(lines)+'\n' for name,lines in view.items()}
-    require(all(r['card']==rows[r['alias']] for r in export),'incomplete source')
+    require(len(export)==len(rows) and {r['alias'] for r in export}==set(rows) and all(r['card']==rows[r['alias']] for r in export),'incomplete source')
     files['cards.json']=json.dumps(export,ensure_ascii=False,indent=2)+'\n'
     files['digests.json']=json.dumps(digests,sort_keys=True,indent=2)+'\n'
     return files
@@ -104,4 +104,4 @@ if __name__=='__main__':
         if '--write' in sys.argv:
             p.write_text(value,encoding='utf8')
         require(p.is_file() and p.read_text()==value,'stale '+name)
-    print(data['audit.md'])
+    print(data['audit.md'],end='')

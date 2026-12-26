@@ -1,0 +1,368 @@
+{
+  "vocabulary": {
+    "VEV": [
+      1,
+      "local Higgs scale at fixed Yukawa couplings"
+    ],
+    "Lqcd": [
+      1,
+      "low energy three-flavour strong reference"
+    ],
+    "Planck": [
+      1,
+      "non-reduced Planck mass"
+    ],
+    "LambdaCos": [
+      2,
+      "cosmological constant in inverse length squared"
+    ],
+    "mp": [
+      1,
+      "positive proton mass"
+    ],
+    "me": [
+      1,
+      "positive electronic mass"
+    ],
+    "mu": [
+      1,
+      "electron\u2013proton reduced mass"
+    ],
+    "alpha": [
+      0,
+      "positive electromagnetic coupling"
+    ],
+    "K": [
+      4,
+      "positive longitudinal restoring modulus on the selected mode"
+    ],
+    "Cstar": [
+      0,
+      "structure coefficient including fixed charge per site"
+    ],
+    "Mstar": [
+      1,
+      "limiting cold mass"
+    ],
+    "D": [
+      4,
+      "positive density in rest energy units"
+    ],
+    "W": [
+      0,
+      "sound speed over c"
+    ],
+    "A": [
+      -1,
+      "hydrogen reduced-radius parameter"
+    ],
+    "gap": [
+      1,
+      "gross hydrogen energy gap, positive"
+    ],
+    "fp": [
+      0,
+      "local log proton derivative at stated threshold convention"
+    ],
+    "N": [
+      0,
+      "ideal baryon count"
+    ],
+    "d": [
+      0,
+      "signed composition charge difference"
+    ],
+    "k": [
+      0,
+      "signed log ratio gain"
+    ],
+    "Y": [
+      0,
+      "declared clock log contrast"
+    ],
+    "B": [
+      0,
+      "signed potential-weighted orbital channel"
+    ],
+    "z": [
+      0,
+      "zero certified signal residual"
+    ],
+    "nu": [
+      1,
+      "positive electronic angular frequency in natural units"
+    ],
+    "pressure": [
+      4,
+      "rest frame pressure"
+    ],
+    "flux": [
+      2,
+      "signed mass per proper time through a uniform port"
+    ],
+    "area": [
+      -2,
+      "area"
+    ],
+    "density": [
+      4,
+      "local mass density"
+    ],
+    "speed": [
+      0,
+      "speed relative to a boundary in light units"
+    ],
+    "power": [
+      2,
+      "outward energy per time"
+    ],
+    "force": [
+      2,
+      "signed force through a cut"
+    ],
+    "eta": [
+      3,
+      "shear viscosity"
+    ],
+    "shear": [
+      1,
+      "shear strain per proper time"
+    ],
+    "Mach": [
+      0,
+      "relative source speed over sound speed"
+    ],
+    "traction": [
+      4,
+      "plane shear component in tension-positive convention"
+    ],
+    "Fuel": [
+      1,
+      "available net energy per participating baryon"
+    ],
+    "burn": [
+      0,
+      "positive accessible fraction"
+    ],
+    "history": [
+      0,
+      "time mean to present luminosity"
+    ],
+    "life": [
+      -1,
+      "positive duration in natural units"
+    ],
+    "temperature": [
+      1,
+      "temperature multiplied by Boltzmann constant"
+    ],
+    "Mh": [
+      1,
+      "positive Schwarzschild mass"
+    ],
+    "pi": [
+      0,
+      "ratio of circumference to diameter"
+    ],
+    "G": [
+      -2,
+      "Newton coupling with non-reduced Planck mass"
+    ],
+    "kappa": [
+      -3,
+      "positive opacity per unit rest mass"
+    ],
+    "Ms": [
+      1,
+      "accretor mass"
+    ],
+    "Mmax": [
+      1,
+      "maximum mass on the declared static branch"
+    ],
+    "Fshape": [
+      0,
+      "dimensionless matter function of shared ratios"
+    ],
+    "aMass": [
+      0,
+      "nonnegative coefficient of Lambda3"
+    ],
+    "bMass": [
+      0,
+      "nonnegative coefficient of v"
+    ],
+    "Zcell": [
+      0,
+      "occupied sites in one cell"
+    ],
+    "atom": [
+      1,
+      "isotope-specific material mass"
+    ],
+    "cell": [
+      -3,
+      "positive primitive or conventional volume consistently paired with occupied sites"
+    ],
+    "GF": [
+      -2,
+      "weak contact coupling"
+    ],
+    "mmu": [
+      1,
+      "positive rest mass of muon"
+    ],
+    "radiative": [
+      0,
+      "positive combined decay factor including threshold response"
+    ],
+    "rate": [
+      1,
+      "inverse proper time"
+    ],
+    "gp": [
+      0,
+      "positive calibrated proton g factor"
+    ],
+    "ae": [
+      0,
+      "positive electron anomaly in reference regime"
+    ],
+    "etaFall": [
+      0,
+      "signed differential acceleration over ordinary acceleration"
+    ],
+    "beta": [
+      0,
+      "signed gradient per dimensionless potential unit"
+    ],
+    "dt": [
+      -1,
+      "lab coordinate duration"
+    ],
+    "dtau": [
+      -1,
+      "proper timelike duration"
+    ],
+    "boost": [
+      0,
+      "positive Lorentz factor"
+    ],
+    "Uhf": [
+      0,
+      "positive point-hydrogen hyperfine gap relative to gross binding"
+    ]
+  },
+  "equations": [
+    [
+      "D7-01",
+      "Mstar",
+      "Cstar*Planck**3/mp**2"
+    ],
+    [
+      "D7-01",
+      "N",
+      "Mstar/mp"
+    ],
+    [
+      "D5-01",
+      "gap",
+      "3*alpha**2*mu/8"
+    ],
+    [
+      "D5-02",
+      "A",
+      "1/(alpha*mu)"
+    ],
+    [
+      "D5-02",
+      "gap*A",
+      "3*alpha/8"
+    ],
+    [
+      "D9-02",
+      "D*W**2",
+      "K"
+    ],
+    [
+      "C1",
+      "flux",
+      "density*speed*area"
+    ],
+    [
+      "C2",
+      "force",
+      "flux*speed"
+    ],
+    [
+      "C3",
+      "traction",
+      "eta*shear"
+    ],
+    [
+      "C4",
+      "K",
+      "D*W**2"
+    ],
+    [
+      "C5",
+      "Mach",
+      "speed/W"
+    ],
+    [
+      "P188",
+      "z",
+      "d*Y-k*B"
+    ],
+    [
+      "D7-02",
+      "life*history*power",
+      "burn*N*Fuel"
+    ],
+    [
+      "D7-03",
+      "8*pi*G*Mh*temperature",
+      "1"
+    ],
+    [
+      "D7-04",
+      "power*kappa",
+      "4*pi*G*Ms"
+    ],
+    [
+      "D7-05",
+      "Mmax",
+      "Planck**3*Fshape/Lqcd**2"
+    ],
+    [
+      "D6-01",
+      "mp",
+      "aMass*Lqcd+bMass*VEV"
+    ],
+    [
+      "D9-01",
+      "D*cell",
+      "Zcell*atom"
+    ],
+    [
+      "D6-04",
+      "rate*192*pi**3",
+      "GF**2*mmu**5*radiative"
+    ],
+    [
+      "D5-04",
+      "Uhf",
+      "8*alpha**2*gp*(me/mp)*(1+ae)/(3*(1+me/mp)**2)"
+    ],
+    [
+      "D2-05",
+      "etaFall",
+      "d*beta"
+    ],
+    [
+      "D1-03",
+      "dt",
+      "boost*dtau"
+    ]
+  ]
+}

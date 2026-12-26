@@ -1,0 +1,11 @@
+PASS physical challenge 0.002973387044922227 2.0775340744678905
+REJECT log sensitivity
+REJECT isotope ratio
+REJECT isotope gates
+REJECT wrong target
+REJECT gravitational parameter units
+REJECT missing hold
+REJECT incompatible epochs
+REJECT different kernels
+REJECT sensitivity mismatch
+PASS local Markdown destinations in all generated views
