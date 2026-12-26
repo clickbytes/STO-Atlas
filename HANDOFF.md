@@ -1,5 +1,7 @@
 # End of four campaigns
 
+Owner requested publication. The initial local version 88c0eda is on GitHub. See [integration](sources/ATTACH.md) for full-history replay and rollback. The standalone state below is historical.
+
 26 December 2026. Working edition 0.1–0.4. [Canonical pins](sources/manifest.json) · [Replay](checks/README.md) · [Queue](generated/decisions.md). Local independent repository. The source law keys are read-only and the case views retain independent internal review and author scopes. No remote creation or parent gitlink. The old 17 measurement gaps survive. D7 now has a comparison or an explicit obstacle on every target. The five material aliases, five new fluid candidates and five clock challenges carry twenty full question traces in total together with D7. D1-03 keeps its matter clock. P188 remains a method alias. Old orbital, stiffness and lifetime objections stay in the pinned commits. No human referee or author decision has been entered.
 
 ## Next five questions

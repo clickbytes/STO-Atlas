@@ -1,11 +1,20 @@
-# How to attach the independent atlas
+# Reproduce the published catalogue
 
-State on 26 December 2026. Project lookup of the proposed GitHub repository under the supplied account returned repository unavailable. This may also mean a private resource with insufficient access. The local repository has main, a complete commit history and no remote. EUREKA uses a single local Git exclude for this unregistered directory. Its tracked gitlinks do not change. No sibling repositories are imported back.
+The owner requested publication on 26 December 2026. The original standalone history is preserved at 88c0eda in [STO-Atlas](https://github.com/clickbytes/STO-Atlas). The [lab](https://github.com/clickbytes/EUREKA) pins the catalogue. Both EUREKA revisions in [the manifest](manifest.json) are earlier inputs. No submodule points upstream from here.
 
-1. For a disconnected copy run git clone STO-Atlas.bundle STO-Atlas and pass the EUREKA root explicitly to checks/replay.py. To use the future layout on a fresh checkout clone the bundle into related/STO-Atlas. The local repository in this session is already there.
-2. After owner approval and access, inspect the empty destination with git ls-remote. Push the standalone branch to the designated empty repository and verify the exact local SHA. If it has history, compare branches first. Confirm the right to redistribute source excerpts.
-3. After the Atlas SHA is public, on a new EUREKA branch in a clean clone use git submodule add https://github.com/clickbytes/STO-Atlas.git related/STO-Atlas and select that prior verified atlas SHA. Existing local directories need either a different clean checkout or an explicit adoption of the verified repository. Never replace a directory by force. Inspect only .gitmodules and the new mode 160000 entry. Have a separate reviewer check the two pins, worktree status and nonrecursive replay on both present and absent optional paths.
-4. The parent integration would be E2. It may point to A1 referencing existing E1. An atlas change asking a new question may create an A0 before a scientific protocol refers to it. Never write the new parent commit inside the Atlas commit it selects. Restore a previous approved pointer by a new parent commit if the input comparison fails. Preserve all earlier review records.
-5. Replaying a historical edition requires its manifest pins. For a change in D cards run python3 -B tools/delta.py /path/to/EUREKA FULL_EUREKA_SHA before any new snapshot. The current intake fixes every Annex row. A new approved edition needs a new revision and explicit changes in scope. Retain the old intake.
+From a new empty directory, with full Git history available:
 
-The supplied user specification calls the lab clickbytes/EUREKA. Use the exact project slug in [the manifest](manifest.json) and verify it against the authorized checkout before an external operation. All files remain local until the owner sets the scientific and licensing terms.
+~~~sh
+git clone --no-recurse-submodules https://github.com/clickbytes/EUREKA.git EUREKA
+cd EUREKA
+git submodule update --init -- related/STO-Atlas
+python3 -B related/STO-Atlas/checks/replay.py .
+~~~
+
+On an earlier EUREKA commit without this gitlink use git clone https://github.com/clickbytes/STO-Atlas.git related/STO-Atlas in a vacant path and select the intended Atlas commit. An archived zip of EUREKA alone lacks the required historical objects. Fetch full EUREKA history before comparison. A standalone clone can pass an explicit checkout path to checks/replay.py. Its catalogue checks need no STO checkout.
+
+## Review and rollback
+
+Freeze EUREKA evidence first, then an Atlas version, then the parent pointer. Inspect git diff --submodule=log and git ls-tree HEAD related/STO-Atlas. Compare git -C related/STO-Atlas rev-parse HEAD to the recorded pointer. Check for local edits before changing a checkout. For recovery in an isolated worktree use git restore --source=PREVIOUS_PARENT --staged -- related/STO-Atlas followed by git submodule update --checkout -- related/STO-Atlas. Replay before a new parent commit. Never force a dirty checkout.
+
+Use python3 -B tools/delta.py /path/to/EUREKA FULL_EUREKA_SHA within Atlas before adopting a new baseline. Retain the prior edition and reviewed scopes. Source terms remain as recorded in the manifest. Publication carries no decision on the proposed extensions.

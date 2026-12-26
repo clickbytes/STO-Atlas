@@ -1,5 +1,9 @@
 # STO-Atlas
 
+[Read the 45 laws](generated/index.md) · [Browse 20 decisions](generated/decisions.md) · [Find the 17 gaps](generated/gaps.md) · [Inspect dependencies](generated/impact.md) · [Replay from Git](sources/ATTACH.md)
+
+The first four campaigns ask how a proposed change of scale reaches a real instrument. Start with [the pulsar mass](generated/LAW-000035.md) for a measured lower constraint or [the clock and acceleration comparison](generated/LAW-000051.md) for two models predicting the same residual. [Read the evidence report](https://github.com/clickbytes/EUREKA/blob/9667142/FINDINGS/session-76.md).
+
 Independent working catalogue for the Special Theory of Objectivity. Owner specification 0.1, 26 December 2026, supplied in the session. English scientific records. Source EUREKA 4b0c3eb8189919d17ad906390b91bd4c73599a72, STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. The source and owner alone govern STO. This repository has no submodules.
 
 ## Frozen intake
@@ -24,4 +28,4 @@ Historical evidence resides in the EUREKA D files at E0. E1 pins the four analyt
 python3 -B checks/replay.py /path/to/EUREKA
 ~~~
 
-Python 3.11+ and local Git objects suffice for the catalogue. Standard library only, no network in the offline operations. For the scientific parent use the Python environment described at E1. The source pin has to be in the local object database even if the worktree is on a different commit. This local overlay contains no upstream submodule or author-code import. Read [integration](sources/ATTACH.md) before publishing.
+Python 3.11+ and local Git objects suffice for the catalogue. Standard library only, no network in the offline operations. For the scientific parent use the Python environment described at E1. The source pin has to be in the local object database even if the worktree is on a different commit. This local overlay contains no upstream submodule or author-code import. Read [integration](sources/ATTACH.md) for the published edition.
