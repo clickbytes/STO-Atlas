@@ -13,5 +13,14 @@
       "LICENSES",
       "LICENSE"
     ]
-  }
+  },
+  "evidence": "6838addee0e24744abcc65845c42a38a1869c65c",
+  "base": "4b0c3eb8189919d17ad906390b91bd4c73599a72",
+  "baseline_passes": [
+    45,
+    45,
+    28,
+    0
+  ],
+  "intake": "Local standalone overlay, redistribution subject to source terms"
 }
