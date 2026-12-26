@@ -1,0 +1,63 @@
+{
+  "evidence": "127071f57fa2e1ab117009b8517007008ae10365",
+  "plan": "164b4341a3809e4c65113087e9445b943146fddd",
+  "packet": "R594",
+  "title": "What survives a common mechanical transfer?",
+  "decisions": [
+    {
+      "alias": "D2-01",
+      "challenge": "review-geometry",
+      "title": "Absolute position and mixed registration",
+      "reading": "Three force differences in one bench frame",
+      "formula": "Q_p(x)>e^p",
+      "decision": "A common distance offset cannot explain the same held drops as independent marker shifts. The inverse case would need over one millimetre at zero vertical cost.",
+      "next": "Measure common position and individual registration separately.",
+      "depends": [
+        "D2-05"
+      ]
+    },
+    {
+      "alias": "D9-01",
+      "challenge": "review-geometry",
+      "title": "Shape and temporal support",
+      "reading": "Spherical shells and three displacement gates",
+      "formula": "H=\\langle \\sinh u/u\\rangle",
+      "decision": "With one pure law the exterior shell factors cancel in drop ratios. A shared translated positive gate raises the ratio relative to a point at its mean.",
+      "next": "Separate body geometry from positive exposure and deconvolution."
+    },
+    {
+      "alias": "D9-04",
+      "challenge": "review-torque",
+      "title": "Mechanical inverse",
+      "reading": "Signed torque at the first two harmonics",
+      "formula": "J=(F_3-2F_4+F_5)/(F_3-F_5)",
+      "decision": "A calibrated fundamental leaves an exact rival with a different second line.",
+      "next": "Price the harmonic gain and timing on an independent injected torque."
+    },
+    {
+      "alias": "D2-05",
+      "challenge": "review-profile",
+      "title": "Five signed levels",
+      "reading": "Markers every half millimetre from 3 to 5 mm",
+      "formula": "E=\\min_{A>0,b,r}\\max_i|y_i-b-AK_p(r_i)|",
+      "decision": "At registered labels and no position relief the vertical costs are 0.965 and 3.263 fN. An independent ink convention reverses the conditional decision at 60 µm.",
+      "next": "Obtain simultaneous level and readout support including chart extraction.",
+      "depends": [
+        "D9-04"
+      ]
+    },
+    {
+      "alias": "D1-01",
+      "challenge": "review-gain",
+      "title": "Gain challenge",
+      "reading": "One fixed subtraction of an inverse law",
+      "formula": "w=(81,-256,175)",
+      "decision": "The level contrast cancels a shared inverse subtraction. Tuning calibration on the fitted scale would force agreement.",
+      "next": "Hold a metered calibration independent of the fit.",
+      "depends": [
+        "D2-05",
+        "D9-04"
+      ]
+    }
+  ]
+}

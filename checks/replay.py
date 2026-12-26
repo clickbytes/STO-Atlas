@@ -11,7 +11,7 @@ sys.path.insert(0,str(root/'tools'))
 import atlas
 import catalog
 py=sys.executable
-for script in ('tools/atlas.py','tools/catalog.py','checks/hostile.py','tools/delta.py'):
+for script in ('tools/transfers.py','checks/followup.py','tools/atlas.py','tools/catalog.py','checks/hostile.py','tools/delta.py'):
     result=sp.check_output([py,'-B',script,str(src)],text=True,cwd=root)
     print(result.strip())
     if script=='tools/delta.py':

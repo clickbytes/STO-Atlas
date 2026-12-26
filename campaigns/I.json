@@ -1,0 +1,65 @@
+{
+  "evidence": "2e369b34811623c79310827b7a43861d48c38a8b",
+  "plan": "433a7c7b73e6e537e355d419d748d6d6949a4534",
+  "packet": "R596",
+  "title": "Which finite matter ratios can test the same field?",
+  "decisions": [
+    {
+      "alias": "D6-01",
+      "challenge": "review-record",
+      "title": "Eliminate two unknown gains",
+      "reading": "Two independently acquired mass ratios at four common states",
+      "formula": "J=N(P)D(Q)-D(P)N(Q)",
+      "decision": "The four-level contrast vanishes for two fixed ratios of affine masses. Even identical time masks can break it if the driver varies during a gate.",
+      "next": "Acquire raw gate histories and resolve the two effective denominators."
+    },
+    {
+      "alias": "D6-05",
+      "challenge": "review-scope",
+      "title": "Keep a signed zero",
+      "reading": "Neutron excess normalized by the local proton",
+      "formula": "D=(Qx-e)/(a+bx)",
+      "decision": "A measured difference cannot rule out a common curved addition to the two material carriers. Crossing prices change with the held slope sign.",
+      "next": "Price the signed branch and the common proton baseline.",
+      "depends": [
+        "D6-01"
+      ]
+    },
+    {
+      "alias": "D5-01",
+      "challenge": "review-isotope",
+      "title": "Electronic versus nuclear reader",
+      "reading": "Bare deuterium and hydrogen point levels",
+      "formula": "X=\\kappa(R-1)/(\\kappa-R)",
+      "decision": "A ratio of reduced masses can fail despite affine inputs. Separate direct and reconstructed calibration costs of 59 and 62.05 in units of 10⁻¹² by source.",
+      "next": "Resolve the unrounded trap covariance and hold line corrections externally.",
+      "depends": [
+        "D6-01",
+        "D6-05"
+      ]
+    },
+    {
+      "alias": "D5-04",
+      "challenge": "review-record",
+      "title": "Four retrospective dates",
+      "reading": "Sr transfer through fountain records",
+      "formula": "C=93555/112669",
+      "decision": "The printed cross shifts to −75/539 within two local half-cost directions. The pole branch remains open.",
+      "next": "Pre-register distinct supported positions with one acquisition path."
+    },
+    {
+      "alias": "P188",
+      "challenge": "review-shape",
+      "title": "Exploratory sixth level",
+      "reading": "One exterior material pair at six distinct positions",
+      "formula": "X=X_*\\exp[B s\\exp(-q/s)]",
+      "decision": "Five exact values can agree for the two named families. Under a fixed projective reader for each hypothesis six exact point levels separate the inverse law from one finite range.",
+      "next": "Register independent inverse radii and a finite projective reader.",
+      "depends": [
+        "D6-01",
+        "D5-01",
+        "D5-04"
+      ]
+    }
+  ]
+}

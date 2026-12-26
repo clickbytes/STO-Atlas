@@ -1,0 +1,3 @@
+# K · Can an unknown-gain reader resolve two finite lengths?
+
+Retrospective overlay of the pre-analysis EUREKA [R598 plan](https://github.com/clickbytes/EUREKA/blob/00acb77/experiments/R598/PLAN.md). Compare one length and amplitude per model, a held proton reference, simultaneous ratio errors, a measured clock gradient and a purely optical reader. Each uses one exterior source and an independent ruler. Document the strongest calibration escape and stop at either disjoint support or an explicit obstruction. The length law and the optical coupling are separate hypotheses. No historical stage or author decision follows.

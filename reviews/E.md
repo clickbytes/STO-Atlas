@@ -1,0 +1,7 @@
+# E · Trace disputed readings
+
+The [five dossiers](../generated/E.md) link the lab claim and the challenge. The D5-04 reviewer withdrew a convex weight after the lab arithmetic test failed. The amended signed identity and its covariance were then checked separately. For D9-02 a mistaken table reference and two transverse fit IDs were replaced before creating E. For D7-05 the 0.29 solar increment depends on a monotone transfer and specified stress. The D7-01 atmospheric bound concerns the stated surface model. The P188 inference requires a linear observer, known support and a restricted source choice.
+
+The [scope ledger](E.json) stores the inputs seen for each disposition. Its hashes cover upstream versions, declared calibration dependencies, dossier, challenge, plan, executable replay, transcript and interpretation. Updating a parent clock calibration reopens both the gain and the solar reading. A change to the solar reading alone leaves the clock gain intact. Presentation edits in the local dossier summary require editorial attention. The source dossier hash is conservative at byte level.
+
+Use python3 -B tools/transfers.py /path/to/EUREKA --write to render after an edit and inspect the recheck badges. The command cannot update the ledger. Preserve the signed input edition in Git. Ask for the affected scientific challenge and retain the withdrawn scope before recording another ledger. Internal AI review is limited to the exact targets named above.
