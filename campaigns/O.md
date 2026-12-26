@@ -1,0 +1,3 @@
+# O · Can one composition law rotate under a finite change?
+
+Retrospective reader transfer. [EUREKA registered source](https://github.com/clickbytes/EUREKA/blob/77e789b8a679c48de5e5ed771759876320a10851/experiments/R602/PLAN.md). Hold questions on D2-05 weight transport, D6-01 inertial reference, D1-01 masks, D2-02 exterior cost, P188 native support. Use [the previous material comparison](../generated/K.md) as a cost reference. Challenge the sign and every shared calibration against the registered source. Require one source path, one explicit surviving alias or adverse bound and one missing acquisition per decision. Stop at five dossier transfers with scoped internal challenges. Preserve historical intake and pending owner decisions.

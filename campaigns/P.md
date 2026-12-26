@@ -1,0 +1,3 @@
+# P · Which mass levels permit a common plane?
+
+Retrospective reader transfer. [EUREKA registered source](https://github.com/clickbytes/EUREKA/blob/c9e07b199604ec379ca59bad68ae0c7da6f08119/experiments/R603/PLAN.md). Hold questions on D6-01 hydrogen recoil, D5-01 binding input, D6-03 deuterium, D2-05 neutral control, P188 field dimension. Use [the previous material comparison](../generated/K.md) as a cost reference. Challenge the sign and every shared calibration against the registered source. Require one source path, one explicit surviving alias or adverse bound and one missing acquisition per decision. Stop at five dossier transfers with scoped internal challenges. Preserve historical intake and pending owner decisions.
