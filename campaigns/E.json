@@ -1,0 +1,56 @@
+{
+  "evidence": "e8dfdcd0aef082e0491a1d157fcd4bda83c0e333",
+  "packet": "R592",
+  "plan": "5ecddd13288b9390216291723edf8c6a9d544ea7",
+  "decisions": [
+    {
+      "alias": "D7-05",
+      "challenge": "review-stars",
+      "title": "Rotating mass ceiling",
+      "reading": "PSR J0740+6620, 346.53199646 Hz",
+      "formula": "Mmax(ν) ≥ Mmember",
+      "decision": "Under a monotone spin transfer and the chosen +0.02 allowance, Hyperonic I needs another 0.29 solar masses. Hyperonic II survives the same screen.",
+      "next": "Bound spin-frame conversion and theory error jointly."
+    },
+    {
+      "alias": "D7-01",
+      "challenge": "review-stars",
+      "title": "White dwarf core composition",
+      "reading": "Sirius B, surface He/H < 1.8 × 10⁻⁵ in the homogeneous fit",
+      "formula": "Ye = 1/2 − X22/22",
+      "decision": "Photospheric helium leaves the full ideal core interval open. Carbon and oxygen give the same leading electron fraction.",
+      "next": "Obtain a composition constraint that avoids the tested radius prior."
+    },
+    {
+      "alias": "D9-02",
+      "challenge": "review-material",
+      "title": "Static and dynamic stiffness",
+      "reading": "Six paired silicon tensile tests",
+      "formula": "C₁₁ = E(1−ν)/[(1+ν)(1−2ν)]",
+      "decision": "151.50 ± 8.10 GPa from paired scatter alone. A passive relaxation branch matches the entire static tensor and changes the transit.",
+      "next": "Measure the constrained dynamic response on the timed crystal."
+    },
+    {
+      "alias": "D5-04",
+      "challenge": "review-transfer",
+      "title": "Clock gain and nuclear response",
+      "reading": "Yb⁺/Sr, Sr/Cs and Yb⁺/Cs",
+      "formula": "C = S − (277/601)Y",
+      "decision": "After correcting a sign, the leading electronic response cancels. The nuclear and mass columns still coincide.",
+      "next": "Obtain matched gates and an independent signed source calibration."
+    },
+    {
+      "alias": "P188",
+      "challenge": "review-transfer",
+      "title": "Radial source shape",
+      "reading": "Three paired solar radii with constant gain",
+      "formula": "W = 2B[cosh(qh) − 1]",
+      "decision": "The central slope can hide the range. Three radii can reveal curvature. A monotone nonlinear reader can imitate it.",
+      "next": "Constrain curvature before inferring the source law.",
+      "depends": [
+        "D5-04"
+      ]
+    }
+  ],
+  "title": "Can the calibration travel to the tested object?"
+}
