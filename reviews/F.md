@@ -1,0 +1,5 @@
+# F · Held profiles and exposure
+
+[Five follow-ups](../generated/F.md) · [review inputs](F.json). The old law deck covered a subset of the historical aliases with full L0–L10 overlays. This packet adds a trace for D8-02 at its historical ID without altering its cosmological interpretation. An initial missing-parent test and an invalid link to a nonexistent standalone LAW page exposed that boundary. Fall back to the full unchanged intake hash and the historical index where a previous packet was absent. The lab acquisition is linked directly by alias.
+
+The astronomical profile extension depends on calibration and proper-time support. D8-02 is a comparison with an external solar convention, with a specific affine trend and a reference step. The four dates remain unpaired. The ink challenge at 60 µm in the next campaign will reprice the point-gate reading separately. Instrument controls, algebraic profile decisions and acceptance have separate costs. All internal review references live in the parent revision. This disposition is conditional.

@@ -16,6 +16,13 @@ def read(path):
     return json.loads(path.read_text(), object_pairs_hook=atlas.unique)
 
 
+def upstream():
+    # Some first follow-ups use a historical law without a session 76 dossier.
+    historical = {row['id']:digest(row) for row in read(atlas.OUT / 'cards.json')}
+    historical.update(read(atlas.OUT / 'versions.json'))
+    return historical
+
+
 def packet_rows(packet, addresses, prior, fetch):
     experiment = 'experiments/' + packet['packet'] + '/'
     reference = packet['evidence']
@@ -65,12 +72,14 @@ def build(campaign, prior, fetch):
         'Five follow-up dossiers. Every extension awaits its owner. Challenges are internal and scoped. '
         'Historical review stages stay pinned. A recheck suspends the local interpretation.', '',
     ]
+    dossiers = read(atlas.OUT / 'versions.json')
     for uid, _, note, review, decision in rows:
         alias = decision['alias']
+        primary = uid + '.md' if uid in dossiers else 'index.md'
         state = 'RECHECK' if uid in stale else 'internal challenge recorded'
         lines.extend([
             f"## {alias} · {decision['title']}", '',
-            f"[{uid}]({uid}.md) · [L0–L10]({base}{note}) · [Challenge]({base}{review}) · {state}", '',
+            f"[{uid}]({primary}) · [L0–L10]({base}{note}) · [Challenge]({base}{review}) · {state}", '',
             '**Reader** — ' + decision['reading'] + '.', '',
             '**Relation** — $' + decision['formula'] + '$', '',
             decision['decision'], '',
@@ -84,7 +93,7 @@ def load_source(sha, path):
 
 
 if __name__ == '__main__':
-    versions = read(atlas.OUT / 'versions.json')
+    versions = upstream()
     for protocol in sorted((atlas.ROOT / 'campaigns').glob('*.json')):
         label = protocol.stem
         packet = read(protocol)

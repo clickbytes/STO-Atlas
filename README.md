@@ -8,6 +8,8 @@ Independent working catalogue for the Special Theory of Objectivity. Owner speci
 
 ## Follow-up measurements
 
+[F · Radial contrasts, transfer and gate loss](generated/F.md) · [Scope](reviews/F.md)
+
 [E · Which calibrations transfer?](generated/E.md) · [Withdrawal and scopes](reviews/E.md)
 
 ## Frozen intake
