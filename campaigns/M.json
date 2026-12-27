@@ -1,0 +1,59 @@
+{
+  "evidence": "44717d0a9bafe9d4bb59ad7d5fd6f10d09d84cba",
+  "plan": "efdf9e06a150e4bf47e1c485d47c91168e8ff4cb",
+  "packet": "R600",
+  "title": "What error support keeps a common composition direction?",
+  "decisions": [
+    {
+      "alias": "P188",
+      "challenge": "review-cost",
+      "title": "Certificate on each sign",
+      "reading": "One shared response and independently held boxes",
+      "formula": "E=\\min_s\\max_{\\|w\\|_1\\le1,\\ s w^T M\\le0}w^T y",
+      "decision": "Three active rows per sign suffice on a line segment of gains. In the example a future two-model print can overlap at 1/6.",
+      "next": "Register measured gains and joint errors externally."
+    },
+    {
+      "alias": "D2-05",
+      "challenge": "review-cost",
+      "title": "Two actual source columns",
+      "reading": "Be minus Ti and Be minus Al against Earth and Sun",
+      "formula": "78t^2-209t-194=0",
+      "decision": "A common nominal matter ratio fits at 0.40221 reported widths. An arbitrary common direction costs 0.25418. Both require compatible projection.",
+      "next": "Hold matched filters and release the joint cost.",
+      "depends": [
+        "P188"
+      ]
+    },
+    {
+      "alias": "D6-01",
+      "challenge": "review-frequency",
+      "title": "Finite isotope transfer",
+      "reading": "Three hydrogen isotope line separations",
+      "formula": "k= u (T_1-T_0)/\\Delta",
+      "decision": "One kinetic operator at three labels admits opposite local responses in a two-sector family. The reference transfer remains additional.",
+      "next": "Price curvature and assign the nuclear direction in a registered isotopologue pair."
+    },
+    {
+      "alias": "D5-03",
+      "challenge": "review-frequency",
+      "title": "An electronic reference",
+      "reading": "Yb E3/E2 and E3/Sr",
+      "formula": "b-a=g_2-g_S",
+      "decision": "Subtracting a matched ion response leaves positive 0.93442 alpha gain at the nominal slope. The two published contrasts have unequal observation times.",
+      "next": "Obtain the common line history and reference covariance."
+    },
+    {
+      "alias": "D2-02",
+      "challenge": "review-aperture",
+      "title": "Five vertical sites",
+      "reading": "Registered fall sites and a corrected slope",
+      "formula": "D_m=JH/[4(m-1)]",
+      "decision": "The endpoint array conditional price is 0.61875 mm times the derivative cap at the printed central height. Differing variances can bias a matched-center contrast.",
+      "next": "Obtain the gradient smoothness limit and all sites under the same phase filter.",
+      "depends": [
+        "D2-05"
+      ]
+    }
+  ]
+}

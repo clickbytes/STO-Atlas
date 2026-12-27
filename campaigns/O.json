@@ -1,0 +1,63 @@
+{
+  "evidence": "7fb63343e71c24df02a1042774f0098985044f18",
+  "plan": "77e789b8a679c48de5e5ed771759876320a10851",
+  "packet": "R602",
+  "title": "Can a composition direction rotate under a finite change?",
+  "decisions": [
+    {
+      "alias": "D2-05",
+      "challenge": "review-transport",
+      "title": "Two force contrasts",
+      "reading": "Be against Ti and Al at two matched labels",
+      "formula": "P_1 X_1 Y_2=P_2 X_2 Y_1",
+      "decision": "Weighting the force difference by the Ti over Al mass ratio removes the spatial profile. An identical scalar material response shares the identity.",
+      "next": "Read both falls and the held mass contrast at each state."
+    },
+    {
+      "alias": "D6-01",
+      "challenge": "review-price",
+      "title": "Neutral level",
+      "reading": "Two actual neutral bulk preparations",
+      "formula": "D=\\ln(R_2/R_1)",
+      "decision": "Unpriced neutralization and electronic shifts can alter the bulk comparison with identical ion readings.",
+      "next": "Hold reference, charge state, film and chemical transfer at both labels."
+    },
+    {
+      "alias": "D1-01",
+      "challenge": "review-average",
+      "title": "Signed force gain",
+      "reading": "A recorded material scale inside the acceleration history",
+      "formula": "W(P X)=k W(Y)",
+      "decision": "A matched point reader can reverse the apparent direction after signed reduction if the ratio is applied outside the gate.",
+      "next": "Publish the primitive signed filters and the live material records.",
+      "depends": [
+        "D2-05"
+      ]
+    },
+    {
+      "alias": "D2-02",
+      "challenge": "review-price",
+      "title": "Terrestrial comparison",
+      "reading": "One inverse Earth law at one and two nominal radii",
+      "formula": "\\mathcal E=|X_1Y_2-X_2Y_1|/\\sum_i(|X_i|+|Y_i|)",
+      "decision": "The nominal free constant orientation cost at the held edge is about 2.45 × 10⁻³⁸ metres per second squared. The excitation can be zero.",
+      "next": "Check actual driver amplitude and independent assay before a terrestrial reconstruction.",
+      "depends": [
+        "D2-05"
+      ]
+    },
+    {
+      "alias": "P188",
+      "challenge": "review-transport",
+      "title": "A support with a shared first body",
+      "reading": "Two corrected acceleration differences and a positive level",
+      "formula": "(p-k)A-pB+kC=0",
+      "decision": "A static direction requires levels on one side of k or all at k. Independent contrast boxes can falsely accept inconsistent shared levels.",
+      "next": "Preserve the common acceleration, chemistry and endpoint domain.",
+      "depends": [
+        "D2-05",
+        "D6-01"
+      ]
+    }
+  ]
+}

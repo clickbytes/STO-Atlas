@@ -1,0 +1,60 @@
+{
+  "evidence": "e6c08204be92d50ba4307b0b553f701a20f01139",
+  "plan": "c21ca373b7f5b84c6da9fc98d2226b3ae2ef2d4b",
+  "packet": "R601",
+  "title": "How often can a common correction enter?",
+  "decisions": [
+    {
+      "alias": "D2-05",
+      "challenge": "review-load",
+      "title": "Signed solar sensitivity",
+      "reading": "Two common heating histories with held relative loadings",
+      "formula": "R_s=y_{2s}-r y_{1s}",
+      "decision": "At the illustrative enlarged support the two orientations first pass at about 0.39129 and 0.39605. A different allocation preserving printed marginal costs defeats the 0.393 distinction.",
+      "next": "Publish the thermal transfer to the solar reader with the signed laboratory calibration."
+    },
+    {
+      "alias": "D6-01",
+      "challenge": "review-charge",
+      "title": "A single shared film",
+      "reading": "Be, Ti and Al at a one percent nominal coating ceiling",
+      "formula": "P_i=v_{Au}+(1-w_i)(v_i-v_{Au})",
+      "decision": "A shared seven-coefficient stress first admits collinearity near 0.56726969. Separate marginal slope overlap arrives earlier.",
+      "next": "Measure actual preparation, isotope fractions and joint charge transfer."
+    },
+    {
+      "alias": "D1-01",
+      "challenge": "review-load",
+      "title": "Swap and angular gain",
+      "reading": "Force pendulum in a held frame",
+      "formula": "q=G f",
+      "decision": "A second azimuthal harmonic of gain rotates the force. A phase-locked composition offset survives reversal.",
+      "next": "Register the corrected third line and an external phase control."
+    },
+    {
+      "alias": "D2-01",
+      "challenge": "review-source",
+      "title": "Local terrain",
+      "reading": "Earth or solar horizontal projection",
+      "formula": "F_q=(1+qr)e^{-qr}",
+      "decision": "Two geometries with the same Newtonian slope can have opposite signs at fixed finite range.",
+      "next": "Establish the source projection common to both material histories.",
+      "depends": [
+        "D1-01"
+      ]
+    },
+    {
+      "alias": "P188",
+      "challenge": "review-source",
+      "title": "A signed thermal row",
+      "reading": "A simultaneous residual support for two sources",
+      "formula": "|a_s-k_s b|\\le h_s e",
+      "decision": "A common nuisance surviving both columns must realize their interval intersection. Two separate zero-cost fits can cost one jointly.",
+      "next": "Register the admissible material ratio domain and signed loadings.",
+      "depends": [
+        "D2-01",
+        "D2-05"
+      ]
+    }
+  ]
+}

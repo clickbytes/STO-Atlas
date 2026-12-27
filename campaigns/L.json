@@ -1,0 +1,61 @@
+{
+  "evidence": "e9f62b3015912fe801c9031783d7c4d39584e5dc",
+  "plan": "9c1809294127674d1fd26b420f5909c1c42b01d4",
+  "packet": "R599",
+  "title": "Can four readers reject an aligned scalar?",
+  "decisions": [
+    {
+      "alias": "D2-05",
+      "challenge": "review-material",
+      "title": "Two terrestrial projections",
+      "reading": "TiAlV versus PtRh and the Be versus Ti north response",
+      "formula": "\\Delta=d_1b_2-d_2b_1",
+      "decision": "The nominal matrix admits two directions. Releasing the field at either site independently absorbs the contrast.",
+      "next": "Hold the common gradient transfer and coating calibration."
+    },
+    {
+      "alias": "D6-01",
+      "challenge": "review-gates",
+      "title": "A free molecular gain",
+      "reading": "KRb transition against Cs",
+      "formula": "K=kA+tb+n",
+      "decision": "A published common mass slope leaves the separate K and Rb responses free. The local gain can vanish.",
+      "next": "Hold the response split, isotope path and signed reference."
+    },
+    {
+      "alias": "D5-03",
+      "challenge": "review-optical",
+      "title": "A nuclear alternative",
+      "reading": "Electronic ion E3/E2 ratio",
+      "formula": "y=a u+B s",
+      "decision": "A fractional mean-square charge radius shift of magnitude 1.25 × 10⁻¹⁵ reaches one illustrative annual box under a fixed size derivative.",
+      "next": "Price the signed size response and the common data support."
+    },
+    {
+      "alias": "D2-02",
+      "challenge": "review-gates",
+      "title": "Signed masks",
+      "reading": "Difference of corrected log frequency slope and differential fall",
+      "formula": "R=dG-KF",
+      "decision": "A field with a shared derivative law can yield different effective slopes through two observation filters.",
+      "next": "Obtain signed kernels and gradient regularity independently.",
+      "depends": [
+        "D2-05",
+        "D6-01"
+      ]
+    },
+    {
+      "alias": "P188",
+      "challenge": "review-triple",
+      "title": "One calibration across all channels",
+      "reading": "Three held response strips and one gain interval",
+      "formula": "v=px",
+      "decision": "Each pair can pass at zero cost and the triple first meets at one third of the held unit in the exact example. A composition-matched scalar survives.",
+      "next": "Check each complete sign branch with one calibration.",
+      "depends": [
+        "D2-02",
+        "D5-03"
+      ]
+    }
+  ]
+}
